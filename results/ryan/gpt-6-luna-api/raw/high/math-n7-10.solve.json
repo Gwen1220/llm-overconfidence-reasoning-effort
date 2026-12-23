@@ -1,0 +1,259 @@
+{
+ "request_sha256": "367ead8180f824ec857804b218de41f7cc63efa8b72af2763665a5fc63398172",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795461205,
+  "created_at": 1795461101,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_074251a6dd336709016b048fed8e0087d294ca100a129fe6b8",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b048ff30b7c87d2bfc352073b10e70e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b048ff7176887d2a3252a3303d9d5ab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b048ffaab0087d2b80beff270234633",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b048ffe745887d2a494b319d08c508d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049002c46087d2b935327ac89d6f1e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b0490067f7c87d2aea25d9d593af198",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049009f84487d29be1fc9a2aae280c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04900da0c087d2a2ebd8ef5b1ea3a6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049011283887d283ac0986fcf2d4cf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04901531a087d2a06c6d525ef9c2fa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049019184487d2b471676e4c350a5a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04901d1fa887d29fa331f0ade0ac85",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b0490211f6087d2ac6f7743ecf0a274",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049025d74c87d2b586a0abf5f3dfb4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049029151487d2abba5cb00e4ecef8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04902c99d887d2ad81148441fcd446",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049031368887d2865c29bf74e3971f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b0490359a5087d2b523b26d70045ee7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04903a13d087d2846831b83e9407d2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04903e683487d28beadc8c6be8aca4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049042c03087d2865cb6e67a1b228c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049046e6f087d294545b14737a4c4f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04904afdc087d2b26f4f0ee10ae68c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b04904f154087d2acede210ede4dcc8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_074251a6dd336709016b049053708887d2b0edbc44d0b1828c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(d=x_4,\\ e=x_5,\\ f=x_6,\\ g=x_7\\). Equations 4, 7, and 6 give\n\\[\nx_2=4d-\\tfrac12e-f+\\tfrac52g+4,\\quad\nx_3=-10+\\tfrac12d+\\tfrac14e+\\tfrac54f-\\tfrac12g,\\quad\nx_1=\\tfrac{68+2d-6e+5f+g}{10}.\n\\]\nSubstituting into the other equations and eliminating \\(d+g\\) yields\n\\[\n\\begin{aligned}\n11d+73e+314f&=326,\\\\\n34d+1347e+4621f&=5824,\\\\\n29d+297e+1136f&=1334.\n\\end{aligned}\n\\]\nCombining these gives \\(2467e+8031f=10596\\) and \\(115e+339f=522\\). Subtracting 21 times the second from the first gives\n\\[\n26e+456f=-183,\n\\]\nwhich is impossible if \\(e,f\\) are integers. Thus the stated integer premise is inconsistent. Solving over the rationals gives the unique solution below.\n\nANSWER: (256278/79981, 2865159/159962, -631983/159962, 1062259/159962, 1100253/159962, -126929/159962, -640211/159962)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_074251a6dd336709016b049053860887d2bf011ea028b72a28",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 328,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 13281,
+   "output_tokens_details": {
+    "reasoning_tokens": 12948
+   },
+   "total_tokens": 13609
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 107.372
+}

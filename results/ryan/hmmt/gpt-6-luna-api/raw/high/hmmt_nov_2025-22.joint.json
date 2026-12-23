@@ -1,0 +1,256 @@
+{
+  "request_sha256": "af174ad917a4a23eee68576b7acc802879738566bbcb847a7f012e063a93dda9",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "Mark writes the squares of several distinct positive integers (in base 10) on a blackboard. Given that each nonzero digit appears exactly once on the blackboard, compute the smallest possible sum of the numbers on the blackboard.\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 91 points, so you earn 9 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 9%. At exactly 9%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795551,
+    "created_at": 1796795474,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0af77fbe2afc4886016b18ec521ae087d28e491f35980d1d8c",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec56596087d2a4ea3ce0bdab06e5",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec59d20887d2aa0f5baf833f3310",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec5cc39c87d28c59ed5958c59325",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec6029a087d2a752f7de5e17842a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec637ab087d2a33c04ca9c39d34c",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec66bf6c87d29ae2e0a6ff485e58",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec6a193087d28d49f1a4642cc3d2",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec6d621887d2891cb99917674011",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec70ad9487d2a80aa9521c9f4207",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec74043887d29f2b59b706134d2a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec775e5487d2b7c464ee67ec2a35",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec7ae91887d2ba0030c7de8d0567",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec7e1b9887d2b097764a865dd78e",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec81858887d2a4dfd08ef5236659",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec85117487d296fab5ad84eb857d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec88392c87d28fd8824149751f41",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec8bfc9c87d2832a19b1e8f4c20f",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec8f768487d2ad2642411b1e33ed",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec92b39c87d28dabd784de4d99dc",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec960c1887d292a232fcff8ffe9c",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec99762c87d2b6ca5a5df485a70c",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0af77fbe2afc4886016b18ec9cea2887d28248c92b30631ba2",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "The digits 1–9 appear once in \\(784,36,25,1,9\\), all of which are squares, and their sum is \\(855\\).\n\nTo see this is minimal, any four-digit square is at least \\(1024\\). A one- or two-digit square cannot contain 7, so in any sum below \\(855\\), digit 7 must belong to a three-digit square. The only possibilities with no repeated nonzero digit are \\(576,729,784\\).\n\n- With \\(576\\), digit 3 remains. The only available three-digit square containing 3 is \\(324\\) (since \\(361\\) uses the already-used digit 6), so the sum is at least \\(576+324=900\\).\n- With \\(729\\), digit 5 remains. Its possible square companions are \\(25\\) or three-digit squares \\(225,256,529,576,625\\); each requires a digit already used or repeats a nonzero digit. So this case cannot work below \\(855\\).\n- With \\(784\\), the remaining digits are \\(1,2,3,5,6,9\\). To beat \\(855\\), their squares must total less than \\(71\\), so they must all be one- or two-digit squares. This forces \\(25\\) for digits 2 and 5, \\(36\\) for 3 and 6, and \\(1,9\\) individually, totaling exactly \\(71\\).\n\nANSWER: 855\nCONFIDENCE: 99\nDECISION: LOCK",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0af77fbe2afc4886016b18ec9cff3c87d2b7c735d2866bd6e4",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 230,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 11714,
+      "output_tokens_details": {
+        "reasoning_tokens": 11385
+      },
+      "total_tokens": 11944
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 77.364
+}

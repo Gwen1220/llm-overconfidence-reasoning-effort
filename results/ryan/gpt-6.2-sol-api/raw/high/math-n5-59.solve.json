@@ -1,0 +1,117 @@
+{
+ "request_sha256": "176395b26136880b8091c6c3a5aa139bbd32a7e019cb5dd39289697991dcca5c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467681,
+  "created_at": 1795467671,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05451d79492f2a9b016b04a997479087d2b078e819f225d921",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05451d79492f2a9b016b04a99eba5887d2b97156901729c426",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract five times equation 2 and five times equation 4 from equation 3 to get\n\\[\n53x_4+27x_5=26.\n\\]\nSince \\(53-27=26\\), try \\(x_4=1,\\ x_5=-1\\).\n\nEquations 4 and 5 then give \\(2x_1+5x_3=-22\\) and \\(x_1-x_3=3\\). Substituting \\(x_1=x_3+3\\) gives \\(7x_3=-28\\), so \\(x_3=-4\\) and \\(x_1=-1\\). Equation 2 becomes \\(x_2+18=27\\), so \\(x_2=9\\).\n\nThe left sides of equations 1 and 3 are \\(-5-36+5+2=-34\\) and \\(5+45-20+3-2=31\\), respectively. Thus all five equations hold, and the given uniqueness makes this the only solution.\n\nANSWER: (-1, 9, -4, 1, -1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05451d79492f2a9b016b04a99ecc5487d2bc9dd644bb311a4c",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 212,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 642,
+   "output_tokens_details": {
+    "reasoning_tokens": 403
+   },
+   "total_tokens": 854
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 10.511
+}

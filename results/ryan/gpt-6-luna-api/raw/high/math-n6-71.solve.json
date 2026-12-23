@@ -1,0 +1,169 @@
+{
+ "request_sha256": "2a7b0548576a868003b21bedd88f0d636734553992b3cfd010cb616cc0e933d1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462818,
+  "created_at": 1795462778,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e24d4775f9e13be016b04967a9d6887d2881992db662303d9",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b04967ee4dc87d297ebda3b01e69f79",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b049682cb2887d2a1288f90cabfef97",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b049686d4f887d2a1eeaedc6e5812b6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b04968af77c87d2940c50ae14eedb7d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b04968eb7ac87d2b0a6a15b3a9a2710",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b049691ffe087d2a38c06774419c935",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b049695717487d29a948b7f6ab4d5c8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b0496991b1487d2bd6c5c9d4883ac8a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b04969cb01487d2843968b1d391163b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e24d4775f9e13be016b0496a0576487d2a2b39ea646b1e248",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1\\) and then \\(x_2\\) gives\n\\[\n9x_2-14x_3-10x_4-4x_5-10x_6=-105\n\\]\nand\n\\[\n\\begin{aligned}\n14x_3+13x_4+10x_5+16x_6&=69,\\\\\n19x_3-19x_4+26x_5-4x_6&=-150,\\\\\n-12x_3-8x_4-11x_5-8x_6&=-2,\\\\\n-23x_3-7x_4-13x_5-7x_6&=6.\n\\end{aligned}\n\\]\nCombining these equations gives\n\\[\n\\begin{aligned}\n171x_4-58x_5+120x_6&=1137,\\\\\n22x_4-17x_5+40x_6&=400,\\\\\n67x_4+16x_5+90x_6&=557.\n\\end{aligned}\n\\]\nFrom \\(67\\) times the second minus \\(22\\) times the third, and \\(67\\) times the first minus \\(171\\) times the third, respectively:\n\\[\n-1491x_5+700x_6=14546,\\qquad\n3311x_5+3675x_6=9534.\n\\]\nThese yield \\(x_6=8,\\ x_5=-6\\). The third equation then gives \\(x_4=-1\\); the first of the four equations gives \\(x_3=1\\). Substitution into the relation for \\(x_2\\) gives \\(x_2=-5\\), and the original first equation gives \\(x_1=9\\).\n\nANSWER: (9, -5, 1, -1, -6, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e24d4775f9e13be016b0496a066c087d2b173f98f30e34a58",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 271,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 5601,
+   "output_tokens_details": {
+    "reasoning_tokens": 5178
+   },
+   "total_tokens": 5872
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 40.594
+}

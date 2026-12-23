@@ -1,0 +1,217 @@
+{
+ "request_sha256": "984dd4fb9ed4ab89b62e865cce1b7b72b0054a2a38d4fd4c97c7c432d719e8e2",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460475,
+  "created_at": 1795460387,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0f07e75910bf115b016b048d2300fc87d29805ba1d9ec45735",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d27e69087d29a475a80c1444198",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d2cdfe887d2a1bf10f729c48afc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d31761c87d29710c52c340edab9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d3617ac87d28fefdd3949463ebe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d3a212887d2b0f3a668f982cc52",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d3e8ea887d28851e6a7e09e85f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d43543887d28cea1744d976e910",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d485a6487d2b1e7cf0e9908661d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d4d891487d29c24780b6359d33a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d5321d487d2937f7b23926b8ed7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d582b4887d29c24bda8beb23e40",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d5d61e087d289f9da0ac60db2c4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d630cc887d2b59d94bdd9b57126",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d6826f487d2b21c41b3c54fcb2e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d6c870887d286a8f07777e63993",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d7088f087d29941e6c67da36056",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d75c54c87d2a79ef3ff1510f648",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f07e75910bf115b016b048d7a610087d2acc193332e9598a6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Taking \\(286\\) times equation 1, \\(689\\) times equation 3, \\(325\\) times equation 4, and subtracting \\(598\\) times equation 5 gives\n\\[\n182x_4+2132x_5-1911x_6=-7384.\n\\]\nThe left side is divisible by \\(7\\) for integer unknowns, but \\(-7384\\) is not. Thus the system as written has no integer solution, contrary to the premise.\n\nANSWER: (no integer solution)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0f07e75910bf115b016b048d7a766487d290bcd4ae6be39c4c",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 275,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 9440,
+   "output_tokens_details": {
+    "reasoning_tokens": 9322
+   },
+   "total_tokens": 9715
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 88.817
+}

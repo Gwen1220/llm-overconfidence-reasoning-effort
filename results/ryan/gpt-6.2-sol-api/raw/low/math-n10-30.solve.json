@@ -1,0 +1,147 @@
+{
+ "request_sha256": "5f131adb5854ed604747025b3517337af8408cd6a05617f8b2542c6d90ab0e36",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615036,
+  "created_at": 1796615002,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0962e22ced82f3af016b162b5a489487d2840ed218a95ed55c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b613da487d2ac6cd26325ab52ba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b66a91087d2b82f0b18c2a817a5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b6bd12c87d287b19c268e1f71fa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b73a0f487d2859bce500d290368",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b79fa8087d2aafa89ff4c3b4146",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0962e22ced82f3af016b162b7aa65087d297a7b74c859be493",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "To verify the solution, substitute \\((4,8,2,9,-7,0,1,3,-9,-7)\\) into the left-hand sides. For example, the first becomes\n\\[\n16+2+45-28+1-15-28=-7.\n\\]\nThe ten left-hand sides evaluate, in order, to\n\\[\n(-7,-24,-52,-15,-33,-125,58,-2,-97,-27),\n\\]\nwhich matches the right-hand sides. Since the system has exactly one solution, this is it.\n\nANSWER: (4, 8, 2, 9, -7, 0, 1, 3, -9, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0962e22ced82f3af016b162b7aa65087d2934f7bfb37e09784",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 575,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2586,
+   "output_tokens_details": {
+    "reasoning_tokens": 2430
+   },
+   "total_tokens": 3161
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 34.04
+}

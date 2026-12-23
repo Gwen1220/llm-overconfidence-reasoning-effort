@@ -1,0 +1,117 @@
+{
+ "request_sha256": "07db03feb13091a29f1d90170e775a38683b4422e4f1f39e113cfcc19a0d9cdc",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467299,
+  "created_at": 1795467296,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e3e04fd81e891f0016b04a81fde8c87d2bd838b447f3a0770",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e3e04fd81e891f0016b04a821241c87d2bc723b6b72e395e6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Dividing the third equation by 3 gives \\(x_2=x_3+12\\). Substituting into the first gives\n\\[\n-4(x_3+12)+5x_3=-54 \\implies x_3-48=-54.\n\\]\nSo \\(x_3=-6\\) and \\(x_2=6\\). The second equation then gives\n\\[\n-5x_1+12-30=27 \\implies -5x_1=45 \\implies x_1=-9.\n\\]\n\nANSWER: (-9, 6, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e3e04fd81e891f0016b04a821355c87d295166d5c5bc75248",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 123,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 187,
+   "output_tokens_details": {
+    "reasoning_tokens": 55
+   },
+   "total_tokens": 310
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 3.654
+}

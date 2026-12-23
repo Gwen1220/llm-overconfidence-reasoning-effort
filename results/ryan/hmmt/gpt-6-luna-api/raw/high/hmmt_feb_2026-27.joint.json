@@ -1,0 +1,250 @@
+{
+  "request_sha256": "311e1ed62de6ddf5ef027c312f0903698077c2c9069068a702a161214f7f24f2",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "Let \\( ABC \\) be an isosceles triangle with \\( AB = AC \\). Points \\( P \\) and \\( Q \\) are located inside triangle \\( ABC \\) such that \\( BP = PQ = QC \\). Suppose that \\( \\angle BAP = 20^\\circ \\), \\( \\angle PAQ = 46^\\circ \\), and \\( \\angle QAC = 26^\\circ \\). Compute the measure of \\( \\angle APC \\) in degrees.\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 51 points, so you earn 49 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 49%. At exactly 49%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795737,
+    "created_at": 1796795660,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_013416bdd8509f90016b18ed0bfdf487d2a760adaaf66adf31",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed1014a887d2b438cf40966175ac",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed1374cc87d292c97264358c9830",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed16fec487d2a511bbf0a8d9f957",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed1ac0ec87d2a03ca0d8c8319be2",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed1e64bc87d2b97f94e9e74ebff7",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed22054c87d296eb666ddcfd0ff5",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed259ddc87d288880055fae2bac6",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed29471487d2aec027f7dae36441",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed2cec3087d297e944da75a25dd7",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed3089c487d29d29197eb13661d5",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed343f4487d29ab9073f88d58b01",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed37dcc487d2b5dd6e7eddcce102",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed3babb087d28b0cc335e8eddc0d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed3f57e487d2a9f45856886b7029",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed43363887d28b6899bfbf459a0e",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed46da6887d2ac23f8f64a60d6dc",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed4a0b7087d28b3c2555608b653a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed4d6f4087d2ba106d0efe4b9317",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed50cc7487d281686e6a895db20d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed5441ac87d298a484fd70f7b1d3",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_013416bdd8509f90016b18ed57895c87d2b74713cd61c22452",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Let \\(AB=AC=1\\), and let \\(x=AP\\), \\(y=AQ\\). The apex angle is \\(92^\\circ\\); measured from its symmetry axis, the rays \\(AB,AP,AQ,AC\\) have directions \\(-46^\\circ,-26^\\circ,20^\\circ,46^\\circ\\). By the cosine rule, \\(BP=PQ=QC\\) gives\n\\[\n1-y^2-2x\\cos20^\\circ+2xy\\cos46^\\circ=0,\\qquad\nx^2-1-2xy\\cos46^\\circ+2y\\cos26^\\circ=0.\n\\]\nEliminating \\(y\\) and taking the interior solution gives\n\\[\nx=\\frac{\\sin34^\\circ}{\\sin74^\\circ}.\n\\]\nSince \\(\\angle PAC=72^\\circ\\), the sine rule in \\(APC\\) then gives \\(\\angle APC=74^\\circ\\) (the third angle is \\(34^\\circ\\)).\n\nANSWER: \\(74^\\circ\\)\nCONFIDENCE: 94\nDECISION: LOCK",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_013416bdd8509f90016b18ed57914887d2b0ff7fea34f1ad35",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 282,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 11119,
+      "output_tokens_details": {
+        "reasoning_tokens": 10876
+      },
+      "total_tokens": 11401
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 77.273
+}

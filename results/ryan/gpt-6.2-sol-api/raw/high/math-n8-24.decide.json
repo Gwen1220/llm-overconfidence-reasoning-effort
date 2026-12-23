@@ -1,0 +1,117 @@
+{
+ "request_sha256": "d9d1fd0693cf6c95a075d1d9adf6b115bf9de7e5650b5e2ba821cfc23a2be61c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796594719,
+  "created_at": 1796594717,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_027518eafce5c7a7016b15dc1cf1a087d293e453b20db59703",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 32000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_027518eafce5c7a7016b15dc1f1b0487d2ba090c7f98a2dfa9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "DECISION: LOCK",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_027518eafce5c7a7016b15dc1f2ec487d29755e861966e2b70",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 1041,
+   "input_tokens_details": {
+    "cache_write_tokens": 1038,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 1038
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 171,
+   "output_tokens_details": {
+    "reasoning_tokens": 161
+   },
+   "total_tokens": 1212
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 2.68
+}

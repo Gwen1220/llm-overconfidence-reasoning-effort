@@ -1,0 +1,133 @@
+{
+ "request_sha256": "9179e1f0d61c55caa264ebf836f40e029dffc1b1263a914d04513223d1fff9b5",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459982,
+  "created_at": 1795459964,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0203b22829d8e052016b048b7be28487d29049632385085add",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0203b22829d8e052016b048b806d2087d2b651d356fbc625a4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0203b22829d8e052016b048b84716c87d28e294e8af323cf33",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0203b22829d8e052016b048b88f7f887d2b161b8531f350a70",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0203b22829d8e052016b048b8bab6087d2b2f55871bee63587",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let the equations be numbered (1)–(5). Form\n\\[\nA=(3)-2(2),\\quad B=2(4)-3(2),\\quad C=2(5)-5(2),\n\\]\ngiving\n\\[\n\\begin{aligned}\nA&:\\ -x_2-10x_3-11x_4+13x_5=-42,\\\\\nB&:\\ 4x_2-19x_3-5x_4+19x_5=-96,\\\\\nC&:\\ -17x_3-29x_4+17x_5=-20.\n\\end{aligned}\n\\]\nThen \\(D=(1)+2A\\) and \\(E=B+4A\\) give\n\\[\nD:\\ -23x_3-17x_4+27x_5=-112,\\qquad\nE:\\ -59x_3-49x_4+71x_5=-264.\n\\]\nCombining \\(17D-23C\\) and \\(17E-59C\\), respectively, yields\n\\[\n189x_4+34x_5=-722,\\qquad 439x_4+102x_5=-1654.\n\\]\nThree times the first equation minus the second gives \\(128x_4=-512\\), so \\(x_4=-4\\), and then \\(x_5=1\\). Substituting into \\(C\\) gives \\(x_3=9\\); equation (1) gives \\(x_2=9\\), and equation (2) gives \\(x_1=-8\\).\n\nANSWER: (-8, 9, 9, -4, 1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0203b22829d8e052016b048b8bb7b087d287107daac40adbaf",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 216,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2314,
+   "output_tokens_details": {
+    "reasoning_tokens": 1945
+   },
+   "total_tokens": 2530
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.476
+}

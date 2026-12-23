@@ -1,0 +1,139 @@
+{
+ "request_sha256": "1f3c03f00ec2cc04e9a43d726e5075b4e74c7bf21f4b18d81db2f72f06267e8d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460053,
+  "created_at": 1795460035,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05c36257c100658b016b048bc3abc487d2929a79877937caa3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05c36257c100658b016b048bc7cd5087d2aae84323f018f99a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05c36257c100658b016b048bcb73b087d2a81dc3e7401ecbab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05c36257c100658b016b048bcf435087d29df6e5c45aa6e47b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05c36257c100658b016b048bd2ca6087d2bf2c40eaa33b17e5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05c36257c100658b016b048bd30a4887d299acf630cfd2db8f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Combine the equations with multiples of the fifth equation to eliminate \\(x_1\\). This gives\n\\[\n\\begin{aligned}\n17x_2+4x_3-x_4+15x_5&=-58,\\\\\n-6x_2-6x_3+5x_4-x_5&=87,\\\\\n-25x_2-8x_3+12x_4-22x_5&=109,\\\\\n-10x_2-x_4-6x_5&=41.\n\\end{aligned}\n\\]\nUsing the last equation to substitute for \\(x_4\\), the first three become\n\\[\n\\begin{aligned}\n56x_2+6x_3+31x_5&=-292,\\\\\n27x_2+4x_3+21x_5&=-99,\\\\\n145x_2+8x_3+94x_5&=-601.\n\\end{aligned}\n\\]\nEliminating \\(x_3\\) gives \\(31x_2-x_5=-287\\) and \\(91x_2+52x_5=-403\\). Thus \\(x_2=-9\\), \\(x_5=8\\), and the second equation gives \\(x_3=-6\\). The last equation of the first system gives \\(x_4=1\\); substituting into the fifth original equation gives \\(x_1=-8\\).\n\nANSWER: (-8, -9, -6, 1, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05c36257c100658b016b048bd319e887d291e64ab9bf1eae7d",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 225,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2432,
+   "output_tokens_details": {
+    "reasoning_tokens": 2096
+   },
+   "total_tokens": 2657
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.209
+}

@@ -1,0 +1,117 @@
+{
+ "request_sha256": "2bb2483953677194eba7f54ec036a3ad1ab9ced9b5f2afb99a0f1c28f5c1ddc9",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467527,
+  "created_at": 1795467520,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0a32ec9a77ca6f41016b04a9000f3887d2af84c6e498d12e9a",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0a32ec9a77ca6f41016b04a904a37c87d2858f486fe16e7d42",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the first equation, \\(x_3=19-2x_1-x_4\\). Substituting into the second and fourth equations gives\n\\[\n12x_1-5x_2+x_4=38,\\qquad -6x_1-5x_2-6x_4=-61.\n\\]\nSubtracting the latter from the former gives \\(18x_1+7x_4=99\\). Taking three times the first reduced equation minus five times the original third equation and dividing by \\(2\\) gives \\(8x_1+9x_4=97\\).\n\nMultiplying these last two equations by \\(9\\) and \\(7\\), respectively, and subtracting gives \\(106x_1=212\\). Thus \\(x_1=2\\) and \\(x_4=9\\). Back-substitution into the original third and first equations gives \\(x_2=-1\\) and \\(x_3=6\\).\n\nANSWER: (2, -1, 6, 9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0a32ec9a77ca6f41016b04a904b7a487d293307e14e671f2db",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 159,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 458,
+   "output_tokens_details": {
+    "reasoning_tokens": 232
+   },
+   "total_tokens": 617
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 7.814
+}

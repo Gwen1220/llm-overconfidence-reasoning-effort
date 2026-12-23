@@ -1,0 +1,130 @@
+{
+  "request_sha256": "ceeabd714c91bf350c8454e9c8b615ac2dc06212bd83f217c6cb1fa82ff320db",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "Equilateral triangles $\\triangle A B C$ and $\\triangle D E F$ are drawn such that points $B, E, F$, and $C$ lie on a line in this order, and point $D$ lies inside triangle $\\triangle A B C$. If $B E=14, E F=15$, and $F C=16$, compute $A D$.\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 32 points, so you earn 68 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 68%. At exactly 68%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795327,
+    "created_at": 1796795324,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_06f11c2570251428016b18ebbc5b2087d295591bc1e25b54cb",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_06f11c2570251428016b18ebbe87dc87d28d0577c34b068e09",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Since \\(BC=14+15+16=45\\), place \\(B=(0,0)\\) and \\(C=(45,0)\\). Then \\(A=(22.5,45\\sqrt3/2)\\), while \\(D\\), the apex of the equilateral triangle on \\(EF\\), is \\((21.5,15\\sqrt3/2)\\). Thus\n\\[\nAD=\\sqrt{1^2+(15\\sqrt3)^2}=\\sqrt{676}=26.\n\\]\n\nANSWER: \\(26\\)\nCONFIDENCE: 100\nDECISION: LOCK",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_06f11c2570251428016b18ebbe98b087d2b7649c4b2a221e7c",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "high",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 262,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 444,
+      "output_tokens_details": {
+        "reasoning_tokens": 314
+      },
+      "total_tokens": 706
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 3.492
+}

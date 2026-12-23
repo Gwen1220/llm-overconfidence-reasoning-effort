@@ -1,0 +1,145 @@
+{
+ "request_sha256": "5ead290c6febbb0bd0ed6ecc37bdb56a9b253034fe9aaa4e9aaef09b94a66b2a",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462921,
+  "created_at": 1795462896,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_03af5c1a41f91977016b0496eff4d887d2a11c13c55beefef9",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b0496f4117887d2bc40452e347d36aa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b0496f7ab5487d28c7efb637a311308",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b0496fc2ed087d285636605c4c11841",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b049700e5d487d2bf0d0572d3f83d64",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b049705fab087d2851272a92ccc84f3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03af5c1a41f91977016b049708277487d29882ad6b1892400f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_6\\) using the last equation and then row-reducing the resulting system gives the unique solution. However, I can’t reliably complete the arithmetic needed to determine its values.\n\nANSWER: (I can’t determine the values)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_03af5c1a41f91977016b049708388c87d29221223a3283963a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 318,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2811,
+   "output_tokens_details": {
+    "reasoning_tokens": 2753
+   },
+   "total_tokens": 3129
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 25.319
+}

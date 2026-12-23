@@ -1,0 +1,139 @@
+{
+ "request_sha256": "71102b35e182c771cc60f54d1141e4a86590e571412328b978f4efa153100e07",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462718,
+  "created_at": 1795462697,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0fe08a1c764172c0016b049629cf7c87d28f908a45f3ce5f09",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0fe08a1c764172c0016b04962dd25087d2b40e7b07f5269a54",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe08a1c764172c0016b0496318b3487d2b439921c6cf8b42e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe08a1c764172c0016b04963598d487d2aeabffc6215c6f7e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe08a1c764172c0016b04963a747887d2a0841fd9cbb87546",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe08a1c764172c0016b04963c0cb087d2ba7032ed3a92c8eb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Use the fourth equation to write\n\\[\nx_1=-4+x_2-3x_3-4x_4+x_5+3x_6.\n\\]\nSubstitution into the other equations, followed by elimination, gives\n\\[\n\\begin{aligned}\n15x_3+22x_4-11x_6&=-68,\\\\\n311x_3+138x_4-202x_6&=-1728,\\\\\n391x_3+170x_4-340x_6&=-2176.\n\\end{aligned}\n\\]\nCombining these yields \\(544x_4+13379x_6=544\\), so integrality gives \\(x_6=32k,\\ x_4=1-787k\\) for an integer \\(k\\). The first equation then gives \\(x_3=-6+\\frac{17666}{15}k\\), while the second gives \\(x_3=-6+370k\\). Hence \\(k=0\\), so \\(x_3=-6,\\ x_4=1,\\ x_6=0\\).\n\nBack-substitution into the remaining equations gives \\(x_2=-4,\\ x_5=-7\\), and then \\(x_1=-1\\).\n\nANSWER: (-1, -4, -6, 1, -7, 0)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0fe08a1c764172c0016b04963c173c87d28cc5accc23a8deba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 271,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2552,
+   "output_tokens_details": {
+    "reasoning_tokens": 2256
+   },
+   "total_tokens": 2823
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 20.698
+}

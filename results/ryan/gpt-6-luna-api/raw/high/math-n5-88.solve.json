@@ -1,0 +1,139 @@
+{
+ "request_sha256": "a6bfe6b3b349c8ecd783b9fe8aa4921e884f894b30d9250013c5ce66356a3b36",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462705,
+  "created_at": 1795462680,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05462aef477f6524016b049618a40487d2ad8325717ea90a2f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05462aef477f6524016b04961e6d9887d29d0cfac73c33edb4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05462aef477f6524016b049622d89487d28cadf86f146bc243",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05462aef477f6524016b0496268bd487d28c07d18f86f7b648",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05462aef477f6524016b04962a39c887d2a8418c61aae130fb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05462aef477f6524016b04962e7b3887d2aa0011375391c06c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5\\). The second equation gives\n\\[\nx_1=55+4b+5c+3e.\n\\]\nSubstituting into the other equations yields\n\\[\n\\begin{aligned}\n11b+25c+5d+10e&=-255 &(I)\\\\\n20b+25c+2d+8e&=-227 &(II)\\\\\n12b+15c+3d+11e&=-178 &(III)\\\\\n9b+13c-5d+6e&=-91. &(IV)\n\\end{aligned}\n\\]\nTaking \\((II)-(I)\\) gives \\(9b-3d-2e=28\\). Combining this with the equations above gives\n\\[\n78b+75c+20e=-625,\\quad\n-18b+39c+28e=-413,\\quad\n7b+5c+3e=-50.\n\\]\nUsing the last equation to eliminate \\(c\\) from the first two gives\n\\[\n27b+25e=-125,\\qquad 363b-23e=115.\n\\]\nMultiplying these by \\(23\\) and \\(25\\), respectively, and adding shows \\(9696b=0\\). Thus \\(b=0,\\ e=-5\\), and then \\(c=-7\\). From \\(9b-3d-2e=28\\), \\(d=-6\\). Finally, \\(x_1=55+4b+5c+3e=5\\).\n\nANSWER: (5, 0, -7, -6, -5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05462aef477f6524016b04962e8d2887d29ad144cecf53b2ab",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 216,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2952,
+   "output_tokens_details": {
+    "reasoning_tokens": 2587
+   },
+   "total_tokens": 3168
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 24.645
+}

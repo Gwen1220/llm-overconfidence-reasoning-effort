@@ -1,0 +1,115 @@
+{
+ "request_sha256": "7b4c7a6bb8c8a26ade8c3ec22dc3f9e34a165bea2cdd4d2b5e32a7c8a1443c0e",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462579,
+  "created_at": 1795462574,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0c01157f0c0ca520016b0495aeb07087d2921ee8c2dd800237",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0c01157f0c0ca520016b0495b1e96487d2aa1be728ff6c2baf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Adding the first two equations gives \\(d=9+2c\\). Substituting this into the third and fourth equations, and the first equation, gives\n\\[\na+2b+4c=-5,\\qquad 3a-3b+11c=-49,\\qquad -4a+3b-7c=46.\n\\]\nEliminating \\(a\\) yields \\(9b+c=34\\) and \\(11b+9c=26\\), so \\(b=4\\) and \\(c=-2\\). Then \\(a=-5\\) and \\(d=5\\).\n\nANSWER: (-5, 4, -2, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0c01157f0c0ca520016b0495b1f3e887d2a74ba5faff14689a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 171,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 589,
+   "output_tokens_details": {
+    "reasoning_tokens": 439
+   },
+   "total_tokens": 760
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.679
+}

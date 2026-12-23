@@ -1,0 +1,127 @@
+{
+ "request_sha256": "4be84a1fd67356a679155008a3c45e73556fafab92a04cb752364955fb0c993a",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460820,
+  "created_at": 1795460803,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_04730e4e59e8d8d5016b048ec3282c87d2a829fffea497f20b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_04730e4e59e8d8d5016b048ec7a69087d282b455ce712daebd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04730e4e59e8d8d5016b048ecbc7f087d2a38e43e5968bb60e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04730e4e59e8d8d5016b048ed0982c87d2a2ab8f0fb335aa38",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Use the second equation to write\n\\[\nx_1=63+3x_2-4x_3+x_4+4x_5.\n\\]\nSubstituting into the other five equations gives\n\\[\n\\begin{aligned}\n6x_2-12x_3+7x_4+9x_5+2x_6&=-209,\\\\\n5x_2-6x_3+6x_4+11x_5+3x_6&=-151,\\\\\n2x_2-10x_3+5x_4+6x_5-4x_6&=-95,\\\\\n-8x_2+9x_3-x_4-6x_5-x_6&=159,\\\\\n-2x_2+3x_3-6x_5-2x_6&=61.\n\\end{aligned}\n\\]\nEliminating \\(x_6\\) using the last equation, and then subtracting the resulting first equation from the second, yields\n\\[\n\\begin{aligned}\n4x_2-9x_3+7x_4+3x_5&=-148,\\\\\n4x_2-3x_3+12x_4+4x_5&=-119,\\\\\n6x_2-16x_3+5x_4+18x_5&=-217,\\\\\n-14x_2+15x_3-2x_4-6x_5&=257,\\\\\n6x_3+5x_4+x_5&=29.\n\\end{aligned}\n\\]\nSolving these gives \\(x_3=9,\\ x_4=-5,\\ x_2=-8,\\ x_5=0\\). The last substituted equation then gives \\(x_6=-9\\), and the expression for \\(x_1\\) gives \\(x_1=-2\\).\n\nANSWER: (-2, -8, 9, -5, 0, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_04730e4e59e8d8d5016b048ed0a9b887d2b01dd7ba94cee8c6",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 271,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2000,
+   "output_tokens_details": {
+    "reasoning_tokens": 1552
+   },
+   "total_tokens": 2271
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.179
+}

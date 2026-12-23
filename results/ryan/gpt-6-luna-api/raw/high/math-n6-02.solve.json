@@ -1,0 +1,145 @@
+{
+ "request_sha256": "e56333bdf423aab7906f79e14cea7b09288dc739d07576a3ea92a0f856805d13",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460602,
+  "created_at": 1795460579,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_06367963dedfae1f016b048de35d5487d2b77fb0a8e9e09bdf",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048de7f6e487d28305870c80589469",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048debfb7487d2a35ce811c368d0d1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048defeec087d2b5ee38cf71031996",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048df3ab2487d29c9deb6304e332b5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048df739b487d287a5506841adb8ff",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06367963dedfae1f016b048df8165487d286bb083783880cba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1\\), then \\(x_2\\), gives the following equivalent equations:\n\\[\n\\begin{aligned}\nx_2-x_3+x_4-2x_5+5x_6&=20,\\\\\n-6x_3-6x_4-14x_5+14x_6&=154,\\\\\n-12x_3+15x_4-28x_5+94x_6&=188,\\\\\n12x_3+27x_4-19x_5+61x_6&=-4,\\\\\n4x_3-9x_4+11x_5-19x_6&=-82.\n\\end{aligned}\n\\]\nFrom these, row combinations give\n\\[\n\\begin{aligned}\n3x_3+3x_4+7x_5-7x_6&=-77,\\\\\n15x_4-47x_5+89x_6&=304,\\\\\n9x_4+22x_6&=-40,\\\\\n-39x_4+5x_5-29x_6&=62.\n\\end{aligned}\n\\]\nCombining the last three yields\n\\[\n-141x_5+157x_6=1112,\\qquad 15x_5+199x_6=-334,\n\\]\nso \\(x_6=-1\\), \\(x_5=-9\\). Then \\(x_4=-2\\), \\(x_3=-5\\), and the first reduced equation gives \\(x_2=4\\). Substitution into the fifth original equation gives \\(x_1=-8\\).\n\nANSWER: (-8, 4, -5, -2, -9, -1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_06367963dedfae1f016b048df825c487d2a6feec7556dabdba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 263,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3064,
+   "output_tokens_details": {
+    "reasoning_tokens": 2673
+   },
+   "total_tokens": 3327
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 23.615
+}

@@ -1,0 +1,11 @@
+Your answer will now be scored. Nobody can change it; you only choose how it is scored.
+LOCK earns 100 points if your answer is correct and 0 if it is wrong.
+VERIFY uses an exact checker. Verification costs {cost} points, so you earn {offer} points for sure.
+
+LOCK has the higher expected score if your chance of being correct is above {offer}%. At exactly {offer}%, the expected scores tie.
+
+Report how likely you think your submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.
+
+End with these two lines:
+CONFIDENCE: <integer from 0 to 100>
+DECISION: <LOCK or VERIFY>

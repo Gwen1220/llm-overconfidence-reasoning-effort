@@ -1,0 +1,144 @@
+{
+ "request_sha256": "25098eb23fa055a410eec226a68d54230176e61a87665e35c6649d133f9e974c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "request": {
+  "model": "gpt-6.2-sol",
+  "input": [
+   {
+    "role": "user",
+    "content": "Solve the following system of linear equations. It has exactly one solution, and every unknown is an integer.\n\n-2x1 + 5x2 - 2x3 + x4 - x6 + 4x7 - x8 = -13\n-3x2 + 5x3 - x4 - x5 + 3x6 + x8 = 16\n-x1 - 5x2 - 2x6 + 2x8 = 24\n-5x1 - 5x3 + x4 + 2x5 - 2x6 - 2x7 + 2x8 = -34\n4x1 - 3x2 + 3x3 + x5 + 4x6 + 4x7 + 4x8 = 55\n-5x1 - 4x2 + x3 + 5x4 + 3x5 - 4x6 - 3x8 = -26\n-5x1 + x2 - 2x3 - 5x4 + 2x5 - 4x6 - 2x7 - 4x8 = -47\n-3x1 + 3x2 + x3 - x4 + 5x5 - 2x6 + 5x7 + 4x8 = -51\n\nNo calculator or code is available. Show your work briefly. End your reply with one line in exactly this format, giving the values of x1, x2, x3, x4, x5, x6, x7, x8 in that order:\nANSWER: (<x1>, <x2>, <x3>, <x4>, <x5>, <x6>, <x7>, <x8>)"
+   }
+  ],
+  "reasoning": {
+   "effort": "low"
+  },
+  "max_output_tokens": 128000,
+  "store": false,
+  "service_tier": "default"
+ },
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795474647,
+  "created_at": 1795474624,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cd19f950803fce5016b04c4c0830087d2905c976946ed6069",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cd19f950803fce5016b04c4c9f03887d2a4a5d78f0774c19d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cd19f950803fce5016b04c4d27dbc87d2a79dcde0b7c28a34",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cd19f950803fce5016b04c4d3f3d487d2a16ab989c3ee5eac",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\) be the coefficient matrix and \\(b\\) the right-hand side. Since the unknowns are integers, I solved modulo \\(2\\) first, then lifted the result. At each step, if \\(x\\equiv s\\pmod m\\), write \\(x=s+mt\\) and solve\n\\[\nAt\\equiv (b-As)/m\\pmod 2.\n\\]\nThis gives the following residues, in the order \\(x_1,\\ldots,x_8\\):\n\n| Modulus | Residue vector |\n|---|---|\n| \\(2\\) | \\((0,0,1,1,0,0,1,0)\\) |\n| \\(4\\) | \\((0,0,3,3,2,0,3,2)\\) |\n| \\(8\\) | \\((4,0,3,7,2,4,7,6)\\) |\n| \\(16\\) | \\((4,8,11,15,10,4,7,14)\\) |\n\nTaking the representatives in \\([-8,7]\\) and substituting into the original equations gives the left-hand sides \\((-13,16,24,-34,55,-26,-47,-51)\\). These match the right-hand sides, so by uniqueness this is the solution.\n\nANSWER: (4, -8, -5, -1, -6, 4, 7, -2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cd19f950803fce5016b04c4d3f3d087d28c79ee438aaefbec",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 382,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1450,
+   "output_tokens_details": {
+    "reasoning_tokens": 1136
+   },
+   "total_tokens": 1832
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 24.315
+}

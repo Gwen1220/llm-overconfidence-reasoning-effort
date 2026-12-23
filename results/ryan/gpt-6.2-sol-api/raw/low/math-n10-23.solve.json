@@ -1,0 +1,129 @@
+{
+ "request_sha256": "0f1106ff7c8d8027e3f9dec24e149552494a1634b950559c3b4cac673a317fc7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796614649,
+  "created_at": 1796614642,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cc0584ceb84d20b016b1629f2031c87d2be4dc650877151de",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cc0584ceb84d20b016b1629f3f81087d2a96e8d8372901cdb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cc0584ceb84d20b016b1629f4ccc887d2b6f946ca2f1267b2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cc0584ceb84d20b016b1629f6a21887d299d181f79d716bec",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to complete the arithmetic by hand. I can reduce the system to nine unknowns: adding the second and third equations gives\n\\[\nx_2+2x_6-6x_7+x_8+4x_9+x_{10}=-48,\n\\]\nso \\(x_8=-48-x_2-2x_6+6x_7-4x_9-x_{10}\\). Substituting this into the second equation then gives\n\\[\nx_1=-180-7x_2-4x_3-2x_4+2x_5-9x_6+23x_7-13x_9-7x_{10}.\n\\]\nThese two substitutions reduce the remaining work to eight equations in eight unknowns, but I don’t have a verified numerical tuple.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cc0584ceb84d20b016b1629f6b10887d2bdf6d0fe798dbef8",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 561,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 352,
+   "output_tokens_details": {
+    "reasoning_tokens": 169
+   },
+   "total_tokens": 913
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 7.341
+}

@@ -1,0 +1,271 @@
+{
+ "request_sha256": "fbbae65263e82442b73dfd7fe7dad703dca7e5a8a2e29c825c5c92dd3b790df5",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795463138,
+  "created_at": 1795463036,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05faf156994777e0016b04977bde9887d2a99c4732b80fe99b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497803b6487d2a467501f68bf9155",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04978382ac87d2a15da4c9a3111166",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b049787098c87d29cefe9cd026314d4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04978ab0a487d294a7597b7ea591aa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04978e6ff487d2a91f79c7a4734215",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b049792919487d2bab8b14e87be72ab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04979648b087d2954475da1a847ee0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04979a2cd087d28557c3a5911fb18c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b04979de43087d292d610d4da3a1cb7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497a164cc87d29d4240fcc13365f3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497a4c18087d2b7c4ed8ba980a623",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497a817a487d29ae6641a0a8fe2ef",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497ab5a8c87d299e6764df8833cea",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497af4c8487d284a03bd9c378eb38",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497b2fe6887d2b1dd660fb26ad231",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497b6eee487d29570c2fba635e7b2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497ba4c0887d288577525316145a9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497be424c87d286cc7d216253dafa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497c25f7087d2b25d1a40b38f3807",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497c5ebdc87d284e65ca4f3b2c4d0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497c9dd5487d2bf400f92942af5cb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497cd862c87d29daac689b0eb6177",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497d0be4487d28d29bdada73714cb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497d4789c87d2a9103913e12c2296",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497d8f90887d29c0178bb25868184",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497dcb7ec87d28dd4118f33314d89",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05faf156994777e0016b0497dffe5087d297cf47c81e7c717b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(R_1\\) be the first equation. Subtracting it from the sixth and seventh equations, then eliminating \\(x_1\\) and successively \\(x_2,x_3,x_4\\), gives the following equivalent relations:\n\\[\n\\begin{aligned}\n-2x_2+9x_3+2x_4-2x_5-6x_6+4x_7&=26,\\\\\n13x_3-3x_4-3x_5-7x_6+4x_7&=42,\\\\\n22x_4-24x_5-3x_6+12x_7&=298,\\\\\n4322x_5+1731x_6+908x_7&=-42190,\\\\\n-1072x_5-717x_6-1246x_7&=7532,\\\\\n1318x_5+2593x_6+2256x_7&=-13210.\n\\end{aligned}\n\\]\n\nEliminating \\(x_5\\) from the last three equations yields\n\\[\n69069x_6+245102x_7=704132,\\qquad\n1115686x_6+1069211x_7=-185900,\n\\]\nso \\(x_6=-4,\\ x_7=4\\). The fifth of those equations then gives \\(x_5=-9\\). Back-substitution gives \\(x_4=1,\\ x_3=-2,\\ x_2=8\\). Using the first original equation gives \\(x_1=-8\\).\n\nANSWER: (-8, 8, -2, 1, -9, -4, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05faf156994777e0016b0497e00fe487d2a619a1fe558abef4",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 332,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 14326,
+   "output_tokens_details": {
+    "reasoning_tokens": 13948
+   },
+   "total_tokens": 14658
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 102.861
+}

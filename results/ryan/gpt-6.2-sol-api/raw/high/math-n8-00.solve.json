@@ -1,0 +1,150 @@
+{
+ "request_sha256": "445376e7ad865e4ebdeff1c64c8316da95702876a343ddc99f757e707e28065f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "request": {
+  "model": "gpt-6.2-sol",
+  "input": [
+   {
+    "role": "user",
+    "content": "Solve the following system of linear equations. It has exactly one solution, and every unknown is an integer.\n\n-x1 - 4x2 + 5x3 - 5x4 - x5 + 2x7 + 5x8 = -10\nx1 - 3x2 - 5x3 + 5x4 - 4x5 - 4x6 + x7 + 5x8 = 10\n-5x2 - 5x3 - x4 - 5x5 + 2x6 + 4x7 - 2x8 = -34\n3x1 + 4x3 + 5x4 + x5 + x6 - 5x7 + 3x8 = -39\nx1 + 2x2 + 5x3 + 3x4 + 3x5 + 5x6 - x7 - 3x8 = -39\n5x2 + x3 + 2x4 + 5x5 - 2x6 - x7 - 5x8 = 49\n3x1 + 5x2 + 3x3 - x4 - x5 - x6 - 3x7 - 5x8 = 9\n-2x1 + 2x2 + 4x3 - 4x4 + 5x5 + x7 + x8 = 45\n\nNo calculator or code is available. Show your work briefly. End your reply with one line in exactly this format, giving the values of x1, x2, x3, x4, x5, x6, x7, x8 in that order:\nANSWER: (<x1>, <x2>, <x3>, <x4>, <x5>, <x6>, <x7>, <x8>)"
+   }
+  ],
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 128000,
+  "store": false,
+  "service_tier": "default"
+ },
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795474654,
+  "created_at": 1795474624,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05e6e9aec2ec5408016b04c4c064b487d29ccbf252206bdf76",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05e6e9aec2ec5408016b04c4c7d30c87d28d445f51e8228bc4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05e6e9aec2ec5408016b04c4cf266c87d29ab5d3653ea9e79a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05e6e9aec2ec5408016b04c4d5be7087d29a102d898403e6c9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05e6e9aec2ec5408016b04c4d9b95c87d2b81e810c505900ee",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\) be the coefficient matrix and \\(y\\) the right-hand side. Since the solution is integral, we can eliminate modulo \\(5\\), then repeat to find it modulo \\(25\\).\n\nWrite the unknowns as \\((a,b,c,d,e,f,g,h)\\). Modulo \\(5\\), rows \\(1,2,3,6\\) give\n\\[\n(e,f,d,c)=(-a+b+2g,\\;2b+2g,\\;4b+3g+3h-1,\\;b+4g+4h+1).\n\\]\nSubstituting into the remaining rows gives\n\\[\na=4,\\qquad a+b+2h=1,\\qquad\n3a+2b+4g+h=4,\\qquad 4a+b+2g+4h=0.\n\\]\nThese give \\(b=1,\\ g=h=3\\), so a representative of the solution modulo \\(5\\) is \\(r=(-1,1,1,1,-2,-2,-2,-2)\\).\n\nNow write \\(x=r+5t\\). The new right-hand side is\n\\[\nAt=(y-Ar)/5=(1,2,-5,-9,-8,7,-3,11).\n\\]\nThe same elimination modulo \\(5\\) gives \\(a=2,\\ a+b+2h=0,\\ 3a+2b+4g+h=2,\\ 4a+b+2g+4h=2\\). Back-substitution gives \\(t\\equiv(2,1,-1,-1,2,-1,2,1)\\pmod 5\\).\n\nUsing these representatives in \\(r+5t\\), direct substitution gives \\((-10,10,-34,-39,-39,49,9,45)\\), the required right-hand side. Thus the candidate is the unique solution.\n\nANSWER: (9, 6, -4, -4, 8, -7, 8, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05e6e9aec2ec5408016b04c4d9ca6887d280c073317f3669e6",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 399,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2177,
+   "output_tokens_details": {
+    "reasoning_tokens": 1746
+   },
+   "total_tokens": 2576
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 31.856
+}

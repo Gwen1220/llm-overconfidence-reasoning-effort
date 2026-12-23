@@ -1,0 +1,139 @@
+{
+ "request_sha256": "233096176e34bc00037cdf0d30e811c072437a0d6c29cf8c02552d16d005efbd",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462750,
+  "created_at": 1795462730,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_04a391cf3256d9c2016b04964a3b4c87d2b1894ffe4663146c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_04a391cf3256d9c2016b04964de46887d2bf210754c469cb0b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04a391cf3256d9c2016b0496519f5c87d2b03a20bd81de423e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04a391cf3256d9c2016b049655316487d2953f2e191c75a007",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04a391cf3256d9c2016b049658c4d887d29d26421e86998414",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04a391cf3256d9c2016b04965beefc87d2bbb13d03efb83123",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting equation 4 from equation 1 gives \\(x_2=-6\\). Substituting this into the other equations and taking suitable sums and differences gives\n\\[\n\\begin{aligned}\nx_3+3x_4+x_5+7x_6&=21,\\\\\n-6x_3+x_5+4x_6&=3,\\\\\n3x_3-x_4-6x_5+x_6&=-24,\\\\\n8x_4+11x_5+2x_6&=81.\n\\end{aligned}\n\\]\nFrom the second equation, \\(x_5=3+6x_3-4x_6\\). Substitution into the others yields\n\\[\n7x_3+3x_4+3x_6=18,\\quad\nx_4+33x_3-25x_6=6,\\quad\n4x_4+33x_3-21x_6=24.\n\\]\nEliminating \\(x_4\\) gives \\(46x_3=39x_6\\) and \\(99x_3=79x_6\\), so \\(x_3=x_6=0\\). Then \\(x_4=6,\\ x_5=3\\), and substitution into equation 2 gives \\(x_1=7\\).\n\nANSWER: (7, -6, 0, 6, 3, 0)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_04a391cf3256d9c2016b04965bf9bc87d2902e4a127787f997",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 275,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2840,
+   "output_tokens_details": {
+    "reasoning_tokens": 2521
+   },
+   "total_tokens": 3115
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 20.069
+}

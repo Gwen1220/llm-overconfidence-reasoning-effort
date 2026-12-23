@@ -1,0 +1,235 @@
+{
+ "request_sha256": "8146efb3e46747bd445ab0bf9966d442e7fe3baa4f5e67a5e8b62166d74b05c8",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795463071,
+  "created_at": 1795462981,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05301d6c84dcfc64016b049745d64487d2a2d84c9ea1d670f5",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04974ad8b887d2b79f57c58e5f26e5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04974f001c87d2bd0258998994a942",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497530cb087d2b401e17ce8fc5b85",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b049757887887d2b5ddc89e523256b4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04975c27c087d29c7ebdc633e76906",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497609cdc87d2b157b86b1d716b58",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04976492ec87d288e538d0d413e717",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b049768bea487d2a12751de6260c94c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04976c3f3c87d2afc5f5f563fff179",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04976ff0e887d2bbf1d14ac72ece26",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497739e0887d29ec4c14c45020ebc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b049777ad7c87d2ad752dad8e6fe908",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04977c89e087d28c06898410b70098",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04978155fc87d288a28aad33d66c42",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497859acc87d2906964d9d2fb63dc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04978a00b487d2a20df7dcbee392d0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04978e349487d2a5ba2b5ffea7556f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497924ef087d2aeb811c2f57c280b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b0497960f9487d293ac6fda5597fd8a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b049799bdec87d2908b5741903efb11",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05301d6c84dcfc64016b04979d889c87d2ad2635c89866b500",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the first equation from the second gives\n\\[\nx_2=-42+x_4+2x_5+3x_6-7x_7.\n\\]\nSubstituting this into the remaining equations and eliminating \\(x_3\\) gives\n\\[\n\\begin{aligned}\n164x_4+195x_5+205x_6-658x_7&=3741,\\\\\n-80x_4-27x_5+185x_6-319x_7&=2895,\\\\\n108x_4+26x_5+154x_6-203x_7&=1996,\\\\\nx_4+8x_5+6x_6-2x_7&=-20.\n\\end{aligned}\n\\]\nUsing the last equation to substitute for \\(x_4\\), then eliminating \\(x_7\\), yields\n\\[\n\\begin{aligned}\n291061x_5+173147x_6&=-1462753,\\\\\n393433x_5+227981x_6&=-2007559.\n\\end{aligned}\n\\]\nSolving gives \\(x_5=-8,\\ x_6=5\\), and then \\(x_7=-6,\\ x_4=2\\). Back-substitution gives \\(x_3=3,\\ x_2=1,\\ x_1=8\\).\n\nANSWER: (8, 1, 3, 2, -8, 5, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05301d6c84dcfc64016b04979d988c87d2af5e46e8f03f3cf2",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 348,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 11206,
+   "output_tokens_details": {
+    "reasoning_tokens": 10876
+   },
+   "total_tokens": 11554
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 90.258
+}

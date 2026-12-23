@@ -1,0 +1,115 @@
+{
+ "request_sha256": "a9d605eefa0e731c343a0a7eeea30d47afaf3d98051c991f8a6dced59311a3d5",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459137,
+  "created_at": 1795459134,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_07bfa34516d0ed32016b04883e603c87d294a0adac41b26b0c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_07bfa34516d0ed32016b0488409a6887d288cfa96f1b90aaf9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract the third equation from the first to get \\(x_1+x_2-x_3=4\\). Using this in the first equation gives \\(x_1+x_2=-1\\), so \\(x_3=-5\\).\n\nFrom \\(x_1+x_2=-1\\), we have \\(x_1=-1-x_2\\). Substituting into \\(2x_1+5x_2=7\\) gives \\(x_2=3\\), hence \\(x_1=-4\\).\n\nANSWER: (-4, 3, -5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_07bfa34516d0ed32016b048840cb4487d29ada29dee60e01fd",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 128,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 376,
+   "output_tokens_details": {
+    "reasoning_tokens": 248
+   },
+   "total_tokens": 504
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 3.442
+}

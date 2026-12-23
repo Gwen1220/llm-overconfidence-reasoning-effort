@@ -1,0 +1,139 @@
+{
+ "request_sha256": "2b34e1cf2514c1bd8276a262d96ca0a65a416c9c1976215758858db3944d3a3c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460762,
+  "created_at": 1795460740,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05cb36ee37b7f2f4016b048e8416b887d294e285b74453df1c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05cb36ee37b7f2f4016b048e8802b487d2bfc0b92bb4d2d08d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05cb36ee37b7f2f4016b048e8bcd0c87d2a94a010637e901eb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05cb36ee37b7f2f4016b048e8f9a5887d29575c1172705aba4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05cb36ee37b7f2f4016b048e93668087d2bb22e05f858c516d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05cb36ee37b7f2f4016b048e96945487d2b018260c2f0ff106",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let the original equations be \\(A\\) through \\(F\\), in order, and use \\(C\\) to eliminate \\(x_1\\):\n\\[\n\\begin{aligned}\nG=A+3C &: x_2-6x_3+4x_4+14x_5-12x_6=43,\\\\\nH=B-3C &: 5x_2-2x_3-6x_4-17x_5+7x_6=-17,\\\\\nI=D-3C &: x_2-x_3-6x_4-13x_5+13x_6=30,\\\\\nJ=F+3C &: -5x_2+4x_4+13x_5-8x_6=35.\n\\end{aligned}\n\\]\nKeep \\(E\\) unchanged. The combinations \\(G-I,\\ H-5G,\\ J+5G\\), together with \\(E\\), give\n\\[\n\\begin{aligned}\n-5x_3+10x_4+27x_5-25x_6&=13,\\\\\n28x_3-26x_4-87x_5+67x_6&=-232,\\\\\n-30x_3+24x_4+83x_5-68x_6&=250,\\\\\n-3x_3-3x_4-x_5-4x_6&=42.\n\\end{aligned}\n\\]\nEliminating \\(x_3\\) yields\n\\[\n\\begin{aligned}\n45x_4+86x_5-55x_6&=-171,\\\\\n162x_4+289x_5-89x_6&=-480,\\\\\n54x_4+93x_5-28x_6&=-170.\n\\end{aligned}\n\\]\nTaking \\(6\\) times the first minus \\(5\\) times the third, and \\(5\\) times the second minus \\(18\\) times the first, gives\n\\[\n51x_5-190x_6=-176,\\qquad -103x_5+545x_6=678.\n\\]\nCombining these gives \\(8225x_6=16450\\), so \\(x_6=2\\), \\(x_5=4\\). The third equation then gives \\(x_4=-9\\). Substituting into \\(E\\) gives \\(x_3=-9\\); into \\(I\\), \\(x_2=-7\\); and into \\(C\\), \\(x_1=7\\).\n\nANSWER: (7, -7, -9, -9, 4, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05cb36ee37b7f2f4016b048e969e5887d2bbb70bb3421fbc3d",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 273,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3074,
+   "output_tokens_details": {
+    "reasoning_tokens": 2487
+   },
+   "total_tokens": 3347
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 22.921
+}

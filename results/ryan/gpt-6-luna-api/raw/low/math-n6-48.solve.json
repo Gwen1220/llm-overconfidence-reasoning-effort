@@ -1,0 +1,151 @@
+{
+ "request_sha256": "863387b5fa9c710686f51bcc9d4a223b0e7f415351390a6d61693d627ed06dea",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462766,
+  "created_at": 1795462737,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_049374795d0c2a7e016b049651a45c87d2ab054357ae0d0118",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b049655f40c87d2a5b5bcf83cbbfa01",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b049659ae8487d283ff2a5c82857cac",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b04965ddae487d284eaf8cdbb6ec77b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b049661570087d2afe2d29a904adf3f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b0496654ac087d2882e93300109d533",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b04966a1f5c87d2814c45be262e633b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_049374795d0c2a7e016b04966c5cfc87d2a1383ae3c498d66e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(x_5=2t\\), which must hold for integer unknowns by the first equation. Set \\(a=x_2,\\ b=x_3,\\ c=x_4,\\ d=x_6\\); then \\(x_1=2a+2b+5t\\). Substitution into the remaining equations, followed by elimination, gives\n\\[\n7b-61t-26c=261,\\qquad 27b-151t-74c=731,\n\\]\nand the second equation also gives\n\\[\n104c=38b-197t-1000.\n\\]\nThe first two relations imply \\(46b+147t=-77\\); combining the first with the last gives \\(10b+47t=-44\\). Eliminating \\(b\\) from these yields\n\\[\n346t=-627,\n\\]\nwhich is impossible for integer \\(t\\). Thus the stated system does not have an integer solution, contrary to the premise, so no answer tuple in the requested format exists.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_049374795d0c2a7e016b04966c6c6487d2835b5866fd9bc9a8",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 264,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3552,
+   "output_tokens_details": {
+    "reasoning_tokens": 3334
+   },
+   "total_tokens": 3816
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 28.799
+}

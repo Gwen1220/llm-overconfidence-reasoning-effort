@@ -1,0 +1,139 @@
+{
+ "request_sha256": "6868c65ca3a0dfda86fee6ed1aad3ebdfdff8240d9eae7a2b3bb617cfd22aae5",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460816,
+  "created_at": 1795460791,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0db965fa990dcfdc016b048eb7117087d28ba9fa271ae395e3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0db965fa990dcfdc016b048ebc6c8c87d2bbf61183aa32c8bc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db965fa990dcfdc016b048ec0bed487d2a778460c64bc0113",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db965fa990dcfdc016b048ec51f2c87d2a591f8d1743fcdca",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db965fa990dcfdc016b048ec9981c87d2b66a5df0bc6c643b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db965fa990dcfdc016b048ecec3f487d2a157cec7bb83bd8f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1\\) using the second equation, then eliminating \\(x_3\\) using the first, gives these equations in \\(a=x_2,\\ b=x_4,\\ c=x_5,\\ d=x_6\\):\n\\[\n\\begin{aligned}\n4a-3b-21c+17d&=294,\\\\\na-8b+45c-38d&=-400,\\\\\n-6a+35b-97c+96d&=626,\\\\\n12a-22b+73c-72d&=-207.\n\\end{aligned}\n\\]\nEliminating \\(a\\) and \\(b\\) from these yields\n\\[\n2404c-1631d=-26824,\\qquad -1331c+1370d=6959.\n\\]\nThus\n\\[\nc=\\frac{-26824(1370)+1631(6959)}\n        {2404(1370)-1631(1331)}\n =\\frac{-25\\,398\\,751}{1\\,122\\,619},\n\\]\nwhich is not an integer. Therefore the stated system does **not** have an integer solution, contrary to the premise, so no answer in the requested integer format exists.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0db965fa990dcfdc016b048eced43c87d28133a4f53bf0993e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 265,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2857,
+   "output_tokens_details": {
+    "reasoning_tokens": 2588
+   },
+   "total_tokens": 3122
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 25.895
+}

@@ -1,0 +1,133 @@
+{
+ "request_sha256": "c290d760aa8ab424cae542397c74a4749de3914383c9dcf83e185f3a095364cd",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795461119,
+  "created_at": 1795461101,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_076138ac6a733a91016b048fed8a2887d2bb5c3f8a6e9fe21e",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_076138ac6a733a91016b048ff304d487d2965842f61cb7992a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076138ac6a733a91016b048ff7da0887d2a57e3957af00e95d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076138ac6a733a91016b048ffcb85c87d299266b7a29e2e866",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076138ac6a733a91016b048ffe360887d299e97150b13459d6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Applying Gaussian elimination to the augmented matrix gives the reduced form\n\\[\n\\left[\\begin{array}{rrrrrrr|r}\n1&0&0&0&0&0&0&2\\\\\n0&1&0&0&0&0&0&-3\\\\\n0&0&1&0&0&0&0&1\\\\\n0&0&0&1&0&0&0&-2\\\\\n0&0&0&0&1&0&0&4\\\\\n0&0&0&0&0&1&0&-1\\\\\n0&0&0&0&0&0&1&3\n\\end{array}\\right].\n\\]\nThus,\nANSWER: (2, -3, 1, -2, 4, -1, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_076138ac6a733a91016b048ffe40b487d283e72ea99a796c01",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 347,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1897,
+   "output_tokens_details": {
+    "reasoning_tokens": 1709
+   },
+   "total_tokens": 2244
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 21.017
+}

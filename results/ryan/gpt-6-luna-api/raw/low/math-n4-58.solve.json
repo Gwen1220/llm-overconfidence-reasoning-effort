@@ -1,0 +1,139 @@
+{
+ "request_sha256": "6110233612f62aeb145f58a60d469fef02b3f7793366c6070b13990ecb76ca31",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462610,
+  "created_at": 1795462587,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0a6a6c747fe72583016b0495bb9ab887d2b60f600bb7133a05",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0a6a6c747fe72583016b0495c0798c87d28821e8df3ceab9be",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a6a6c747fe72583016b0495c49e5c87d2883876ce26e1c752",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a6a6c747fe72583016b0495c999a887d297565b01392506e1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a6a6c747fe72583016b0495ce44cc87d29692df4cd36fc887",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a6a6c747fe72583016b0495d0b69087d28d0a8659aa18270a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the first equation from the fourth gives \\(2x_2-3x_3=2\\). Also, combining the second equation with the third gives \\(8x_2-9x_3-10x_4=14\\). Using the first relation in the latter yields \\(3x_3-5x_4=3\\).\n\nThe fourth equation, together with the third and \\(2x_2-3x_3=2\\), gives \\(8x_3+13x_4=16\\). Solving these last two equations gives \\(x_3=119/79\\) and \\(x_4=24/79\\), so the system as written does **not** have an integer solution. Its unique solution is\n\\[\nx_1=-\\frac{295}{158},\\qquad x_2=\\frac{515}{158},\\qquad\nx_3=\\frac{119}{79},\\qquad x_4=\\frac{24}{79}.\n\\]\n\nANSWER: (-295/158, 515/158, 119/79, 24/79)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0a6a6c747fe72583016b0495d0c7ac87d2982a4711c718de60",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 165,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2631,
+   "output_tokens_details": {
+    "reasoning_tokens": 2389
+   },
+   "total_tokens": 2796
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 23.221
+}

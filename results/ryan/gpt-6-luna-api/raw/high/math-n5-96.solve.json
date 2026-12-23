@@ -1,0 +1,133 @@
+{
+ "request_sha256": "e75db08f39f8085a1f9ac71a3eb099c5ad6c8c03e470e013457406306f0f1951",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462707,
+  "created_at": 1795462689,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e37676138af24a6016b049621928887d2bb25dbd1bcb0781d",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e37676138af24a6016b049626030c87d2adced895c40faa4a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e37676138af24a6016b04962a197887d28d3e306330ecf0e2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e37676138af24a6016b04962dd52c87d2826b1a6914ab7ed9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e37676138af24a6016b049631738487d29961e54168d1cd9f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fifth equation,\n\\[\n4x_5=34+3x_1+3x_2.\n\\]\nSubstitute this into the first four equations (after multiplying each by \\(4\\)) to get\n\\[\n\\begin{aligned}\n-5x_1-x_2+16x_3-16x_4&=50,\\\\\n-7x_1+9x_2-4x_3+4x_4&=-66,\\\\\n-23x_1+5x_2+20x_3+4x_4&=94,\\\\\n11x_1-13x_2-4x_3+20x_4&=106.\n\\end{aligned}\n\\]\nCombining the first two gives \\(33x_1-35x_2=214\\). Let \\(q=x_3-x_4\\); the first equation gives \\(q=(50+5x_1+x_2)/16\\). Rewriting the last two in terms of \\(q\\) and eliminating \\(x_4\\) yields\n\\[\n-79x_1+49x_2+52q=-130,\n\\]\nso \\(251x_1-209x_2=1170\\). Together with \\(33x_1-35x_2=214\\), this gives \\(x_1=-2,\\ x_2=-8\\).\n\nThen \\(q=2\\). The fourth substituted equation gives \\(x_3=4,\\ x_4=2\\), and the fifth original equation gives \\(x_5=1\\).\n\nANSWER: (-2, -8, 4, 2, 1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e37676138af24a6016b04963183fc87d2835e1a22f568e117",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 202,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2427,
+   "output_tokens_details": {
+    "reasoning_tokens": 2064
+   },
+   "total_tokens": 2629
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.565
+}

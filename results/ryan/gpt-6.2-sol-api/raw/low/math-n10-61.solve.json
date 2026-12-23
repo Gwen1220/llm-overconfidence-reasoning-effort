@@ -1,0 +1,153 @@
+{
+ "request_sha256": "033b48552debb908cc910f27c5fbd1e40ff88753ad5a841ae640b2c74ddd2422",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615387,
+  "created_at": 1796615334,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0a752717a0cefdff016b162ca6574487d2a9fcf803e917a0f3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162caae45887d2920045e560cb548d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cb2d86087d296deb825ef93d64d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cbbb84487d2ad1d20f6b331fcba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cc368c087d28585eccf20614a7b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cca05f087d2a2eb14e22dd95a3e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cd17e8c87d28f5e3c9385116fc7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0a752717a0cefdff016b162cd9747c87d2a1b9b08b6de56261",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to finish the hand elimination. One useful check is to add equations 3, 4, 6, and 7 and divide by 2. This gives\n\\[\n-3x_2-2x_3-x_4-2x_5+3x_6+2x_7+3x_8+7x_{10}=-12.\n\\]\nIn particular, \\(x_2+x_4+x_6+x_8+x_{10}\\) must be even. This constrains the integer solution but does not determine the tuple.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0a752717a0cefdff016b162cd982fc87d2990e125951ef78ba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 565,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3370,
+   "output_tokens_details": {
+    "reasoning_tokens": 3242
+   },
+   "total_tokens": 3935
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 53.331
+}

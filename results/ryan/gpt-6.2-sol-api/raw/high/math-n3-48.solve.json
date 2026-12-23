@@ -1,0 +1,117 @@
+{
+ "request_sha256": "629582b2d31270f9505be1721e2425e83421155a4634e5600a45f99420cf9eba",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467332,
+  "created_at": 1795467328,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cf18a3746dcc5fb016b04a8400b2c87d28447b6abcdcd67e2",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cf18a3746dcc5fb016b04a842ad7c87d2a69e56d2e6a34bd4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract the third equation from the first: \\(9x_1-x_3=-21\\), so \\(x_3=9x_1+21\\). The third equation also gives \\(3x_2=-28-5x_1\\).\n\nMultiply the second equation by \\(3\\) and substitute:\n\\[\n-15x_1+4(-28-5x_1)-6(9x_1+21)=-60.\n\\]\nThis simplifies to \\(-89x_1=178\\), so \\(x_1=-2\\). Substituting back gives \\(x_2=-6\\) and \\(x_3=3\\).\n\nANSWER: (-2, -6, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cf18a3746dcc5fb016b04a842ad7887d2ab0ce747982e43ef",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 126,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 295,
+   "output_tokens_details": {
+    "reasoning_tokens": 138
+   },
+   "total_tokens": 421
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.731
+}

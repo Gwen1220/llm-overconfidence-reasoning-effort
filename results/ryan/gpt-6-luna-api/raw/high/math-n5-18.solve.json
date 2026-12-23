@@ -1,0 +1,133 @@
+{
+ "request_sha256": "db70a3c0c26287f12d5647e257324ec184a1e9bcfa9d66ba9d88e76f05f6ff44",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460325,
+  "created_at": 1795460309,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_00dcdd30bf510f8b016b048cd598f087d2b6123f02bf7ba577",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_00dcdd30bf510f8b016b048cd973e487d2995e82a7b5345c0f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00dcdd30bf510f8b016b048cdcc44487d2b49d5b358d9a0d5a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00dcdd30bf510f8b016b048ce0278487d2bfb3f7009a9f080f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00dcdd30bf510f8b016b048ce371f487d298a68ebf29f6be4b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(E_i\\) denote equation \\(i\\). Adding \\(E_2+E_4\\) and \\(E_4+E_5\\), then adding and subtracting the results, gives\n\\[\n10x_2+6x_3-3x_4=99,\\qquad\n2x_2-7x_4+2x_5=75.\n\\]\nFrom \\(E_1\\), \\(2x_2=51+5x_3+2x_4\\). Substituting into the first relation gives\n\\[\n31x_3+7x_4=-156.\n\\]\nThe second relation then gives \\(5x_3-5x_4+2x_5=24\\).\n\nAlso, \\(5E_3-E_4\\) gives \\(20x_2+13x_3+20x_4+22x_5=-105\\). Substituting the relations above yields\n\\[\n8x_3+95x_4=-879.\n\\]\nSolving these last two equations gives \\(x_4=-9,\\ x_3=-3\\). Then \\(E_1\\) gives \\(x_2=9\\), the relation \\(5x_3-5x_4+2x_5=24\\) gives \\(x_5=-3\\), and \\(E_4\\) gives \\(x_1=6\\).\n\nANSWER: (6, 9, -3, -9, -3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_00dcdd30bf510f8b016b048ce37c7487d2be3aeb5edbe30357",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 205,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2333,
+   "output_tokens_details": {
+    "reasoning_tokens": 2006
+   },
+   "total_tokens": 2538
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 16.271
+}

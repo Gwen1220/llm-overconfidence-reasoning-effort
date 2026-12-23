@@ -1,0 +1,147 @@
+{
+ "request_sha256": "623926a348727387c167f8e7ef9696431b33a794385ee2de9fd8746c3dc08444",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796597595,
+  "created_at": 1796597553,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_093af126487d0cf7016b15e731294887d2ba2b7de6a3024093",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e739905087d2a5e7f8d9b8b187cb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e740c60c87d282fe8292f12811bf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e747b1b087d2ac05f210a5b56ae2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e74df19487d28af3713aa409c822",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e75466ac87d28ea8208c986ec2b2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_093af126487d0cf7016b15e759e79887d2b2478b08f3c718fb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I didn’t finish the elimination reliably enough to give the nine integers. The first two elimination steps are as follows.\n\nSolving the first equation for \\(x_1\\) gives\n\\[\nx_1=41-5x_2+2x_3+4x_5+5x_6+5x_7+3x_9.\n\\]\nSubstituting this into the seventh equation gives\n\\[\n-2x_2-2x_4+4x_6+7x_7+x_9=48,\n\\]\nso\n\\[\nx_2=-24-x_4+2x_6+\\frac{7x_7+x_9}{2}.\n\\]\nThese substitutions reduce the problem to seven equations in \\(x_3,\\ldots,x_9\\), but I don’t have a verified solution to that reduced system.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_093af126487d0cf7016b15e759e79487d28625cc701eb0eb93",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 490,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3172,
+   "output_tokens_details": {
+    "reasoning_tokens": 2983
+   },
+   "total_tokens": 3662
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 42.825
+}

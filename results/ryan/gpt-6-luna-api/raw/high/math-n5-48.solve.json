@@ -1,0 +1,139 @@
+{
+ "request_sha256": "2e1e687e4f9aa8dfd4e22a381ca7d9b1d6fcd5be2c0d47605ee9acf4f20210e9",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462657,
+  "created_at": 1795462642,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0ed766d28185f61e016b0495f202f087d29c5336e720f5bfc3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0ed766d28185f61e016b0495f5a7c887d2af9c17e4c85cb885",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed766d28185f61e016b0495f9222c87d2a0be61056a5c017a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed766d28185f61e016b0495fc2d1487d2ab685d52c44c8694",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed766d28185f61e016b0495ffad0c87d28582163b3cfa0464",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed766d28185f61e016b049600025887d2bac51ce1f9d59195",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fourth equation,\n\\[\nx_3=-2-4x_1-3x_2+4x_4.\n\\]\nSubstituting into the other equations gives\n\\[\n\\begin{aligned}\n7x_1+8x_2-4x_5&=71,\\\\\n8x_1+7x_2-11x_4+4x_5&=-21,\\\\\n-7x_1-6x_2+4x_4+5x_5&=-52,\\\\\n-2x_1+5x_2-2x_4+4x_5&=-30.\n\\end{aligned}\n\\]\nAdding the first and third yields \\(x_5=19-2x_2-4x_4\\). Substitution then gives\n\\[\n\\begin{aligned}\n7x_1+16x_2+16x_4&=147,\\\\\n8x_1-x_2-27x_4&=-97,\\\\\n2x_1+3x_2+18x_4&=106.\n\\end{aligned}\n\\]\nSolving these gives \\(x_1=5,\\ x_2=2,\\ x_4=5\\). The expressions above then give \\(x_3=-8\\) and \\(x_5=-5\\).\n\nANSWER: (5, 2, -8, 5, -5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0ed766d28185f61e016b0496000bfc87d2a3df6ca1cc039ea9",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 210,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2432,
+   "output_tokens_details": {
+    "reasoning_tokens": 2116
+   },
+   "total_tokens": 2642
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 16.069
+}

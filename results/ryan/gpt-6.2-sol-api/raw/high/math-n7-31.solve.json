@@ -1,0 +1,135 @@
+{
+ "request_sha256": "830927ff6b9a8783a7b3fe9cef1a8014bb353e83a2d8adbd80e0b56bfa33e7a1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795468324,
+  "created_at": 1795468288,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_096ac569e6e33496016b04ac00c75487d29bb4ffd70691bb8d",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_096ac569e6e33496016b04ac0d26b487d2bc222c7c30055699",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_096ac569e6e33496016b04ac15d38c87d2ae6f2c6610a1d455",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_096ac569e6e33496016b04ac1fa1a087d2938bd18dbb7427a3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_096ac569e6e33496016b04ac211d4887d28d152be61000428f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Using equation 2 to eliminate \\(x_1\\), then the reduced equations 1, 4, and 7 to eliminate \\(x_2,x_5,x_3\\), respectively, gives\n\\[\n\\begin{aligned}\n27x_4+5x_6+5x_7&=-253,\\\\\n923x_4+201x_6+86x_7&=-8364,\\\\\n44x_4+45x_6-x_7&=-348.\n\\end{aligned}\n\\]\nSubstituting \\(x_7=348+44x_4+45x_6\\) into the first two equations and subtracting 19 times the first from the second gives the pair\n\\[\n247x_4+230x_6=-1993,\\qquad 14x_4-299x_6=-425.\n\\]\nThese nonproportional equations are satisfied by \\(x_4=-9,\\ x_6=1\\). Back-substitution gives \\(x_7=-3,\\ x_3=3,\\ x_5=-1,\\ x_2=2,\\ x_1=-8\\).\n\nANSWER: (-8, 2, 3, -9, -1, 1, -3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_096ac569e6e33496016b04ac211d4487d2a9e0768e78deab40",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 331,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1903,
+   "output_tokens_details": {
+    "reasoning_tokens": 1628
+   },
+   "total_tokens": 2234
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 35.879
+}

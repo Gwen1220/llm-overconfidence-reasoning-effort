@@ -1,0 +1,205 @@
+{
+ "request_sha256": "59f4bac5c70e3b7394cbe4e7638308319567ecc20e32ddaf0153d808711e296f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462936,
+  "created_at": 1795462894,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_009301e664f77c74016b0496eea61c87d28879dd8734e587ae",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496f1c30887d2a1dbd69f578f6b98",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496f3f7c487d2a81acbd7d7d401bc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496f62e1887d2b49d333a56249d59",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496f8b8d487d28bf0eabb2fd53b65",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496fbf20487d290e78790ab4fc80e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0496fedffc87d2903769d0ac63a8af",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b049701f26c87d2965decf7f0f99767",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b049704d19087d2bd907c01cad5466e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b049706d8b087d2a041406cfb3cebbe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b04970952f487d2a1a71da98d74998d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b04970bcbbc87d29e40baf5e82956aa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b04970e749c87d2979769d2f41f0c52",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b049710a5fc87d28ed18530718151ba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b04971360d087d2afb93276e00050fe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b0497163cd087d2bd0b3bbe2bcead16",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009301e664f77c74016b049716734087d2b11690f9dd7f407e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6,\\ g=x_7\\). The second equation gives\n\\[\nx_1=18+4c-5d+5e-f-5g.\n\\]\nUsing this in the other equations, the fifth equation gives\n\\[\nx_2=50+9c-14d+14e-3f-12g.\n\\]\nThe first equation then gives \\(c=-8-6d+9e-4f-9g\\). Substituting these into the remaining equations reduces the system to\n\\[\n\\begin{aligned}\n-173d+241e-97f-229g&=85,\\\\\n-235d+340e-143f-329g&=128,\\\\\n-223d+316e-122f-306g&=185,\\\\\n-447d+620e-255f-617g&=156.\n\\end{aligned}\n\\]\nEliminating \\(d\\) yields\n\\[\n\\begin{aligned}\n2185e-1944f-3102g&=2169,\\\\\n925e+525f-1871g&=13050,\\\\\n467e+756f+4378g&=11007.\n\\end{aligned}\n\\]\nCombining these equations gives\n\\[\n\\begin{aligned}\n589065f-243757g&=5301585=589065\\cdot9,\\\\\n454125f+4923407g&=4087125=454125\\cdot9.\n\\end{aligned}\n\\]\nThese imply \\(g=0\\), then \\(f=9\\). Substitution gives \\(e=9,\\ d=7,\\ c=-5,\\ x_2=6,\\ x_1=-1\\). Direct substitution verifies the solution.\n\nANSWER: (-1, 6, -5, 7, 9, 9, 0)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_009301e664f77c74016b049716856087d28b7ae701e4bfcc14",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 341,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 8238,
+   "output_tokens_details": {
+    "reasoning_tokens": 7812
+   },
+   "total_tokens": 8579
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 42.138
+}

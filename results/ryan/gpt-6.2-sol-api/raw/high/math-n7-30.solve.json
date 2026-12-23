@@ -1,0 +1,129 @@
+{
+ "request_sha256": "58f7067ecd860f9d858a4b0452b0771b9a1396adb10cd57cfdf3a5dd7666f20a",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795468312,
+  "created_at": 1795468284,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0620e7ee0c12025c016b04abfc7bd887d299f503c50c6810df",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0620e7ee0c12025c016b04ac04e5b487d2a66d050335bdf672",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0620e7ee0c12025c016b04ac0e6f8c87d2b7bb378bd8e4b403",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0620e7ee0c12025c016b04ac130e3487d2a779add3fbda461e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Write \\((a,b,c,d,e,f)=(x_2,x_3,x_4,x_5,x_6,x_7)\\). The first and fourth equations give\n\\[\nx_1=-11-3a+2b-c-3e-3f,\\qquad b=-67-6a+d-e-5f.\n\\]\nSubstitute these into the other equations. Adding the reduced sixth and seventh equations gives \\(2d=51+5a+4e+4f\\). Using this to eliminate \\(d\\) leaves\n\\[\n\\begin{aligned}\n11a+3c+14e+12f&=-100,\\\\\n79a+2c+8e+66f&=-719,\\\\\n-125a-4c-4e-104f&=1169,\\\\\n32a+4c+8e+33f&=-337.\n\\end{aligned}\n\\]\nTaking \\(2R_2+R_3,\\ R_3+R_4,\\) and \\(4R_1-3R_4\\) eliminates \\(c\\), giving\n\\[\n33a+12e+28f=-269,\\quad -93a+4e-71f=832,\\quad -52a+32e-51f=611.\n\\]\nEliminating \\(e\\) gives \\(312a+241f=-2765\\) and \\(692a+517f=-6045\\). Subtracting twice the first from the second gives \\(68a+35f=-515\\); subtracting five times this new equation from the first gives \\(-14a+33f=-95\\).\n\nThese last two equations give \\(a=f=-5\\). Back-substitution gives \\(e=3,\\ c=-9,\\ d=9,\\ b=-6,\\ x_1=7\\).\n\nANSWER: (7, -5, -6, -9, 9, 3, -5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0620e7ee0c12025c016b04ac13237c87d2bece9cbc66104a09",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 330,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1728,
+   "output_tokens_details": {
+    "reasoning_tokens": 1306
+   },
+   "total_tokens": 2058
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 28.252
+}

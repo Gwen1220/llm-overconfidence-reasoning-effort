@@ -1,0 +1,133 @@
+{
+ "request_sha256": "5b97864868fa3841fd6c73bee5ad06abe4f0edecdb81ec6490de9566314cb854",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462778,
+  "created_at": 1795462762,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0f964f855eaae685016b04966a64bc87d28e2a49e1304a90ca",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0f964f855eaae685016b04966e41bc87d295942c064d6b2e0e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f964f855eaae685016b049671e45087d299ee8e652c60ec47",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f964f855eaae685016b049676272487d2b81399639be19b12",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0f964f855eaae685016b0496790d6887d2a0a9083bd57344df",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Equations 1 and 4 give\n\\[\na=124+11c+2d+9e,\\qquad b=-107-7c-7e.\n\\]\nSubstituting these into the other equations yields\n\\[\n\\begin{aligned}\n15c+10d+4e+5f&=-132,\\\\\n38c+d+32e&=-481,\\\\\n12c-d+13e+2f&=-195,\\\\\n58c+10d+47e-f&=-686.\n\\end{aligned}\n\\]\nEliminating \\(d,f\\) gives\n\\[\n198c+167e=-2524,\\qquad 1975c+1681e=-25298.\n\\]\nSubtracting ten times the first equation from the second gives \\(-5c+11e=-58\\), so \\(c=-6,\\ e=-8\\). The reduced equations then give \\(d=3,\\ f=-8\\), and the expressions for \\(a,b\\) give \\(a=-8,\\ b=-9\\).\n\nANSWER: (-8, -9, -6, 3, -8, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0f964f855eaae685016b049679162887d2afe2308d7efff4a7",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 250,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2232,
+   "output_tokens_details": {
+    "reasoning_tokens": 1949
+   },
+   "total_tokens": 2482
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 16.702
+}

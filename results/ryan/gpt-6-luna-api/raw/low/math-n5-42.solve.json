@@ -1,0 +1,139 @@
+{
+ "request_sha256": "8976bc5d06f072f239836a5ff1a191affafb5b1d42a098bf0c1e7d35874bb7c6",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462659,
+  "created_at": 1795462634,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0491d975dfe70a24016b0495ea85a487d29599312dce40d4fc",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0491d975dfe70a24016b0495ef8d8487d280c52dd86345f88b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0491d975dfe70a24016b0495f3a72487d28174e286fdb60c10",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0491d975dfe70a24016b0495f823a087d2932847a36ca5bdde",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0491d975dfe70a24016b0495fcb0f487d2975f5b308cfaa982",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0491d975dfe70a24016b04960197b487d2a43a2b132f97d976",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1\\) from the equations gives, among others,\n\\[\n\\begin{aligned}\n-5x_3+2x_4+45x_5&=-231,\\\\\n69x_3-60x_4-81x_5&=-9,\\\\\n27x_3+3x_4-57x_5&=90.\n\\end{aligned}\n\\]\nThe last equation gives \\(x_4=30-9x_3+19x_5\\). Substitution into the first two yields\n\\[\n23x_3-83x_5=291,\\qquad 203x_3-407x_5=597,\n\\]\nso \\(x_5=-2519/416\\), which is not an integer. Thus the stated claim that every unknown is an integer is inconsistent with the equations.\n\nSolving the system as written gives:\nANSWER: (-779/416, -93/208, -3827/416, -469/208, -2519/416)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0491d975dfe70a24016b049601add087d289e424a1d15b02ff",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 224,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2816,
+   "output_tokens_details": {
+    "reasoning_tokens": 2588
+   },
+   "total_tokens": 3040
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 25.109
+}

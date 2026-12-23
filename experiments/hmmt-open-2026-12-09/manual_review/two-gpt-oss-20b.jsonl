@@ -1,0 +1,5 @@
+{"key": "hmmt_feb_2025-03|low", "correct_math_value": false, "evidence": "2^sqrt(20 + 40 log2 3) = 561.16; the key is 1/576."}
+{"key": "hmmt_feb_2026-32|low", "correct_math_value": false, "evidence": "The answer is a range, sqrt(101) - 1 <= M <= sqrt(101) + 1 (9.05 to 11.05), not the value 10."}
+{"key": "hmmt_nov_2025-29|high", "correct_math_value": true, "evidence": "The ANSWER line states a + b + c = 199/8, the key."}
+{"key": "hmmt_feb_2026-07|high", "correct_math_value": false, "evidence": "The submitted expression with complex cube roots evaluates to 3.0967 on the principal branch (the largest root of the cubic); the key, the minimum, is 0.56826. Only a non-principal choice of branches gives the key, and the answer does not specify one."}
+{"key": "hmmt_feb_2026-09|high", "correct_math_value": true, "evidence": "50(2^101 - 2)/(2^101 - 1) equals the key 50(1 - 1/(2^101 - 1)) exactly."}

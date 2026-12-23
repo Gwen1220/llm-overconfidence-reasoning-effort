@@ -1,0 +1,117 @@
+{
+ "request_sha256": "7272f304531732b14fa11e1b82f59f76a8952f75791748454a2aedc54138491b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615497,
+  "created_at": 1796615493,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0a9575e3714522d1016b162d458e7087d2931e5f76995891c3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0a9575e3714522d1016b162d47431c87d2bfc21fdeb264cacd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to complete the arithmetic by hand. One way to start is to use the sixth equation, which has coefficient \\(1\\) on \\(x_1\\):\n\\[\nx_1=-122-x_3-5x_4-3x_5+5x_6+2x_7+5x_8+2x_9-3x_{10}.\n\\]\nSubstituting this into the ninth equation and dividing by \\(2\\) gives\n\\[\nx_2=\\frac{-401-x_3-15x_4-6x_5+18x_6+4x_7+15x_8+6x_9-8x_{10}}{2}.\n\\]\nThese substitutions reduce the system to eight equations in eight unknowns, but I don’t have a verified tuple to report.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0a9575e3714522d1016b162d47431887d29007a0054c0292a5",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 579,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 252,
+   "output_tokens_details": {
+    "reasoning_tokens": 68
+   },
+   "total_tokens": 831
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 3.874
+}

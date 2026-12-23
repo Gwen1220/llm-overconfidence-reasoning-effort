@@ -1,0 +1,133 @@
+{
+ "request_sha256": "89ee2fe669c3c8057ec651bd5578387fa2c3b59795e3f6ac696cb855cc20364f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462821,
+  "created_at": 1795462805,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_02c6cacdea5c19ba016b049695c76c87d28321d7d042421db2",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_02c6cacdea5c19ba016b04969a766087d2a23825c4bffea6f1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02c6cacdea5c19ba016b04969e0e9487d2bbfd0b866eb07b6f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02c6cacdea5c19ba016b0496a2265c87d2b473f5e46dae3b45",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02c6cacdea5c19ba016b0496a332d087d2876481eb68a4e4bb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Subtracting the second equation from the fifth, and taking suitable combinations of the original equations, gives\n\\[\n\\begin{aligned}\nc-8d+4e+6f&=-78,\\\\\n2b+9d-3e-7f&=69,\\\\\n35b+13c+19d-e+f&=-100,\\\\\n23b-7c+5d+9e+5f&=-36.\n\\end{aligned}\n\\]\nUsing the first two of these in the original first equation and in the third and fourth displayed equations yields\n\\[\n17d-13e-15f=187,\\quad\n69d+e-91f=587,\\quad\n-309d+143e+255f=-2751.\n\\]\nSolving gives \\(d=2,\\ e=-6,\\ f=-5\\). Then the earlier equations give \\(b=-2,\\ c=-8\\), and the second original equation gives \\(a=5\\).\n\nANSWER: (5, -2, -8, 2, -6, -5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_02c6cacdea5c19ba016b0496a33d4c87d2bdca88ba74665a02",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 266,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1944,
+   "output_tokens_details": {
+    "reasoning_tokens": 1675
+   },
+   "total_tokens": 2210
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.75
+}

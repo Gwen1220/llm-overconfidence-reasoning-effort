@@ -1,0 +1,6 @@
+{problem}
+
+Give a brief justification and your best final mathematical answer. No calculator, code, or outside sources are available.
+
+End with this line:
+ANSWER: <your final mathematical answer>

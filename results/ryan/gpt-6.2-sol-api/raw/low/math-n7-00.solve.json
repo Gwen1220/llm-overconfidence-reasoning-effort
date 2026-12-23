@@ -1,0 +1,129 @@
+{
+ "request_sha256": "4dda1152f007445f5b0ff034012bc8da72da2f4791dbd0d6a4ea6167d5e611f7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795466824,
+  "created_at": 1795466794,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0b0ec516d6e9155f016b04a62a789487d2ba3d03e34cd41f46",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0b0ec516d6e9155f016b04a63026a087d2a6a16823a1f17af8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0b0ec516d6e9155f016b04a63bbd2c87d28b93612f6c46645a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0b0ec516d6e9155f016b04a6461c4887d2a6309905d7edf4e8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Since the system has exactly one solution, it suffices to verify the candidate \\((-3,3,-8,-7,9,-7,8)\\). Substituting into the seven left-hand sides gives, in order,\n\\[\n\\begin{aligned}\n-6-3+40-7-9-21+8&=2,\\\\\n12-24-35-36-28+40&=-71,\\\\\n15-9-16-28-27+35+40&=10,\\\\\n3-6+16+45-35+32&=55,\\\\\n15-8+28+21-8&=48,\\\\\n9-3-40-7+45-14+40&=30,\\\\\n6-15-32-7+27+21-32&=-32.\n\\end{aligned}\n\\]\nAll seven right-hand sides match.\n\nANSWER: (-3, 3, -8, -7, 9, -7, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0b0ec516d6e9155f016b04a6461c4887d2810bd5b4f3c668fe",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 333,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1381,
+   "output_tokens_details": {
+    "reasoning_tokens": 1161
+   },
+   "total_tokens": 1714
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 30.708
+}

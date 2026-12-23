@@ -1,0 +1,123 @@
+{
+ "request_sha256": "cd5e4b9d672849f3f0ff7a835b37d255f092393d0757f51ad4a2c212e7a554d3",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615763,
+  "created_at": 1796615758,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cdd06bd52270b3f016b162e4ea57c87d29c0550e07bc4ee12",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cdd06bd52270b3f016b162e4fc63087d29f24344fe4fd21a6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cdd06bd52270b3f016b162e513f1087d2a49283de7447966e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "A way to do this by hand is to use the third equation to eliminate \\(x_2\\):\n\\[\nx_2=38-5x_3-2x_4-2x_5-x_6-2x_7-5x_8-2x_9+4x_{10}.\n\\]\nSubstituting this into the fifth equation and solving for \\(x_1\\) gives\n\\[\nx_1=-3x_3-3x_4+x_5-4x_6-7x_7-4x_8-5x_9+9x_{10}.\n\\]\nThese are both integer elimination steps, so they introduce no fractions. I wasn’t able to finish reducing the remaining eight equations and verify the integer tuple.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cdd06bd52270b3f016b162e513f0c87d2a218a0e935ddb689",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 578,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 249,
+   "output_tokens_details": {
+    "reasoning_tokens": 79
+   },
+   "total_tokens": 827
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.907
+}

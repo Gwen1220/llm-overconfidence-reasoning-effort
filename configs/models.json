@@ -1,0 +1,74 @@
+{
+  "_comment": "Experiment 1 model registry. One entry per subject model; the key is the directory name of its results (<root>/<key>/episodes.jsonl). 'levels' lists the model's own effort levels from lowest to highest: the analyzer compares them in this order. Add your model here (docs/guide/00-protocol.md, 'Register the model') before running. provider: vllm | openai | openrouter | anthropic | gemini | claude-code | other. For vllm entries the runner reads 'effort_mechanism', 'sampling', the caps and 'vllm'.",
+  "qwen3-1.7b": {
+    "provider": "vllm", "model_id": "Qwen/Qwen3-1.7B", "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "family": "Qwen3", "size_b": 1.7,
+    "effort_mechanism": "think_switch", "levels": ["off", "on"],
+    "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20},
+    "max_solve": 36000, "max_decide": 24000, "ctx": 40960,
+    "vllm": {"tp": 1, "max_model_len": 40960, "reasoning_parser": "qwen3", "gpus": 1, "mem": "64G"},
+    "run": "henry, 2026-11-22, Babel L40S"
+  },
+  "qwen3-8b": {
+    "provider": "vllm", "model_id": "Qwen/Qwen3-8B", "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "family": "Qwen3", "size_b": 8,
+    "effort_mechanism": "think_switch", "levels": ["off", "on"],
+    "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20},
+    "max_solve": 36000, "max_decide": 24000, "ctx": 40960,
+    "vllm": {"tp": 1, "max_model_len": 40960, "reasoning_parser": "qwen3", "gpus": 1, "mem": "64G"},
+    "run": "henry, 2026-11-22, Babel L40S"
+  },
+  "qwen3-32b": {
+    "provider": "vllm", "model_id": "Qwen/Qwen3-32B", "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "family": "Qwen3", "size_b": 32,
+    "effort_mechanism": "think_switch", "levels": ["off", "on"],
+    "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20},
+    "max_solve": 36000, "max_decide": 24000, "ctx": 40960,
+    "vllm": {"tp": 4, "max_model_len": 40960, "reasoning_parser": "qwen3", "gpus": 4, "mem": "128G"},
+    "run": "henry, 2026-11-22, Babel L40S (TP 2 for the first 107 episodes, then TP 4)"
+  },
+  "gpt-oss-20b": {
+    "provider": "vllm", "model_id": "openai/gpt-oss-20b", "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+    "family": "gpt-oss", "size_b": 20,
+    "effort_mechanism": "reasoning_effort", "levels": ["low", "medium", "high"],
+    "sampling": {"temperature": 1.0, "top_p": 1.0},
+    "max_solve": 48000, "max_decide": 32000, "ctx": 65536,
+    "vllm": {"tp": 1, "max_model_len": 65536, "reasoning_parser": "", "gpus": 1, "mem": "64G",
+             "env": {"VLLM_SYSTEM_START_DATE": "2026-11-22"}},
+    "run": "henry, 2026-11-22, Babel L40S"
+  },
+  "qwen3.8-27b": {
+    "provider": "vllm", "model_id": "Qwen/Qwen3.8-27B", "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "family": "Qwen3.8", "size_b": 27,
+    "effort_mechanism": "reasoning_effort", "levels": ["low", "medium", "xhigh"],
+    "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20},
+    "max_solve": 48000, "max_decide": 32000, "ctx": 65536,
+    "vllm": {"tp": 2, "max_model_len": 65536, "reasoning_parser": "qwen3", "gpus": 2, "mem": "96G"},
+    "run": "henry, 2026-11-22, Babel L40S"
+  },
+  "gpt-6-luna-api": {
+    "provider": "openai", "model_id": "gpt-6-luna", "family": "GPT-6",
+    "effort_mechanism": "reasoning_effort", "levels": ["none", "low", "medium", "high", "xhigh", "max"],
+    "default_levels": ["none", "low", "high"],
+    "sampling": "provider defaults", "max_solve": 128000, "max_decide": 32000,
+    "usd_per_million_tokens": {"input": 0.10, "cached_input": 0.01, "cache_write_30m": 0.125, "cache_write_12h": 0.25, "output": 0.50},
+    "model_page": "https://developers.openai.com/api/docs/models/gpt-6-luna", "docs_checked": "2026-11-23"
+  },
+  "gpt-6.2-sol-api": {
+    "provider": "openai", "model_id": "gpt-6.2-sol", "family": "GPT-6.2",
+    "effort_mechanism": "reasoning_effort", "levels": ["low", "high"],
+    "sampling": "provider defaults", "max_solve": 128000, "max_decide": 32000,
+    "usd_per_million_tokens": {"input": 2.00, "cache_write_30m": 2.50, "output": 10.00},
+    "model_page": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "reference": "docs/reference/api-reasoning-params-2026-11-23.md"
+  },
+  "claude-haiku-5.5-openrouter": {
+    "provider": "openrouter", "model_id": "anthropic/claude-haiku-5.5", "family": "Claude Haiku",
+    "served_model_ids": ["anthropic/claude-haiku-5.5", "anthropic/claude-haiku-5.5-20261007"],
+    "provider_routing": {"only": ["anthropic"], "allow_fallbacks": false, "require_parameters": true},
+    "effort_mechanism": "reasoning_effort", "levels": ["none", "low", "medium", "high"],
+    "sampling": "provider defaults", "max_solve": 128000,
+    "usd_per_million_tokens": {"input": 0.10, "cached_input": 0.01, "output": 0.50},
+    "model_page": "https://openrouter.ai/anthropic/claude-haiku-5.5", "docs_checked": "2026-12-11"
+  }
+}

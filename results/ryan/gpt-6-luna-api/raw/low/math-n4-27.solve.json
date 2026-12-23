@@ -1,0 +1,115 @@
+{
+ "request_sha256": "70b22734872fad7474dc41ae5d6dbc4e20786a84852c8d71bdfcedd9b249677a",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462575,
+  "created_at": 1795462571,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e93369c86557aca016b0495aaa9a087d284961554baa1417b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e93369c86557aca016b0495ae4fec87d2957905f4c8541b3e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4\\). The first equation gives\n\\[\nc=2a+2b-2d-9.\n\\]\nSubstituting into the other three equations yields\n\\[\n13a+7b-6d=46,\\quad 2a+3b-3d=-7,\\quad 11a+12b-12d=-7.\n\\]\nSet \\(t=b-d\\). The last two equations become \\(2a+3t=-7\\) and \\(11a+12t=-7\\), giving \\(a=7,\\ t=-7\\). The first then gives \\(b=-3\\), so \\(d=4\\), and the expression for \\(c\\) gives \\(c=-9\\).\n\nANSWER: (7, -3, -9, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e93369c86557aca016b0495ae5b8087d28874c9a82e428b2d",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 174,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 617,
+   "output_tokens_details": {
+    "reasoning_tokens": 425
+   },
+   "total_tokens": 791
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 5.317
+}

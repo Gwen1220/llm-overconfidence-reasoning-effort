@@ -1,0 +1,139 @@
+{
+ "request_sha256": "384eb73456c9aedbba948652ed8461ec63d37c0dd4ff2e24e626dabed4fbb7ce",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460630,
+  "created_at": 1795460609,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_03b2ab125cc8b351016b048e015bf887d2b7e1e7909ceae5e7",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_03b2ab125cc8b351016b048e06514c87d2b7e5fdb48148aff0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03b2ab125cc8b351016b048e09862c87d29a512d9d86cfc796",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03b2ab125cc8b351016b048e0db2d087d2be626af81b6c7f37",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03b2ab125cc8b351016b048e11531887d2ad31e52482e6f433",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03b2ab125cc8b351016b048e14b7d887d29d44484bec9f148c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_5,\\ v=x_6\\). The first equation gives\n\\[\nx_4=-28-4x_1-3y+2w+3v.\n\\]\nSubstituting this into the other five equations, then eliminating \\(x_1\\), gives\n\\[\n\\begin{aligned}\n20y+19z+w-7v&=62,\\\\\n3y+10z+6w+2v&=57,\\\\\n115y+85z-7w-60v&=183,\\\\\n55y+48z-12w-34v&=105.\n\\end{aligned}\n\\]\nEliminating \\(w\\) yields\n\\[\n117y+104z-44v=315,\\quad\n255y+218z-109v=617,\\quad\n295y+276z-118v=849.\n\\]\nCombining these gives \\(1533y+1744z=7187\\) and \\(413y+64z=-93\\), so \\(y=-1,\\ z=5\\). Back-substitution gives \\(v=2,\\ w=1,\\ x_1=-3,\\ x_4=-3\\).\n\nANSWER: (-3, -1, 5, -3, 1, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_03b2ab125cc8b351016b048e14c7d487d2939ee916af4dab54",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 265,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2731,
+   "output_tokens_details": {
+    "reasoning_tokens": 2440
+   },
+   "total_tokens": 2996
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 21.581
+}

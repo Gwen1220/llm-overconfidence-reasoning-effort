@@ -1,0 +1,121 @@
+{
+ "request_sha256": "4551192cbbb53f056f81cd058c92c0955e2329bbeb95f41b4c1ac2778428c494",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462618,
+  "created_at": 1795462611,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0eda99668b6a0a82016b0495d3955487d2a766e98a551314ac",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0eda99668b6a0a82016b0495d8055087d2b852b410c835c232",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0eda99668b6a0a82016b0495d8a24c87d29978e6735b26f25b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_4\\). Combining \\(3\\) times the third equation with the fourth, and \\(3\\) times the first with \\(5\\) times the second, gives\n\\[\n7y-3z+6w=-12,\\qquad 13y-4z+2w=2.\n\\]\nCombining \\(3\\) times the first equation with \\(5\\) times the fourth also gives\n\\[\n31y+12z+24w=-96.\n\\]\nThe last equation plus three times the second gives \\(70y+30w=-90\\), or \\(7y+3w=-9\\). Three times the second minus four times the first gives \\(11y-18w=54\\). Solving these yields \\(y=0,\\ w=-3\\). Substituting into \\(13y-4z+2w=2\\) gives \\(z=-2\\). The fourth original equation then gives \\(x_1=-2\\).\n\nANSWER: (-2, 0, -2, -3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0eda99668b6a0a82016b0495d8b64087d2beeaf9b74954c471",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 821,
+   "output_tokens_details": {
+    "reasoning_tokens": 584
+   },
+   "total_tokens": 990
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 7.146
+}

@@ -1,0 +1,129 @@
+{
+ "request_sha256": "51ed262f2359debe85ce3bd54fa877fb1be97e2e4f9d7908d04877d35681c051",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796596717,
+  "created_at": 1796596710,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0c081f9bb4e105ec016b15e3e6106087d2b909bd81258dae99",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0c081f9bb4e105ec016b15e3e969c487d2bc63d54885562e83",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c081f9bb4e105ec016b15e3eae1b887d29f3e6ba631aa89c1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c081f9bb4e105ec016b15e3ec179087d2897bb132d4b3c4db",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to complete the hand elimination. The eighth equation gives\n\\[\nx_2=10+x_3+2x_4-2x_6-3x_8.\n\\]\nSubstituting this into the third equation cancels \\(x_3\\) and gives\n\\[\n-2x_1-6x_4-2x_5+5x_6+x_7+3x_8-x_9=13.\n\\]\nThis lets you eliminate \\(x_7\\) as well, reducing the system to seven equations in seven unknowns. I don’t have a verified tuple to report.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0c081f9bb4e105ec016b15e3ec21bc87d2a83c93e6d87e57bf",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 464,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 568,
+   "output_tokens_details": {
+    "reasoning_tokens": 428
+   },
+   "total_tokens": 1032
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 7.909
+}

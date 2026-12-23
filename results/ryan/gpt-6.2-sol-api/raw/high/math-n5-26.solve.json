@@ -1,0 +1,117 @@
+{
+ "request_sha256": "11da62e3c5fd0266c0ef25f603dabd0b60505df8756ce5cbf504091d4ec6c439",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467578,
+  "created_at": 1795467564,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0d3fa99ba55c08b7016b04a92cd35887d29c47de05149ff19b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0d3fa99ba55c08b7016b04a937efc087d28cabca2d3b48e586",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the first equation from the third gives\n\\[\n9x_1-4x_2-4(x_4-x_5)=28.\n\\]\nMultiplying this by \\(5\\) and adding \\(4\\) times the second equation eliminates \\(x_4-x_5\\), leaving \\(53x_1-40x_2=68\\).\n\nA small integer pair satisfying this is \\(x_1=-4,\\ x_2=-7\\). With that pair, the second equation gives \\(x_4=x_5-9\\), and the fourth gives \\(x_3=14-3x_5\\). Substituting into the first gives\n\\[\n-4(14-3x_5)+5x_5=-5,\n\\]\nso \\(17x_5=51\\). Thus \\(x_5=3,\\ x_3=5,\\ x_4=-6\\).\n\nThe five left-hand sides evaluate to \\((-55,-18,-27,-22,-4)\\), so this is the unique solution.\n\nANSWER: (-4, -7, 5, -6, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0d3fa99ba55c08b7016b04a938014087d28876934a5c3b5b32",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 206,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 744,
+   "output_tokens_details": {
+    "reasoning_tokens": 500
+   },
+   "total_tokens": 950
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 14.04
+}

@@ -1,0 +1,115 @@
+{
+ "request_sha256": "4ae6168a1aefdb8338434d901ab98e615c873cf859915e87dd8106fd1881f136",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462566,
+  "created_at": 1795462564,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0323b618775a0c68016b0495a46f2087d2878e3d6e4616ad6f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0323b618775a0c68016b0495a5c98087d2a1461362fd0f50a6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the first two equations,\n\\[\nx_1=4x_2-12,\\qquad x_3=2x_2-17.\n\\]\nSubstitute into the third:\n\\[\n3(4x_2-12)+5x_2-2(2x_2-17)=50,\n\\]\nso \\(13x_2-2=50\\), giving \\(x_2=4\\). Thus \\(x_1=4\\) and \\(x_3=-9\\).\n\nANSWER: (4, 4, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0323b618775a0c68016b0495a5da8087d2a72df79960f36a92",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 121,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 263,
+   "output_tokens_details": {
+    "reasoning_tokens": 138
+   },
+   "total_tokens": 384
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 2.62
+}

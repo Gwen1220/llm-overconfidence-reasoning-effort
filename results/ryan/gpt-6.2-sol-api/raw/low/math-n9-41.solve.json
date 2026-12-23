@@ -1,0 +1,141 @@
+{
+ "request_sha256": "36a5bba912af908b3aee26e60ba8bb8ec9d4feaa4c61ab05cfcf33472a40ec02",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796596766,
+  "created_at": 1796596737,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_056b44f5c8c59d82016b15e401ab0887d2b1032be9169361e0",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_056b44f5c8c59d82016b15e408f21487d29003727284f671c2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_056b44f5c8c59d82016b15e40ad41c87d28d8e7b6b86af333d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_056b44f5c8c59d82016b15e4113d4c87d285ac273993407199",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_056b44f5c8c59d82016b15e415ed4c87d2b824edb725e9aebc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_056b44f5c8c59d82016b15e41cc15487d28b8e0c5bbefd0b09",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I didn’t complete the hand elimination reliably, so I can’t give a verified solution. One useful first step is to subtract the first equation from the second and sixth equations, eliminating both \\(x_1\\) and \\(x_2\\):\n\\[\n\\begin{aligned}\n5x_3+6x_4+8x_5+x_6+2x_7+4x_8-x_9&=-65,\\\\\n4x_3-2x_4+9x_5+x_6+8x_7+9x_8-9x_9&=-110.\n\\end{aligned}\n\\]\nSubtracting these two equations then eliminates \\(x_6\\):\n\\[\n-x_3-8x_4+x_5+6x_7+5x_8-8x_9=-45.\n\\]",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_056b44f5c8c59d82016b15e41cce8087d28890099178600105",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 479,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2184,
+   "output_tokens_details": {
+    "reasoning_tokens": 1996
+   },
+   "total_tokens": 2663
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 29.276
+}

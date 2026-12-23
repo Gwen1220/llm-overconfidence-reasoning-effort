@@ -1,0 +1,117 @@
+{
+ "request_sha256": "e61003ce99f9e606982f8f5edc566bb7fdb4e007d6330843a1ca32069cbd2fee",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795466780,
+  "created_at": 1795466769,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_04fd6f96e2ae7321016b04a610d3b887d2a01244f9d49c2689",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_04fd6f96e2ae7321016b04a618632887d28f0fe8d0c2ffe5b3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "The last equation gives \\(x_1=x_2-x_3+x_4-2x_5-2x_6+2\\). Substituting this into the third equation gives \\(x_2=-29-6x_4+x_5+x_6\\).\n\nSubstitute both expressions into the four remaining equations and eliminate \\(x_3\\). The resulting equations are\n\\[\n\\begin{aligned}\n19x_4-17x_5-8x_6&=-23,\\\\\n11x_4+10x_5+3x_6&=-82,\\\\\n99x_4-56x_5-46x_6&=-81.\n\\end{aligned}\n\\]\nAdding three times the first equation to eight times the second gives \\(5x_4+x_5=-25\\). The second then gives \\(x_6=56+13x_4\\). Substituting into the third yields \\(-219x_4=1095\\), so \\(x_4=-5\\), \\(x_5=0\\), and \\(x_6=-9\\).\n\nBack-substitution gives \\(x_2=-8\\), then \\(x_3=9\\) from the original second equation, and finally \\(x_1=-2\\).\n\nANSWER: (-2, -8, 9, -5, 0, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_04fd6f96e2ae7321016b04a61877b487d2889400480fed18d0",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 271,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 647,
+   "output_tokens_details": {
+    "reasoning_tokens": 346
+   },
+   "total_tokens": 918
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 12.033
+}

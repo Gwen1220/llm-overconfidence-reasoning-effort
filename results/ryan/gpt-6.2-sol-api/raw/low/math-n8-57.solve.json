@@ -1,0 +1,123 @@
+{
+ "request_sha256": "59aaffdaf4063a495cbc137339a14e621f880283d7466f7e9d561996b34b247b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595085,
+  "created_at": 1796595072,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0afb476db59b9cbc016b15dd8062b087d2a3508c5be167bb39",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0afb476db59b9cbc016b15dd86767487d28bbca2285a6570d9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0afb476db59b9cbc016b15dd88a87487d2af4dfb5af750d99e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting equation 4 from equation 7 and solving equation 1 for \\(x_7\\) gives\n\\[\nx_2=18+2x_4+8x_5-5x_6,\\qquad\nx_7=-8+5x_3-4x_4-4x_5+5x_6.\n\\]\nSubstitute these expressions, then eliminate \\(x_8\\) using equation 5 and \\(x_1\\) using the resulting equations 4 and 8. Writing \\((c,d,e,f)=(x_3,x_4,x_5,x_6)\\), the remaining equations reduce to\n\\[\n\\begin{aligned}\n24c-4d-23e+6f&=39,\\\\\n-179c+83e+23f&=-185,\\\\\n-314c+9e+110f&=-263,\\\\\n213c-144e-14f&=289.\n\\end{aligned}\n\\]\nAdding 14 times the second equation to 23 times the fourth gives \\(2393c-2150e=4057\\). The small integer choice \\(c=-1\\) gives \\(e=-3\\); the second and first equations then give \\(f=-5\\) and \\(d=-6\\). These values also satisfy the third equation.\n\nBack-substitution gives \\(x_1=-6,\\ x_2=7,\\ x_7=-2,\\ x_8=-1\\). The resulting tuple satisfies all eight original equations, so it is the unique solution.\n\nANSWER: (-6, 7, -1, -6, -3, -5, -2, -1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0afb476db59b9cbc016b15dd89131c87d29b551602a735c56f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 398,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1081,
+   "output_tokens_details": {
+    "reasoning_tokens": 718
+   },
+   "total_tokens": 1479
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 13.205
+}

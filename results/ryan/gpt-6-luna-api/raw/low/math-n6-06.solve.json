@@ -1,0 +1,139 @@
+{
+ "request_sha256": "38cf37724e3af53788b1a0ba5ef5dd8a923d16f797a509c4752b07a2f0a33fba",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460765,
+  "created_at": 1795460740,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0959343862be267a016b048e840e5487d2a8514bfeafdf413c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0959343862be267a016b048e88ff3487d29649f29bdb5bdd2e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0959343862be267a016b048e8daa7487d294630b231ad7b238",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0959343862be267a016b048e92308487d2964752553d21e8fe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0959343862be267a016b048e96c7e887d293fae8ea24678503",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0959343862be267a016b048e9c211c87d29ee58dd621bad28c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1,x_2,x_5\\) gives the following equations in \\(a=x_3,\\ b=x_4,\\ d=x_6\\):\n\\[\n315a+503b+786d=-3644,\\quad\n46a+77b+109d=-510,\\quad\n83a+137b+221d=-1029.\n\\]\nTaking \\(46\\) times the first minus \\(315\\) times the second, and \\(46\\) times the third minus \\(83\\) times the second, yields\n\\[\n1117b-1821d=6974,\\qquad 89b-111d=5004.\n\\]\nCombining these gives \\(38082d=4968782\\), so \\(d=2484391/19041\\), which is not an integer. Thus the stated system does not have an integer solution, contrary to the prompt’s claim; I can’t give a tuple of integers in the requested format.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0959343862be267a016b048e9c31d487d2ad12f45a1942bf6f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 272,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2800,
+   "output_tokens_details": {
+    "reasoning_tokens": 2588
+   },
+   "total_tokens": 3072
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 26.616
+}

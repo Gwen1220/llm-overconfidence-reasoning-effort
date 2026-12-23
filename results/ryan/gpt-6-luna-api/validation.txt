@@ -1,0 +1,10 @@
+== ../exp1-openai-results/gpt-6-luna-api (core tier)
+   level      episodes  missing  errors  cut-off  no-answer  undecided | control  missing  undecided
+   none            500        0       0        0        113          7 |     200        0          0
+   low             500        0       0        0        128          0 |     200        0          0
+   medium            0      500       0        0          0          0 |       0      200          0
+   high            500        0       0        0          9          0 |     200        0          0
+   xhigh             0      500       0        0          0          0 |       0      200          0
+   max               0      500       0        0          0          0 |       0      200          0
+   warning: 3 keys appear more than once (retries); the last record counts
+   OK

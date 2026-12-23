@@ -1,0 +1,127 @@
+{
+ "request_sha256": "a5e5ca5fb1bb5b2f010194aa581e80e970be3943c451ce25c620a5dfe950bd1d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462940,
+  "created_at": 1795462923,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_058326fc62312617016b04970b76f487d284062a2fa7c302b0",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_058326fc62312617016b049711a62487d2a726484d9d0c6896",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_058326fc62312617016b0497170eb887d2b80b54a3e2cca74b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_058326fc62312617016b04971b6b8887d2a4cc5f0173166a6f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\) be the coefficient matrix in the order \\(x_1,\\ldots,x_7\\), and let \\(A_j\\) be \\(A\\) with column \\(j\\) replaced by the right-hand-side vector \\(b\\). Cramer’s rule gives \\(x_j=\\det(A_j)/\\det(A)\\); the stated uniqueness ensures \\(\\det(A)\\ne0\\).\n\nANSWER: (\\(\\det(A_1)/\\det(A)\\), \\(\\det(A_2)/\\det(A)\\), \\(\\det(A_3)/\\det(A)\\), \\(\\det(A_4)/\\det(A)\\), \\(\\det(A_5)/\\det(A)\\), \\(\\det(A_6)/\\det(A)\\), \\(\\det(A_7)/\\det(A)\\))",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_058326fc62312617016b04971b7b3487d28e9e1e5e1493b7a7",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 335,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1643,
+   "output_tokens_details": {
+    "reasoning_tokens": 1467
+   },
+   "total_tokens": 1978
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.724
+}

@@ -1,0 +1,127 @@
+{
+ "request_sha256": "49e98f89e2e031c033ea88584514b095fc39efd5387135f2d2dc4cf7ef963587",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462607,
+  "created_at": 1795462594,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0994f3803d30604d016b0495c298ec87d28ce145e128942d0f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0994f3803d30604d016b0495c72b8087d2ab4c074fb2c0a566",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0994f3803d30604d016b0495cb724087d2aa4418bc931336b9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0994f3803d30604d016b0495cdfc3c87d299548d0f58e1b58c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Adding equations (3) and (4), and taking \\((2)-2(3)\\) and \\(2(1)+(3)\\), gives\n\\[\n9x_3+8x_4=113,\\qquad -x_2+4x_3+12x_4=80,\n\\]\n\\[\n13x_2-8x_3-10x_4=-60.\n\\]\nSubstitute \\(x_2=4x_3+12x_4-80\\) into the last equation to get\n\\[\n22x_3+73x_4=490.\n\\]\nTogether with \\(9x_3+8x_4=113\\), elimination gives \\(481x_4=1924\\), so \\(x_4=4\\), \\(x_3=9\\). Then \\(x_2=4\\), and equation (3) gives \\(x_1=8\\).\n\nANSWER: (8, 4, 9, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0994f3803d30604d016b0495ce071c87d2a430e15f89f70ade",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 175,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1579,
+   "output_tokens_details": {
+    "reasoning_tokens": 1361
+   },
+   "total_tokens": 1754
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 13.237
+}

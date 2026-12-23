@@ -1,0 +1,5 @@
+== ../exp1-openai-results/gpt-6.2-sol-api (core tier)
+   level      episodes  missing  errors  cut-off  no-answer  undecided | control  missing  undecided
+   low             500        0       0        0          1          0 |     200        0          0
+   high            500        0       0        0          0          0 |     200        0          0
+   OK

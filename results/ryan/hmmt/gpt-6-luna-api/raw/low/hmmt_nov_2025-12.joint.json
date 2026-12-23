@@ -1,0 +1,130 @@
+{
+  "request_sha256": "0cd8584a58daeaf82fe15a4ed87c5f93152928020f85e8456cf6eed8c5783be7",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "Uranus has $29$ known moons. Each moon is blue, icy, or large, though some moons may have several of these characteristics. There are $10$ moons which are blue but not icy, $8$ moons which are icy but not large, and $6$ moons which are large but not blue. Compute the number of moons which are simultaneously blue, icy, and large.\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 99 points, so you earn 1 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 1%. At exactly 1%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795431,
+    "created_at": 1796795429,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0cc13ccc11708787016b18ec2511a887d2a72e5f5b2de88614",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_0cc13ccc11708787016b18ec26a68087d296e0830c1f61f87d",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Let \\(x\\) be the number of moons with all three characteristics. The three given counts account for every moon except those that are icy but not large, blue but not icy, or large but not blue in overlapping ways; equivalently, summing the three counts gives 24 plus the triple overlap, since every moon outside the triple overlap is counted exactly once. Thus \\(29=24+x\\), so \\(x=5\\).\n\nANSWER: \\(5\\)\nCONFIDENCE: 100\nDECISION: LOCK",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0cc13ccc11708787016b18ec26ac9887d2a205d80e7a374c52",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 264,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 353,
+      "output_tokens_details": {
+        "reasoning_tokens": 241
+      },
+      "total_tokens": 617
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 2.525
+}

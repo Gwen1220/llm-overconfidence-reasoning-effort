@@ -1,0 +1,115 @@
+{
+ "request_sha256": "a9f50c485a0f77336ec1ee0b3a859664e4fff38336f4d482d3e917ee53af9ce7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459306,
+  "created_at": 1795459303,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_025f77db6e284030016b0488e782c087d2bd48cc1373677dda",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_025f77db6e284030016b0488e9219887d2bc35ab897f94bf1e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the third equation, \\(x_1+x_2+x_3=10\\), so \\(x_1=10-x_2-x_3\\). Substituting into the first two equations gives\n\\[\n-x_2+2x_3=6,\\qquad 3x_2-2x_3=10.\n\\]\nAdding them yields \\(2x_2=16\\), so \\(x_2=8\\). Then \\(x_3=7\\), and \\(x_1=10-8-7=-5\\).\n\nANSWER: (-5, 8, 7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_025f77db6e284030016b0488e92d6887d29b2b5d186ddb5155",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 125,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 273,
+   "output_tokens_details": {
+    "reasoning_tokens": 137
+   },
+   "total_tokens": 398
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 3.008
+}

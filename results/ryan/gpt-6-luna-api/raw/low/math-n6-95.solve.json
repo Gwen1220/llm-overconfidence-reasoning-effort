@@ -1,0 +1,151 @@
+{
+ "request_sha256": "67fc1cbf6ee20cca15fbc3421c5699a7af48b3bf3280708a03dbc83a8cc14492",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462855,
+  "created_at": 1795462824,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_03e36938c497c9fb016b0496a87ad087d2aab4f9db0dfe8058",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496ace89c87d29bd9e18ce352d1fe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496b11e3887d2bc2b4bdd383b4930",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496b5e74c87d2bd56738b45f74e13",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496ba93ac87d2a69aa93e0ee6996e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496becd5087d2be2cb5ab441409b9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496c2d50887d2bf5581ae8a55e69b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_03e36938c497c9fb016b0496c5f59487d2a3c2b179b797d367",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_2,\\ b=x_3,\\ c=x_4,\\ d=x_5,\\ e=x_6\\). The first equation gives\n\\[\nx_1=20-a+2b-c+2e.\n\\]\nSubstituting into the other equations and eliminating \\(c,d\\) gives\n\\[\n\\begin{aligned}\n95a-165b-118e&=852,\\\\\n455a-675b-505e&=3885,\\\\\n27a-44b-47e&=372.\n\\end{aligned}\n\\]\nCombining these yields \\(275b-1279e=12336\\) and \\(2190b+1143e=-3717\\), so \\(e=-9,\\ b=3\\). Then \\(a=3\\), and back-substitution gives \\(c=-3,\\ d=-3\\). Thus \\(x_1=8\\).\n\nANSWER: (8, 3, 3, -3, -3, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_03e36938c497c9fb016b0496c6060087d2a3f01c74e4107efb",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 263,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3677,
+   "output_tokens_details": {
+    "reasoning_tokens": 3457
+   },
+   "total_tokens": 3940
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 31.481
+}

@@ -1,0 +1,117 @@
+{
+ "request_sha256": "8a8a39d9336b98680ff04e3376bc534e9152733801049497d8241b856e152792",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795466698,
+  "created_at": 1795466689,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0896d20be5382ca7016b04a5c1655487d29859494907a35042",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0896d20be5382ca7016b04a5c762cc87d29acda664669307b5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "The second and third equations give \\(x_4=-1-x_5\\) and \\(x_1=-3-3x_3-7x_5\\). Substituting into the first, fourth, and fifth equations gives\n\\[\n\\begin{aligned}\n-3x_2+11x_3+27x_5&=-48,\\\\\n4x_2-14x_3-21x_5&=49,\\\\\n5x_2+5x_3+18x_5&=17.\n\\end{aligned}\n\\]\nTo eliminate \\(x_2\\), add \\(4\\) times the first equation to \\(3\\) times the second, and \\(5\\) times the first to \\(3\\) times the third. This gives\n\\[\n2x_3+45x_5=-45,\\qquad 70x_3+189x_5=-189.\n\\]\nSubtracting \\(35\\) times the first of these from the second gives \\(-1386x_5=1386\\), so \\(x_5=-1\\). Back-substitution gives \\(x_3=0,\\ x_2=7,\\ x_4=0,\\ x_1=4\\).\n\nANSWER: (4, 7, 0, 0, -1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0896d20be5382ca7016b04a5c762c887d29d21f676394d2dd1",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 204,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 617,
+   "output_tokens_details": {
+    "reasoning_tokens": 328
+   },
+   "total_tokens": 821
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 9.535
+}

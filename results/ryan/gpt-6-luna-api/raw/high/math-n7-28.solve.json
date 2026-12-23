@@ -1,0 +1,265 @@
+{
+ "request_sha256": "9d7ba8ebd5245db4ef49ced7eb87e8368c0805f21121668b9a49f1f3a60d1dbd",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462959,
+  "created_at": 1795462850,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_06eb5763f528a2b7016b0496c258ac87d2a40569cd5f75d141",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496c6a7bc87d2a7712ed63ba9cafd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496ca5e0c87d2b356015231e9f6c1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496ce760087d2a47ef8bbf49c6a75",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496d33ba087d28acc876c1602a0e2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496d778c087d2a840707cb788e283",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496dcb59887d2a06a28a84d57067c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496e193b887d2a82f4199d45c59e4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496e63be487d29158b1d05257a043",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496ea71d087d28693d4d4cc44ebf0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496eee38887d286c0bf2a3b9d61e2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496f2fc9887d28be6e1141bbffdab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496f77ef487d2bda88ec07e32c3b0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0496fbbe5087d2a7dc38f7db03937c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0497005f6887d2a9db1ba9c619cb3a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b049704190c87d28f36add4b03f88f8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0497076d7c87d2871b53ed5a12a803",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04970b9c1487d2ae9b8a7a8ad0e2da",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04970ff38087d28f300f2aa15d471a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04971409f487d29b8c56730de247ee",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b049717a82887d2ba889ebd09caa9e8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04971b1da487d2b425b294cf6d9d6d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04971e61d887d2bd9a926935fe4991",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b0497223bf887d29764d26840986e3c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04972642d487d2b550e7a0907fe848",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04972a3f7087d2a06e5324464b7251",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_06eb5763f528a2b7016b04972cbed887d287051acc307d3086",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1,x_2,x_3\\) by row operations gives these equations in \\(x_4,x_5,x_6,x_7\\):\n\\[\n\\begin{aligned}\n-372x_4+90x_5+65x_6+160x_7&=1988,\\\\\n-76x_4+34x_5-17x_6+80x_7&=444,\\\\\n645x_4-411x_5-361x_6-221x_7&=-610,\\\\\n103x_4-183x_5-167x_6-153x_7&=1600.\n\\end{aligned}\n\\]\nCombining these yields\n\\[\n\\begin{aligned}\n-363x_5+704x_6-1100x_7&=-880,\\\\\n-242x_5-34155x_6+27412x_7&=191972,\\\\\n-231x_5-56001x_6+62304x_7&=262020.\n\\end{aligned}\n\\]\nThree times the second minus twice the first, and \\(21\\) times the second minus \\(22\\) times the third (then divided by \\(3\\)), give\n\\[\n-103873x_6+84436x_7=577676,\\qquad\n171589x_6-265012x_7=-577676.\n\\]\nAdding and simplifying gives \\(3x_6=8x_7\\). Set \\(x_6=8k,\\ x_7=3k\\); the first equation gives \\(k=-1\\). Thus \\(x_6=-8,\\ x_7=-3\\), and the first equation in the three-equation system gives \\(x_5=-4\\).\n\nThe second equation in the four-equation system then gives \\(x_4=-9\\). Back-substitution into the eliminated equations gives \\(x_3=0,\\ x_2=-5\\), and the original second equation gives \\(x_1=4\\).\n\nANSWER: (4, -5, 0, -9, -4, -8, -3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_06eb5763f528a2b7016b04972cce4487d28b50789852ebf89f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 324,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 13727,
+   "output_tokens_details": {
+    "reasoning_tokens": 13253
+   },
+   "total_tokens": 14051
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 109.724
+}

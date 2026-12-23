@@ -1,0 +1,253 @@
+{
+ "request_sha256": "954322e6ed7a1854e062fe936a6ec37eef348819ffd24b72dd3edde9e155649d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795461196,
+  "created_at": 1795461100,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_08b4acdf35c3e6e7016b048feca04c87d2b6010318d552182e",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b048ff27fac87d2b12e8934ab8cfbd3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b048ff611bc87d2952d692d6dba8085",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b048ff9ca0087d29ff16e7b6fe359cf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b048ffdbb2087d2bdd218cc79dbee16",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049001885c87d2b4f87593a7e34c93",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490051ee087d2878f4d8918b28fbb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04900892f087d28f51838f0c8b7f93",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04900c6b1087d2bac0065487a41113",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490109e1887d283887da4cff1ad16",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490140eec87d2807c1557386bfedc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049017cdec87d2b02e8641c31dbaab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04901bcda487d29f95ab9c5708abeb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04901f7ca887d28ab488a8d5db1b5b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490237a5c87d2a4b20c6aef8e1e0e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049027b1bc87d2968dea14d35a5139",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04902b847087d283a36c16b1cce7fc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04902f7ff087d29096351c6889f515",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490332b8487d2b74c8c5a80e1efc7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049036bd5c87d2bf4c93cbf00f78b9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04903abea087d2a66f0f91808c5d51",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b04903ebe0887d28c50094382c4cdb4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049042980887d288901aca001c0d57",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b0490468e4c87d29aebe389118185d6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b4acdf35c3e6e7016b049049dfbc87d2ba03032250f4414e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6,\\ g=x_7\\). The third equation gives\n\\[\na=105+5b-4c-5d+3e.\n\\]\nEliminate \\(g\\) using equation 1 minus equation 4, and \\(3\\)(equation 1) \\(+2\\)(equation 7). Substituting for \\(a\\), then eliminating \\(f\\), gives\n\\[\n\\begin{aligned}\n-6b+3c+13d-10e&=183,\\\\\n10b-16c-13d+6e&=-283,\\\\\n36b-34c-33d+36e&=-749,\\\\\n364b-346c-389d+220e&=-7657.\n\\end{aligned}\n\\]\nAdding the first two equations gives \\(4b=13c+4e-100\\). Substituting this into the other equations yields\n\\[\n\\begin{aligned}\n33c-26d+32e&=-66,\\\\\n83c-33d+72e&=151,\\\\\n837c-389d+584e&=1443.\n\\end{aligned}\n\\]\nEliminating \\(d\\) gives \\(1069c+816e=6104\\) and \\(2975c+912e=21064\\), so \\(c=8,\\ e=-3\\). Then \\(d=9,\\ b=-2\\), and the expression for \\(a\\) gives \\(a=9\\). The second equation gives \\(f=-8\\); substituting into the first gives \\(g=1\\).\n\nANSWER: (9, -2, 8, 9, -3, -8, 1)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_08b4acdf35c3e6e7016b049049f04c87d2a59613fa477527f8",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 324,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 12730,
+   "output_tokens_details": {
+    "reasoning_tokens": 12329
+   },
+   "total_tokens": 13054
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 98.02
+}

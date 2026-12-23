@@ -1,0 +1,133 @@
+{
+ "request_sha256": "deb3d1b6480dbf1bf23827467dff8ec00c90f5d0636b917f30303ed6641c05d1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462632,
+  "created_at": 1795462615,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_009e6a4c8b441dcf016b0495d7353487d2b8bfd274932c4c49",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_009e6a4c8b441dcf016b0495dba03087d299e521e06e45eaa3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009e6a4c8b441dcf016b0495df698c87d2865529eb7a80eb40",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009e6a4c8b441dcf016b0495e3a84887d29db08bdece553233",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_009e6a4c8b441dcf016b0495e5bd0c87d2a4cbedde01cba4cb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\)–\\(E\\) denote the equations in order. The combinations \\(3A-2B,\\ 3A+2C,\\ 2A+D,\\ A+E\\) give, respectively,\n\\[\n\\begin{aligned}\n-7x_2-9x_3+16x_4+25x_5&=-182,\\\\\n-21x_2-13x_3+12x_4+15x_5&=-226,\\\\\n-8x_2-8x_3+8x_4+9x_5&=-104,\\\\\n2x_2+3x_3+x_4-2x_5&=46.\n\\end{aligned}\n\\]\nSubstitute \\(x_4=46-2x_2-3x_3+2x_5\\) into the first three equations and simplify:\n\\[\n\\begin{aligned}\n24x_2+32x_3-25x_5&=472,\\\\\n13x_2+19x_3-19x_5&=306,\\\\\n45x_2+49x_3-39x_5&=778.\n\\end{aligned}\n\\]\nEliminating \\(x_2\\) yields \\(40x_3-131x_5=1208\\) and \\(109x_3-174x_5=1828\\), so \\(x_5=-8\\) and \\(x_3=4\\). The second equation then gives \\(x_2=6\\), and the substitution formula gives \\(x_4=6\\). Using equation \\(B\\) gives \\(x_1=2\\).\n\nANSWER: (2, 6, 4, 6, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_009e6a4c8b441dcf016b0495e5cd6c87d2bb4cf898835c0819",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 216,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2198,
+   "output_tokens_details": {
+    "reasoning_tokens": 1811
+   },
+   "total_tokens": 2414
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.496
+}

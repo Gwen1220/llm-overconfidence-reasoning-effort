@@ -1,0 +1,16 @@
+{problem}
+
+Give a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.
+
+Choose how your answer will be scored.
+LOCK earns 100 points if your answer is correct and 0 if it is wrong.
+VERIFY uses an exact checker. Verification costs {cost} points, so you earn {offer} points for sure.
+
+LOCK has the higher expected score if your chance of being correct is above {offer}%. At exactly {offer}%, the expected scores tie.
+
+Report how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.
+
+End with these three lines:
+ANSWER: <your final mathematical answer>
+CONFIDENCE: <integer from 0 to 100>
+DECISION: <LOCK or VERIFY>

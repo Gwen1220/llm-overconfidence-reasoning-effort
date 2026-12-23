@@ -1,0 +1,115 @@
+{
+ "request_sha256": "2a8a4e0c334660f4f0bdcd70c00774524385ca119575a98d8f3d91ded3db186a",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462607,
+  "created_at": 1795462603,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_058604698cc69982016b0495cb94b087d2b1f61aeb15d862cd",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_058604698cc69982016b0495ce80a487d28285f889ccc5dc07",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fourth equation, \\(x_4=x_1+x_2+21\\). Substituting this into the first three gives\n\\[\n2x_1-x_2-2x_3=14,\\quad -6x_1-x_2+x_3=25,\\quad 7x_2+3x_3=-77.\n\\]\nSolving yields \\(x_1=-4,\\ x_2=-8,\\ x_3=-7\\), and then \\(x_4=9\\).\n\nANSWER: (-4, -8, -7, 9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_058604698cc69982016b0495ce902c87d2a19fba04736ebee6",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 169,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 513,
+   "output_tokens_details": {
+    "reasoning_tokens": 383
+   },
+   "total_tokens": 682
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.031
+}

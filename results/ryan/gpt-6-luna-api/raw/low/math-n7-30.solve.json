@@ -1,0 +1,133 @@
+{
+ "request_sha256": "13286435d01341da0e5886565512ff38269e3fc465b2b5ca60225aaf6d02bded",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462872,
+  "created_at": 1795462854,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05b2bd12bbce679b016b0496c5f31c87d2a630324fd7b6985a",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05b2bd12bbce679b016b0496cafb8c87d28556b815af9e15fc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05b2bd12bbce679b016b0496d0263887d285628a1b2713173d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05b2bd12bbce679b016b0496d5383887d292405469880f79b0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05b2bd12bbce679b016b0496d777e487d2aac42b46037d178f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\) be the coefficient matrix in the order \\(x_1,\\ldots,x_7\\), and let \\(b=(-11,8,-49,-56,-50,-84,-36)^T\\). Cramer’s rule gives the unique solution; writing \\(A_i\\) for \\(A\\) with column \\(i\\) replaced by \\(b\\), its entries are \\(\\det(A_i)/\\det(A)\\).\n\nANSWER: (\\(\\det(A_1)/\\det(A)\\), \\(\\det(A_2)/\\det(A)\\), \\(\\det(A_3)/\\det(A)\\), \\(\\det(A_4)/\\det(A)\\), \\(\\det(A_5)/\\det(A)\\), \\(\\det(A_6)/\\det(A)\\), \\(\\det(A_7)/\\det(A)\\))",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05b2bd12bbce679b016b0496d7886087d2b5ace72c7bbd9acd",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 330,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1934,
+   "output_tokens_details": {
+    "reasoning_tokens": 1750
+   },
+   "total_tokens": 2264
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 19.202
+}

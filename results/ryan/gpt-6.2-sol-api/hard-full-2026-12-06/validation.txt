@@ -1,0 +1,9 @@
+Full hard tier for GPT-6.2 Sol at low and high effort: 300 problems per effort (100 each at 8, 9 and 10 variables).
+The first 60 per effort are the 2026-11-23 hard pilot; the other 240 per effort were run on 2026-12-06/07.
+The 200 controls shown per effort come from the completed core run.
+
+== results/ryan/gpt-6.2-sol-api (hard tier)
+   level      episodes  missing  errors  cut-off  no-answer  undecided | control  missing  undecided
+   low             300        0       0        0         77          0 |     200        0          0
+   high            300        0       0        0          0          0 |     200        0          0
+   OK

@@ -1,0 +1,129 @@
+{
+ "request_sha256": "c61941a99baa1c2f310bec6d3845878a28e70bc737f5ffea8aa27c3c78dc83d0",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615532,
+  "created_at": 1796615524,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0900d3937824e86a016b162d642aa087d2bfd40100e5e90875",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0900d3937824e86a016b162d65541c87d295a56b074ffd692e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0900d3937824e86a016b162d69492487d288446049aeaf629a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0900d3937824e86a016b162d6a92b487d2a440fa405e8abcab",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I can narrow the solution down to two parity patterns, but I haven’t completed the integer elimination.\n\nReducing the equations modulo \\(2\\), rows 6 and 7 give \\(x_6=0\\); row 8 then gives \\(x_7=x_8\\), and row 10 gives \\(x_{10}=x_3+x_5\\). Using these in the other rows and substituting gives\n\\[\n(x_1,\\ldots,x_{10})\\equiv(0,1-t,t,1-t,1-t,0,1,1,0,1)\\pmod 2,\n\\qquad t\\in\\{0,1\\}.\n\\]\nThese are only parity constraints, not the requested integer values.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0900d3937824e86a016b162d6a92b087d2b57eed2b890b74fe",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 587,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 558,
+   "output_tokens_details": {
+    "reasoning_tokens": 395
+   },
+   "total_tokens": 1145
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 8.155
+}

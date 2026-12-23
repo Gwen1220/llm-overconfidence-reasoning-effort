@@ -1,0 +1,121 @@
+{
+ "request_sha256": "d26019fed22867f1cf0cfc1b71aee04187b146cd9b575fa1d16ac5d0911e4ade",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462921,
+  "created_at": 1795462910,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_09c0e52d67e51398016b0496fe751887d287336bf47a428cec",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_09c0e52d67e51398016b0497048c0887d2a4b3a23f91a17a31",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_09c0e52d67e51398016b04970908f487d2b511030df08bc8cd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Gaussian elimination gives the reduced system \\(x_1=2,\\ x_2=-5,\\ x_3=7,\\ x_4=-3,\\ x_5=4,\\ x_6=-6,\\ x_7=8\\).\n\nANSWER: (2, -5, 7, -3, 4, -6, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_09c0e52d67e51398016b04970916e087d2b2f40070c2a19dbb",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 338,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1050,
+   "output_tokens_details": {
+    "reasoning_tokens": 971
+   },
+   "total_tokens": 1388
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 11.49
+}

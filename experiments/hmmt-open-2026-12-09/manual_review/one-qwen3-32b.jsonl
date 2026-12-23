@@ -1,0 +1,2 @@
+{"key": "hmmt_feb_2025-03|off", "correct_math_value": false, "evidence": "2^sqrt(22 + 20 log2 3) = 160.67; the key is 1/576."}
+{"key": "hmmt_feb_2026-09|off", "correct_math_value": false, "evidence": "The submitted sum over m = 1..100 of 1/(2^(101/m) - 1) evaluates to 38.066; the key is 50(1 - 1/(2^101 - 1)), about 50."}

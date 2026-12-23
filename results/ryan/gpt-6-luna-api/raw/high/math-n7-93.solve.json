@@ -1,0 +1,223 @@
+{
+ "request_sha256": "a3cd001260a418a6e9af24ba20e6fbe0f1d998e1202d7679db84da4d54f443fe",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795463118,
+  "created_at": 1795463029,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_020b57b41db23d67016b049775a19087d2852ff46aa7e349c0",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b04977ad9a087d2b9e7125ebe9b35d3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b04977ece6487d29448ecd6cdffc13f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b049783e05c87d2b305f621802c01c2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b049787d4e087d2a81cc78d9512c577",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b04978c85b887d288691606a0ecb728",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b049791829087d2939c699a84283717",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497962b1887d29d57efd165838be8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b04979a507c87d29fad91ea9532a03d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b04979e7f9487d2bce81b253b55e13f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497a2a6dc87d29d7dd57987b7395b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497a73a0887d283cfbd271435dcc8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497abb46487d2be3f8912be51af58",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497b06cb487d2a7571153a7e86120",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497b5324c87d2b049b25c95790b72",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497b98ad087d2a6fe9255fa4ff91f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497be1ec087d29868dcf4b19b3bae",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497c26a6487d2a1628ff336723447",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497c6dbc487d28d42507ad1b17f2d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_020b57b41db23d67016b0497cb8aa087d2aa2584f2f6718e34",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fifth equation,\n\\[\nx_1=17-2x_2-5x_3+4x_4+4x_5-2x_6+x_7.\n\\]\nSubstitute this into the third equation, then use that equation to eliminate \\(x_7\\) from the others. Writing \\(a=x_2,\\ b=x_3,\\ c=x_4,\\ d=x_5,\\ e=x_6\\), the resulting equations include\n\\[\n\\begin{aligned}\n-29a-22b+16c+22d-20e&=-24,\\\\\n-49a-14b+4c+32d-28e&=106,\\\\\n-9a+10b-9c+d-2e&=90,\\\\\n42a+5b-13c-29d+28e&=2,\\\\\n-46a-7b+8c+27d-23e&=76.\n\\end{aligned}\n\\]\nEliminating \\(d\\) with the third equation gives\n\\[\n\\begin{aligned}\n169a-242b+214c+24e&=-2004,\\\\\n239a-334b+292c+36e&=-2774,\\\\\n-219a+295b-274c-30e&=2612,\\\\\n197a-277b+251c+31e&=-2354.\n\\end{aligned}\n\\]\nTaking combinations of these equations yields\n\\[\na-2b+2c=-16,\\qquad -15a+7b-21c=223,\\qquad\n77a-112b+51c=-595.\n\\]\nThus \\(23b-9c=17\\) and \\(42b-103c=637\\), giving \\(c=-7,\\ b=-2,\\ a=-6\\). Back-substitution gives \\(e=1,\\ d=-5\\), then \\(x_7=9\\) and \\(x_1=-2\\).\n\nANSWER: (-2, -6, -2, -7, -5, 1, 9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_020b57b41db23d67016b0497cb96a487d2af21ed4a526bce10",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 343,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 10225,
+   "output_tokens_details": {
+    "reasoning_tokens": 9766
+   },
+   "total_tokens": 10568
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 89.549
+}

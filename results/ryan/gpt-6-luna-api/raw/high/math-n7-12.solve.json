@@ -1,0 +1,217 @@
+{
+ "request_sha256": "e4d9f9ff0c62be6ce692368a2b22ad4118f70f648b261bf227d334fa3894b033",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795461182,
+  "created_at": 1795461100,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0834b0f6450c006f016b048feca18887d29228717dd6e66229",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b048ff18f9087d292091a6fefb1af19",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b048ff5b2f887d2a30f332ca9f324af",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b048ffad81887d29d8b32d834260476",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b048fff554c87d2a31ec3fdac9be03b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b0490042a6087d28284dd9d9295bafc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b0490099f5487d2812a2e5a4b2a9c72",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04900e994087d29482bc3c49a04e28",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b049012aaa487d299188c2989f1eb30",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b049016e21087d2988b4a32675db8a8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04901be42087d2aef8e732d416e03e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b0490211e8087d2ab1e11c54f459bc4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b049025a5e887d28c4b574f1937eab4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04902a12e487d2b654bc9e7bdfa74a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04902e4f6087d291f20d3f022d73ae",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b049032bde887d287d1b1de83dbdf27",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b049036c54487d2aaeaf46b805cc255",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04903b368887d2a8eb7b8adbbd5dc9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0834b0f6450c006f016b04903b9eac87d296c98bab55a0e2c3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6,\\ g=x_7\\). The sixth equation gives\n\\[\nf=24+2a-4d+5g.\n\\]\nSubstitute this into the other equations and eliminate \\(c\\). The resulting equations include\n\\[\n\\begin{aligned}\n9a+7b-22d+31g&=-90,\\\\\n21a+7b-60d-12e+59g&=-322,\\\\\n24a+2b-61d-5e+76g&=-294,\\\\\n-7a-b+2d-2e&=28,\\\\\n21a+7b-57d-6e+61g&=-288.\n\\end{aligned}\n\\]\nThe fourth gives \\(b=-28-7a+2d-2e\\). Substituting this into the others gives\n\\[\n\\begin{aligned}\n40a+8d+14e-31g&=-106,\\\\\n28a+46d+26e-59g&=126,\\\\\n10a-57d-9e+76g&=-238,\\\\\n28a+43d+20e-61g&=92.\n\\end{aligned}\n\\]\nTaking combinations yields\n\\[\n\\begin{aligned}\n236d+50e-335g&=846,\\\\\n3d+6e+2g&=34,\\\\\n404d+162e-373g&=2002.\n\\end{aligned}\n\\]\nEliminating \\(d\\) gives \\(1266e+1477g=5486\\) and \\(1938e+1927g=7730\\). Eliminating \\(e\\) gives \\(422844g=845688\\), so \\(g=2\\), then \\(e=2\\). The equations above give \\(d=6,\\ a=-3\\), and \\(b=1\\). Substitution into the reduced equations gives \\(c=-7\\) and \\(f=4\\).\n\nANSWER: (-3, 1, -7, 6, 2, 4, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0834b0f6450c006f016b04903baa0087d2a0b12d4882369bba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 332,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 9320,
+   "output_tokens_details": {
+    "reasoning_tokens": 8836
+   },
+   "total_tokens": 9652
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 84.335
+}

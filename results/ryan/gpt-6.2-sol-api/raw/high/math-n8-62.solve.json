@@ -1,0 +1,141 @@
+{
+ "request_sha256": "3628fe4fc3e510fc1291e79a35d1bba7176ca6880aac6dfb9927aa71e71782c7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595164,
+  "created_at": 1796595136,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_072a2727a996b790016b15ddc0008c87d2b242d66f40bdc655",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_072a2727a996b790016b15ddc60d0c87d2b5a84dfe8e635c72",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_072a2727a996b790016b15ddcba7d487d28f44a450fe007c6d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_072a2727a996b790016b15ddd163d887d2aaeeacba6f491aa4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_072a2727a996b790016b15ddd71cf487d2920cd02e83940a66",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_072a2727a996b790016b15ddd7b5a087d2a943710e5ef25f47",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(d=x_1-x_2\\), \\(b=x_2\\), and \\(u=x_8\\). Adding equations 1 and 4 shows that \\(x_4\\) is even. Adding equations 4 and 7 gives\n\\[\n2x_4=112+8d+3(x_3-u),\n\\]\nso \\(x_3-u\\) is divisible by \\(4\\). Write \\(x_3=u+4v\\). Substituting into equations 1 and 4, and using the sum of equations 2 and 6, gives\n\\[\n\\begin{aligned}\nx_4&=56+4d+6v,\\\\\nx_6&=24+d+18v+11u,\\\\\nx_7&=-1+d-11v-8u,\\\\\nx_5&=-172-2b-16d-12v+6u.\n\\end{aligned}\n\\]\n\nEquation 8 now gives \\(6(b-d)=86-7v-11u\\), so \\(v=u+2+6w\\) for some integer \\(w\\), and \\(b=d+12-3u-7w\\). With these substitutions, equations 3 and 6 become\n\\[\n-29d-76u-382w=491,\\qquad 58d+178u+833w=-999.\n\\]\nAdding twice the first to the second gives \\(26u+69w=-17\\). Trying \\(w=-1\\) gives \\(u=2\\), then \\(d=-9\\), \\(v=-2\\), and \\(b=4\\).\n\nBack-substitution gives the tuple below. Its eight left-hand sides are \\((-22,40,-10,12,-24,12,100,25)\\), so it satisfies every equation and is the unique solution.\n\nANSWER: (-5, 4, -6, 8, 0, 1, -4, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_072a2727a996b790016b15ddd7ccec87d2b45c2e46dda13f86",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 382,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2550,
+   "output_tokens_details": {
+    "reasoning_tokens": 2125
+   },
+   "total_tokens": 2932
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 29.35
+}

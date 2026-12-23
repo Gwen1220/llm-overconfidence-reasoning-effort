@@ -1,0 +1,133 @@
+{
+ "request_sha256": "26ac63cfd3fcbea5aae0775c533f706a4beaddefa430235990ebdb03d4d55bc0",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462767,
+  "created_at": 1795462750,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0c721f875ec8cd90016b04965eb87c87d2b94161ff2a6b8ec2",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0c721f875ec8cd90016b049663319c87d2a6c0d3b5e6a6474f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c721f875ec8cd90016b049666d6b087d2a7ec3c27c0fe113d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c721f875ec8cd90016b04966a9e9087d29eec1f67c93318da",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c721f875ec8cd90016b04966d65cc87d29b3bc5c60f72973d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating \\(x_1\\), then using \\(x_2-2x_3+x_4+7x_5=-26\\) to eliminate \\(x_2\\), gives\n\\[\n\\begin{aligned}\n-9x_3+4x_4+18x_5+x_6&=-96,\\\\\n11x_3-4x_4-27x_5+4x_6&=157,\\\\\n13x_3-5x_4-43x_5+4x_6&=193,\\\\\n-9x_3+8x_4+33x_5-x_6&=-159.\n\\end{aligned}\n\\]\nSubtracting the first equation from the fourth, and taking suitable combinations of the first two, yields\n\\[\n\\begin{aligned}\n4x_4+15x_5-2x_6&=-63,\\\\\n8x_4-45x_5+47x_6&=357,\\\\\n7x_4-153x_5+49x_6&=489.\n\\end{aligned}\n\\]\nCombining these gives \\(17x_6-25x_5=161\\) and \\(70x_6-239x_5=799\\), so \\(x_5=-1\\) and \\(x_6=8\\). Substitution gives \\(x_4=-8,\\ x_3=6\\). The pivot equation gives \\(x_2=1\\), and the first original equation gives \\(x_1=-2\\).\n\nANSWER: (-2, 1, 6, -8, -1, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0c721f875ec8cd90016b04966d703487d2addcd5db2beea006",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 261,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2296,
+   "output_tokens_details": {
+    "reasoning_tokens": 1932
+   },
+   "total_tokens": 2557
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.05
+}

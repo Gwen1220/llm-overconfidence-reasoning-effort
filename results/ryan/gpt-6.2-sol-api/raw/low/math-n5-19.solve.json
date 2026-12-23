@@ -1,0 +1,117 @@
+{
+ "request_sha256": "9f01e9968c4d21cacaa7ad1fd07acc671734aa3dfa5ab1806380883fd0d52b01",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795466711,
+  "created_at": 1795466701,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0f453a6edb818742016b04a5cdda2087d29e1182874681275f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0f453a6edb818742016b04a5d36f8c87d283669142dbe41380",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ s=x_2+x_3,\\ d=x_4,\\ e=x_5\\). The first equation gives \\(3d=27+4a+5s\\). The second gives \\(x_2=-21-4s+2d+e\\); substituting into the third and using \\(3d=27+4a+5s\\) gives \\(e=-13-5a-2s\\).\n\nNow the fourth equation gives \\(d=9s+15a+73\\). Substituting these expressions for \\(d\\) and \\(e\\) into the first and fifth equations gives\n\\[\n41a+22s=-192,\\qquad 52a+31s=-259.\n\\]\nMultiplying the first by \\(31\\) and subtracting \\(22\\) times the second gives \\(127a=-254\\), so \\(a=-2\\) and \\(s=-5\\). Back-substitution gives \\(d=-2,\\ e=7,\\ x_2=2\\), and \\(x_3=s-x_2=-7\\).\n\nANSWER: (-2, 2, -7, -2, 7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0f453a6edb818742016b04a5d36f8887d2b17ed9caa18514da",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 205,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 477,
+   "output_tokens_details": {
+    "reasoning_tokens": 222
+   },
+   "total_tokens": 682
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 9.445
+}

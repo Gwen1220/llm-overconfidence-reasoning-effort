@@ -1,0 +1,127 @@
+{
+ "request_sha256": "07b3e32561225081f49866ea9d43e8c6d06938b4d6ef15ead0aa589a0734ef6f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460932,
+  "created_at": 1795460915,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cc14622ecbc6684016b048f331af487d2b9a5ad0c445c13fe",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cc14622ecbc6684016b048f39d7dc87d2a417c3c45b869447",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cc14622ecbc6684016b048f3f718c87d2a557495ecf813258",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cc14622ecbc6684016b048f42d2fc87d28fbee2ab6dc34b02",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Using Gaussian elimination on the augmented matrix gives the following reduced form:\n\\[\n\\left[\\begin{array}{rrrrrrr|r}\n1&0&0&0&0&0&0&2\\\\\n0&1&0&0&0&0&0&-3\\\\\n0&0&1&0&0&0&0&16\\\\\n0&0&0&1&0&0&0&1\\\\\n0&0&0&0&1&0&0&4\\\\\n0&0&0&0&0&1&0&-5\\\\\n0&0&0&0&0&0&1&2\n\\end{array}\\right].\n\\]\n\nANSWER: (2, -3, 16, 1, 4, -5, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cc14622ecbc6684016b048f42e4d887d29caaa1fdb5570865",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 338,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1533,
+   "output_tokens_details": {
+    "reasoning_tokens": 1347
+   },
+   "total_tokens": 1871
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.461
+}

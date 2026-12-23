@@ -1,0 +1,355 @@
+{
+ "request_sha256": "79f0abaaa54c77d430fb273a0eb2770b00a9e3f285c07ebae56f7917cc4beb88",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795463038,
+  "created_at": 1795462846,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e200ae32daee0e1016b0496bde39087d2b11bf70c0bd92e1a",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496c3163887d289c2365618a61d99",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496c7ca9c87d2a9ba0082cb75ad83",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496cbdca487d299cf26b6bd8c0ec3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496d0c5f887d2bc9dcc5980829f17",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496d606d887d294a62a11f25347ca",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496dbbb9c87d2a980c80d1a41c38a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496e1bd0887d2ad1b47574ef70a1a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496e7182c87d297b5822f8eedde3a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496ec83d487d2842a0052a300d06b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496f208a887d296aa42fae19265e2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496f6c42887d291bdd3d6df6a00b6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496fae4f087d2afa20cdb043ed920",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0496ff953c87d2b49179702b2e7ffa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497048d9887d29fc681df1d4f85c8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497092f9887d29486fe73fe926f81",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04970ebc4487d29b55f45a70b75391",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04971386d487d2920aaa4c643f4a92",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049718941887d2b5bd051bf4a12291",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04971d98f487d2adedfaea065026d3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049722c87487d281ce4227c925b9c5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497276c0487d2a46a3c8ac596d72f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04972b93c087d293428629b1db2449",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04972f242487d2a181a996949d7089",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497330b7887d2bdf40b0c22410306",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049738082887d293b9affa14957794",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04973cc27c87d2a6a2976b810529bc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049741129c87d2a2b577be0e35a655",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049745050c87d2bdd50131691a2d7b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049749753487d2a47ffcd398df778d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04974e5f4487d2a6464c19d6d6a4cf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049752edf087d2a8b6ad0ea97549ee",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04975751b887d2a4b3e1ea8e823970",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04975ba0b887d286ace504062390f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049760859087d2a0195e976793b87a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049765855087d2af224202db589dc4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b049769cae487d2bc71ec6f8dbc33af",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04976e0dfc87d2861979f91743c8a2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497727a0487d293968e8ff4673b6f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b0497764bdc87d2a74a62e09d2b6c20",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04977a885087d29e7e6fdfed77a807",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e200ae32daee0e1016b04977d614487d2a6716ac6e195d5e2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the second equation,\n\\[\nx_1=10+3x_2+5x_3-2x_4-5x_5-4x_6+5x_7.\n\\]\nSubstituting this into the other equations and eliminating gives\n\\[\n(x_2,x_3,x_4,x_5,x_6,x_7)=(8,-4,-4,-7,7,-7),\n\\]\nand then the expression above gives \\(x_1=-6\\).\n\nSubstitution of \\((-6,8,-4,-4,-7,7,-7)\\) into the seven left-hand sides gives \\(34,10,19,26,10,9,-31\\), respectively, as required.\n\nANSWER: (-6, 8, -4, -4, -7, 7, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e200ae32daee0e1016b04977d6cb087d2834154a4fa806ec6",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 345,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 21251,
+   "output_tokens_details": {
+    "reasoning_tokens": 21067
+   },
+   "total_tokens": 21596
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 193.297
+}

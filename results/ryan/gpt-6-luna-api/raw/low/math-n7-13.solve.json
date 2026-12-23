@@ -1,0 +1,139 @@
+{
+ "request_sha256": "d6a19cc5dbd99ad77887df13d1ffef49869f1ac575caff27588d3841b89f6311",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795461121,
+  "created_at": 1795461100,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0bab52f7fc597ceb016b048fecb25087d2b9fddc03976727ac",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0bab52f7fc597ceb016b048ff0c04487d2b201bd3b389e8fbb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bab52f7fc597ceb016b048ff45c4887d28f83cfec09a4e1ca",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bab52f7fc597ceb016b048ff8c45487d294ee06963ba85477",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bab52f7fc597ceb016b048ffcd2ac87d29497cc87e1c5894a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bab52f7fc597ceb016b04900020dc87d2acfef3d1b129a48a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I can’t reliably complete the elimination by hand, so I can’t give a trustworthy solution. The reduction so far gives these equations in \\(x_2,x_3,x_4,x_5,x_6\\):\n\n\\[\n\\begin{aligned}\n-12x_2+10x_3+13x_4-4x_5+4x_6&=201,\\\\\n-6x_2+3x_3+13x_4-10x_5&=183,\\\\\n24x_2-22x_3-23x_4+20x_5-2x_6&=-475,\\\\\n-23x_2+23x_3+26x_4-9x_5+6x_6&=443,\\\\\n19x_2-15x_3-16x_4+27x_5+19x_6&=-535.\n\\end{aligned}\n\\]\n\nANSWER: (unable to determine, unable to determine, unable to determine, unable to determine, unable to determine, unable to determine, unable to determine)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0bab52f7fc597ceb016b0490002fb087d28d275e9c5798b0db",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 324,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2652,
+   "output_tokens_details": {
+    "reasoning_tokens": 2410
+   },
+   "total_tokens": 2976
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 23.298
+}

@@ -1,0 +1,135 @@
+{
+ "request_sha256": "92809432808a50ab7737af2d06fb097e54259d1ddcda31c91b6cc7101bf47407",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595229,
+  "created_at": 1796595211,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0bdb5198fa2bc8c5016b15de0afc7087d29ed742fc1cc89c8f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0bdb5198fa2bc8c5016b15de0d5ab487d2b7f4ee9876135061",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bdb5198fa2bc8c5016b15de12f8e087d2b56de1aaca09dc6a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bdb5198fa2bc8c5016b15de14941087d2a471ce6ecb189d2a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0bdb5198fa2bc8c5016b15de19f89887d2a2afd84722d850ed",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the second equation from the fifth gives\n\\[\n2x_1+4x_3-4x_6-3x_7=0.\n\\]\nSet \\(x_7=2t\\), so \\(x_1=2x_6-2x_3+3t\\). After substituting, the third equation gives\n\\[\nx_5=5+2x_2+2x_3-4x_4-6x_6-5t+x_8.\n\\]\nEliminating \\(x_5\\) from the remaining equations and row-reducing gives\n\\[\n\\begin{aligned}\nx_8&=-8, & 1387x_3+8805x_8&=-77375,\\\\\nx_6&=5683+100x_3+648x_8, & x_4&=506+19x_3-4x_6+52x_8,\\\\\nt&=62+9x_3+9x_4-7x_6+2x_8, & 2x_2&=3x_4+x_6-5x_8-42.\n\\end{aligned}\n\\]\nBack-substitution gives \\(x_3=-5,\\ x_6=-1,\\ x_4=-1,\\ t=-1,\\ x_2=-3\\), and then \\(x_5=-4,\\ x_1=5,\\ x_7=-2\\).\n\nANSWER: (5, -3, -5, -1, -4, -1, -2, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0bdb5198fa2bc8c5016b15de1a02b087d280206d241d8b5155",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1602,
+   "output_tokens_details": {
+    "reasoning_tokens": 1251
+   },
+   "total_tokens": 2022
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.404
+}

@@ -1,0 +1,139 @@
+{
+ "request_sha256": "a87f164e08a43296a01a19fcc534db72c0fc321dd45b9fee602bbd1c25bfec97",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462790,
+  "created_at": 1795462772,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_01b4170c45af39ba016b0496741ff087d28ec5c71d05e87e81",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_01b4170c45af39ba016b049678e7e887d29d2b0c37c358272b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_01b4170c45af39ba016b04967c606487d2b7e86eb576e5c742",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_01b4170c45af39ba016b0496800edc87d2bdc815a3600fa33d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_01b4170c45af39ba016b049683a4d487d2aff6c88d9a01c326",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_01b4170c45af39ba016b0496856a0c87d2b0bf342351b2b606",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,b=x_2,c=x_3,d=x_4,e=x_5,f=x_6\\). Eliminating \\(a\\) and then \\(b\\) gives\n\\[\n\\begin{aligned}\n42c-21d+46e+7f&=420,\\\\\n29c-15d+40e+2f&=370,\\\\\n18c-10d+15e&=173,\\\\\n18c-15d+26e+6f&=233.\n\\end{aligned}\n\\]\nFurther elimination yields \\(50d+219e=1283\\) and \\(49d-11e=-322\\), so \\(e=7,\\ d=-5\\). Substitution gives \\(c=1,\\ f=-7,\\ b=-8,\\ a=-2\\). These values produce the original right-hand sides \\((-30,10,-20,50,33,33)\\).\n\nANSWER: (-2, -8, 1, -5, 7, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_01b4170c45af39ba016b049685787c87d2896fcab0208f85e1",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 264,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2541,
+   "output_tokens_details": {
+    "reasoning_tokens": 2316
+   },
+   "total_tokens": 2805
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.917
+}

@@ -1,0 +1,117 @@
+{
+ "request_sha256": "22121a85c1243ee7405a6d5aa261142705075600c55d6f1f3e77911476874399",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796597376,
+  "created_at": 1796597371,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0468554b46f83c3d016b15e67b13c487d29008cf8ebf13bbee",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0468554b46f83c3d016b15e67ea53487d29eb53dc33a66f382",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "A first step in hand elimination is to subtract the fourth equation from the second modulo \\(2\\), which gives \\(x_1\\equiv1\\pmod2\\). Reducing the remaining equations modulo \\(2\\) then gives\n\\[\n(x_1,\\ldots,x_9)\\equiv(1,0,0,0,0,t,0,t,t)\\pmod2,\\qquad t\\in\\{0,1\\}.\n\\]\nThis narrows the possibilities, but I did not complete the elimination to obtain the integer solution.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0468554b46f83c3d016b15e67eb02887d2b5ac8dfcf4b78f48",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 477,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 330,
+   "output_tokens_details": {
+    "reasoning_tokens": 208
+   },
+   "total_tokens": 807
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 5.265
+}

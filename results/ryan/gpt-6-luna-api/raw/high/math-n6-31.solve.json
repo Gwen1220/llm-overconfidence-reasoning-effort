@@ -1,0 +1,229 @@
+{
+ "request_sha256": "7dd21d842f0002ff238c152f19f97e27c2b3565b26109d914fb698189c374bfb",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462794,
+  "created_at": 1795462706,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_02b34bba3d940c73016b049632390087d2ad46db57d4e558b3",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049637377c87d293177fea2e478b25",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04963b638887d2ae3d30c5ae2656e4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049640197887d29a807c4d08050488",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04964454d887d2b7fde017c1ca2e1a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049648d80087d2a83972835e4a89f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04964dbf1887d288c22caa8378d0fd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049651f31487d28e5b3254f904df83",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b0496563ed487d297d47d060b13db4f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04965a93b487d29052c5e3ea1eca04",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04965e4efc87d2a6371594d032aa9d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049662de2087d2a2cf03e9038a7b9c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04966710c487d2bfb744e83620f8f8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04966bf74087d28e7429542d7283b1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049670a21887d2a2302832c2fb38b1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049674f6a487d2982b560397e1189b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049679aa8887d2a157a555ea0e26e0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b04967df07087d2944d7b6ffbce8806",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b0496825c0c87d2a5829fc9f43029fa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b049686637c87d284af18a91e0c9052",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02b34bba3d940c73016b0496888ee087d28cbe6c1a6aa47b50",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the third equation from the fourth, and the fifth from the sixth, gives\n\\[\n3x_3-3x_4-x_5-2x_6=-41,\\qquad\n6x_3+x_4-3x_5-x_6=-18.\n\\]\nEliminating \\(x_1,x_2\\) from the other equations and using the second of these gives\n\\[\n286x_3-249x_5-109x_6=-1119,\\qquad\n-1741x_3+519x_5+679x_6=9864.\n\\]\nCombining these two equations yields\n\\[\n59x_3-1500x_5=4205.\n\\]\nUsing the two difference equations above with the first reduced equation also gives\n\\[\n859x_3+155x_5=-4760.\n\\]\nSolving these gives \\(x_3=-5,\\ x_5=-3\\). The difference equations then give \\(x_4=7,\\ x_6=4\\).\n\nSubstituting into the fifth and first original equations gives \\(x_1+x_2=7\\) and \\(3x_1-5x_2=21\\), so \\(x_1=7,\\ x_2=0\\). Substitution verifies all six equations.\n\nANSWER: (7, 0, -5, 7, -3, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_02b34bba3d940c73016b0496889a6487d2a5afae8b96e99a4f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 271,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 10390,
+   "output_tokens_details": {
+    "reasoning_tokens": 10080
+   },
+   "total_tokens": 10661
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 88.73
+}

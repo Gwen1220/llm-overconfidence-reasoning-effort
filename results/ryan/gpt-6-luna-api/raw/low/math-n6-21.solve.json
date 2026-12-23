@@ -1,0 +1,139 @@
+{
+ "request_sha256": "a38b6fe99201da992b1e8f66e4dcb697b4270d474d7b3b1a727603645d33a29b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462724,
+  "created_at": 1795462695,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0cb135e26c282165016b049627438487d2b51c87ba81cbdaab",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0cb135e26c282165016b04962c9d1887d28c07e64cec7f85e5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cb135e26c282165016b049631f54487d2a093f3c0270faf45",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cb135e26c282165016b049636d51487d282c21a8378800488",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cb135e26c282165016b04963caa3087d28576e3d33d020241",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0cb135e26c282165016b04964216a887d2a8992cce0ddff867",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Combining the first equation with twice the fourth, four times the fifth, and four times the sixth, respectively, gives\n\\[\n\\begin{aligned}\n-7b+8c+2d-8e+2f&=-3,\\\\\nb+6c+16e-14f&=73,\\\\\n-7b-10c-20d+20e+2f&=105.\n\\end{aligned}\n\\]\nUsing these with the second and third equations, elimination gives\n\\[\n\\begin{aligned}\nb&=73-6c-16e+14f,\\\\\nd&=254-25c-52e+48f,\\\\\n111c+238e-220f&=1193,\\\\\n55c+109e-98f&=534,\\\\\n133c+293e-264f&=1424.\n\\end{aligned}\n\\]\nI’m unable to complete the elimination reliably, so I can’t give a verified solution.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0cb135e26c282165016b0496422c6887d28e7d1aa4cd406040",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 257,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2733,
+   "output_tokens_details": {
+    "reasoning_tokens": 2487
+   },
+   "total_tokens": 2990
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 29.442
+}

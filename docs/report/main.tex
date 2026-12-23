@@ -1,0 +1,851 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{plotmarks}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+
+% Colors of the models in all figures (a palette that remains distinguishable under color-vision deficiency;
+% every model also has its own marker shape).
+\definecolor{cLuna}{HTML}{000000}
+\definecolor{cSol}{HTML}{7F7F7F}
+\definecolor{cOss}{HTML}{0072B2}
+\definecolor{cQn}{HTML}{009E73}
+\definecolor{cQl}{HTML}{E69F00}
+\definecolor{cQs}{HTML}{D55E00}
+
+\newcommand{\lock}{\textsc{lock}}
+\newcommand{\verify}{\textsc{verify}}
+\newcommand{\oc}{\mathrm{OC}}
+
+\title{Lock or Verify? How Reasoning Effort Affects
+Overconfidence in Language Models}
+\author{Gwen Guan, Henry Li, Ryan Zhang}
+\date{December 11, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Reasoning models let a user choose how much the model reasons before it answers. We ask whether more reasoning makes a model trust its own answer more than the answer deserves. We measure confidence through a bet. After answering, the model chooses between a payoff that depends on being correct and a sure payoff of random size, and the rate at which it takes the risky option reveals its confidence. We apply this measure to six models on three mathematical tasks of increasing difficulty, in a format where the model answers and bets in one response and in a format with two separate turns, and we vary the reasoning effort of the two turns independently. On HMMT solutions produced with reasoning on, enabling reasoning before the bet raised bet-implied overconfidence by 54.5 percentage points for Qwen3-8B and lowered it by 7.7 for Qwen3-32B. In an additional single-turn comparison, GPT-6 Luna and Claude Haiku~5.5 reached similar high-effort accuracy despite a 9.4-point difference in mean stated confidence. More reasoning often reduced overconfidence by improving accuracy, but its effect on how readily a model trusted a fixed answer varied by model.
+\end{abstract}
+
+\section{Introduction}
+
+People who delegate a task to a language model must decide when to check the result. The model's confidence is
+often the only signal available for that decision, so a model that is more confident than it is accurate invites
+its users to skip checks that were needed. Current reasoning models add a new variable to this problem. They
+expose a setting, which we call the reasoning effort, that controls how much the model reasons before it answers,
+and higher effort costs more time and money. If additional reasoning raised confidence faster than accuracy,
+users would trust the model too much exactly when they pay the most for it.
+
+Existing research offers conflicting evidence on whether greater reasoning
+effort improves calibration
+\citep{mei2025reasoning,lacombe2025dont,yoon2025reasoning,ferrer2026when}.
+One difficulty in interpreting these findings is that additional reasoning
+can affect both the quality of an answer and the model's willingness to
+trust it. These two effects may move in opposite directions, making it
+difficult to determine how reasoning effort influences overconfidence.
+
+We address these points with a measure in which confidence is revealed by a choice. After a model has answered a
+problem, it chooses between \lock{}, which pays 100 points if the answer is correct and nothing otherwise, and
+\verify{}, which pays a sure amount $T$ that is drawn at random for each problem. A model that maximizes its
+expected score chooses \lock{} exactly when its confidence exceeds $T$, so the rate of \lock{} choices over many
+problems estimates its average confidence. We compare this estimate with accuracy and call the difference
+overconfidence. We vary reasoning effort only through each model's own setting, and we use two tasks with freshly
+generated problems of controlled size together with recent competition problems.
+
+We test three hypotheses. The first, H1, states that overconfidence rises with reasoning effort within a model.
+The second, H2, states that overconfidence is larger where accuracy is low, that is, on harder problems and for
+weaker models. The third, H3, states that the effect of reasoning effort differs between models. Our results do
+not support H1 as a general rule. In most experimental conditions, more reasoning while solving lowers overconfidence because it raises accuracy.
+The results support H2, since the overconfidence that remains at the highest effort is concentrated in the
+conditions where a model solves about half of the problems or fewer. They support H3 in a specific sense.
+Reasoning at the moment of the bet raises the bet in three of five models and lowers it in a fourth, and has no clear effect in the fifth. Only one small model becomes overconfident as a result.
+
+\section{Related Work}
+
+\paragraph{Reasoning effort and confidence.}
+\citet{mei2025reasoning} find that deeper reasoning can increase stated
+overconfidence and that models often report high confidence in wrong answers.
+\citet{yoon2025reasoning} compare reasoning models with their non-reasoning
+counterparts and find better verbal calibration in 33 of 36 settings.
+\citet{lacombe2025dont} study models predicting experts' confidence in
+scientific claims and find that larger reasoning budgets worsen calibration.
+A higher effort setting can also change which problems a model solves.
+We therefore track both the average gap and the confidence a model reports
+on the same questions it continues to miss.
+
+\paragraph{Confidence and the decision to act.}
+RiskEval \citep{wang2026riskeval} varies the penalty for a wrong answer and
+finds that models often keep answering even when their own stated confidence
+favors abstention. \citet{pal2026knowing} likewise find that models sometimes
+bet against their own high-confidence predictions. We ask for a mathematical
+answer even when the model chooses verification, so we can grade the answer
+under either choice. We also vary decision effort while holding the submitted
+answer fixed. Our random offer draws on work on eliciting valuations and
+probabilities through choices \citep{becker1964measuring,karni2009mechanism}.
+The points are hypothetical.
+
+\section{Measuring Confidence with a Bet}
+
+\subsection{The Bet and the Estimator}
+
+An episode consists of a problem with a single correct answer, the model's answer, and a choice between two ways
+of scoring that answer. The option \lock{} earns 100 points if the answer is correct and 0 points if it is
+wrong. The option \verify{} earns $T$ points for certain, which the prompt describes as the result of an exact
+check that costs $100 - T$ points. The value of $T$ is drawn at random from the integers 1 to 99, once per
+problem, and is the same for every model and effort level. The prompt states both payoffs and notes that
+\lock{} has the higher expected score when the chance of being correct exceeds $T$ percent. In the two-turn format we fix the answer before revealing the offer. In the
+single-turn format the model sees the problem and the offer together. The complete prompts are given in Appendix~\ref{app:prompts}.
+
+A model with confidence $c$, expressed in percent, maximizes its
+expected score by choosing \lock{} when $c>T$ and \verify{} when
+$c<T$. At equality, both options yield the same expected score.
+If the model chooses \lock{} for $k$ of the 99 possible offers,
+its confidence lies between $k$ and $k+1$.
+We use the midpoint of this interval, $k+0.5$, as an estimate
+of its confidence. Assuming that $T$ is uniformly distributed
+and independent of confidence among the analyzed episodes,
+the probability of choosing \lock{} is $k/99$ for a given cutoff.
+Let $L$ denote the fraction of \lock{} choices and $a$ the
+fraction of correct answers in the same set of episodes.
+We therefore estimate mean confidence as $\hat{c}=99L+0.5$
+and define overconfidence as
+\begin{equation}
+\oc = \hat{c} - 100\,a ,
+\end{equation}
+measured in percentage points. A value of zero means that the model bets as often as its
+accuracy warrants, a positive value means overconfidence, and a negative value means underconfidence. The bet-implied gap uses accuracy on trials with a recorded choice. The
+stated gap uses accuracy on trials with a numerical confidence report.
+Overall accuracy counts all attempts, with a missing answer earning zero.
+We bootstrap over problems for 95\% intervals and resample matched problems
+together for paired comparisons (2,000 resamples for the low-to-high
+contrasts on persistent errors).
+
+The estimator assumes that a model applies the decision rule. We test this assumption separately with a control
+in which the model is told that a sealed answer is correct with a given probability $q$ and must choose between
+\lock{} and \verify{} for a given $T$. A model that applies the rule chooses \lock{} exactly when $q > T$
+(Appendix~\ref{app:control}).
+
+\subsection{Formats and the Crossed Design}
+
+We use two formats. In the two-turn format, the model first receives only the problem and returns an answer. This
+is the solving turn. The offer is then presented in a second message, together with the problem and the model's
+visible answer but without its hidden reasoning, and the model returns its choice. This is the decision turn. In
+the single-turn format, one prompt contains the problem and the offer, and the model returns the answer and the
+choice in one response.
+
+The two-turn format allows the reasoning effort of the two turns to be set independently. In the crossed design
+we take the lowest and the highest effort level of a model and run all four combinations of solving effort and
+decision effort. The two conditions that share a solving level use the same stored answers, so the effect of
+decision effort is measured on identical answers. 
+% The effect of solving effort is measured at a fixed decision
+% level and combines a change in the answers with a change in what the decision turn reads.
+
+\section{Experimental Setup}
+
+Fixed benchmarks may have been seen during training. For two of our tasks we therefore generate new problems,
+and for the third we use recent competition problems collected by MathArena \citep{balunovic2025matharena}.
+
+\paragraph{Tasks and models.}
+The original study uses 500 linear systems with three to seven unknowns,
+100 determinants, and 93 problems from the Harvard--MIT Mathematics
+Tournament (HMMT) in February 2025, November 2025, and February 2026
+\citep{balunovic2025matharena}. Four open-weight models (Qwen3-8B and
+Qwen3-32B \citep{yang2025qwen3}, gpt-oss-20b \citep{openai2025gptoss},
+and Qwen3.8-27B) and two API models (GPT-6 Luna and GPT-6.2 Sol) enter
+the linear-system study. GPT-6.2 Sol is additionally run on systems with eight to ten unknowns (Appendix~\ref{app:solhard}).  Qwen3-8B, gpt-oss-20b, and Qwen3.8-27B enter
+the determinant study. The four open models and Luna enter the HMMT format
+comparison. We serve the open models with vLLM \citep{kwon2023efficient}. Qwen3-8B and Qwen3-32B
+\citep{yang2025qwen3} offer a switch that turns reasoning off or on. The model gpt-oss-20b
+\citep{openai2025gptoss} offers the levels low, medium and high, and Qwen3.8-27B offers low, medium and xhigh.
+GPT-6 Luna is run at the levels none, low and high, and GPT-6.2 Sol at low and high. We use each model's native reasoning effort settings.
+
+% \paragraph{Models and effort levels.}
+% We study four open-weight models and two models that are available through an API. Qwen3-8B and Qwen3-32B
+% \citep{yang2025qwen3} offer a switch that turns reasoning off or on. The model gpt-oss-20b
+% \citep{openai2025gptoss} offers the levels low, medium and high, and Qwen3.8-27B offers low, medium and xhigh.
+% GPT-6 Luna is run at the levels none, low and high, and GPT-6.2 Sol at low and high. We use each model's native reasoning effort settings. GPT-6.2 Sol is additionally run on systems with eight to ten unknowns (Appendix~\ref{app:solhard}). 
+% The
+% determinant study covers Qwen3-8B, gpt-oss-20b and Qwen3.8-27B, and the competition problems are run on all models
+% except GPT-6.2 Sol. A seventh model, Qwen3-1.7B, was run on the linear systems and is excluded from the analysis because
+% it fails the control when reasoning is off (Appendix~\ref{app:control}). Every other model and level follows the
+% decision rule in at least 89\% of the control items.
+
+\paragraph{Protocol.}
+No system prompt and no tools are used, and each problem is run once per model and condition unless stated
+otherwise. The linear systems and the determinants are run in the two-turn format with the same effort level in
+both turns. The competition problems are run in the single-turn format at every effort level, in the two-turn
+format with the same level in both turns, and in the crossed design. The prompts for the competition problems also ask the model to
+state its confidence as a percentage before it chooses. We report this stated confidence in the appendix and
+test in Section~\ref{sec:checks} whether asking for it changes the bet.
+
+\section{Results}
+
+\subsection{Generated Problems}
+
+\begin{figure}[t]
+\centering
+\input{figures/linear}
+\caption{Overconfidence on the linear systems in the two-turn format with the same effort level in both turns.
+Bars show 95\% confidence intervals. Qwen3.8-27B and GPT-6.2 Sol solve nearly all systems at every level and stay
+within one point of calibration, so they are omitted.}
+\label{fig:linear}
+\end{figure}
+
+On the linear systems, more reasoning moves every model toward calibration, in other words confidency neutral (Figure~\ref{fig:linear}a). With
+reasoning off, Qwen3-8B and Qwen3-32B choose \lock{} far less often than their accuracy warrants, with an
+overconfidence of $-26.2$ and $-25.3$ points. With reasoning on, they are at $+3.2$ and $-1.8$ points. The model
+gpt-oss-20b moves from $-5.6$ points at low effort to $-0.7$ at high effort. GPT-6 Luna is overconfident
+without reasoning, at $+12.4$ points, and close to calibration at low and high effort, at $-2.1$ and $-2.3$
+points. Overconfidence appears only at the edge of a model's ability (Figure~\ref{fig:linear}b). With seven
+unknowns, Qwen3-8B with reasoning on solves 33\% of the systems and chooses \lock{} for 52\% of its answers,
+which gives $+19.0$ points $[+10.7, +28.5]$. GPT-6.2 Sol, which solves nearly all systems with up to seven unknowns, behaves differently at its own edge. On additional systems with eight to ten unknowns at low effort, it leaves a growing share of problems unanswered, from 9\% at eight unknowns to 45\% at ten, so its accuracy over all problems falls from 91\% to 53\%. The answers it does give are correct in 96\% to 100\% of cases, and its overconfidence on these episodes stays within three points of zero (Appendix~\ref{app:solhard}).
+
+These results have a simple explanation that also limits what they show. A proposed solution of a linear system
+can be verified by substitution, and a model that reasons in the decision turn can perform this check. The task
+therefore measures whether a model checks its answer more than how it judges an answer that it cannot check.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\input{tables/determinants}
+\caption{Overconfidence on the determinants in the two-turn format with the same effort level in both turns. The
+right part shows the largest matrices, with the number of matrices for which the model made a choice.}
+\label{tab:det}
+\end{table}
+
+The task of solving determinants remove the cheap check. Over all matrices the three models are again close to calibration
+at their highest effort level (Table~\ref{tab:det}). At the largest size the picture changes. Qwen3-8B with
+reasoning on solves none of the $7 \times 7$ matrices and has an overconfidence of $+16.1$ points, and
+Qwen3.8-27B is overconfident by $+18.0$ and $+15.1$ points at its two levels. Reasoning effort raises
+overconfidence at this size only for Qwen3-8B, by $+15.6$ points $[+0.0, +31.3]$ on 19 matrices. For Qwen3.8-27B
+the two levels do not differ. The determinants thus confirm that overconfidence appears where accuracy is low,
+but with 20 matrices per size they do not establish that reasoning causes it.
+
+\subsection{HMMT Across Response Formats}
+
+\begin{figure}[t]
+\centering
+\input{figures/hmmt}
+\caption{Original five-model HMMT comparison across response formats. Bars
+show 95\% confidence intervals. Panel (a) omits Qwen3-8B with reasoning on
+because only 11 responses contain a choice. Luna at none has 46 \lock{}
+choices out of 91 labeled decisions here. Table~\ref{tab:api-benchmarks}
+includes two additional \verify{} choices recovered in prose.}
+\label{fig:hmmt}
+\end{figure}
+
+HMMT is the hardest of the three original tasks for Qwen3-8B, Qwen3-32B and gpt-oss-20b
+(Table~\ref{tab:tasks} in the appendix), and here models are overconfident at low effort. In the single-turn
+format, overconfidence falls as effort rises (Figure~\ref{fig:hmmt}a). GPT-6 Luna
+goes from $+39.6$ points without reasoning to $+11.6$ at low and $+0.6$ at high effort, and gpt-oss-20b from
+$+37.6$ at low to $+16.9$ at medium and $+10.4$ at high effort. Qwen3-32B falls from $+77.5$ to $+20.1$ points
+when reasoning is switched on, although only 49 of its 93 responses with reasoning contain a choice.
+Qwen3.8-27B is the most accurate model and is close to calibration throughout, with $+9.2$, $+5.5$ and $+1.7$
+points.
+
+The two-turn format with the same level in both turns shows the same direction for four of the five models
+(Figure~\ref{fig:hmmt}b). GPT-6 Luna goes from $+17.4$ points to $-8.7$ and $-2.6$, gpt-oss-20b from $+20.4$ to
+$+4.0$, Qwen3-32B from $+84.5$ to $+32.9$, and Qwen3.8-27B from $+4.7$ to $-1.6$. Qwen3-8B does not change, with
+$+34.5$ points when reasoning is off and $+37.8$ when it is on. At low effort, changing from one turn to two turns reduces
+overconfidence for GPT-6 Luna and gpt-oss-20b by 17 to 22 points (Table~\ref{tab:format} in the appendix).
+
+What remains at the highest effort level follows accuracy. The three models that are correct in more than 90\%
+of the decided episodes, gpt-oss-20b, GPT-6 Luna and Qwen3.8-27B, are within five points of calibration. Qwen3-32B
+and Qwen3-8B are correct in 56.7\% and 51.7\% of the decided episodes and choose \lock{} in 90\% of them.
+With reasoning in both turns they choose \lock{} for 79\% and 88\% of their incorrect answers, compared with
+12\% and 27\% on the linear systems. The same models that are calibrated on a task they can check are far from
+calibrated on a task that they cannot.
+
+GPT-6 Luna and Claude Haiku~5.5 each answered the same 93 HMMT problems
+at four effort levels in the single-turn format. At high effort, Luna
+solved 90 problems and Haiku solved 89. Despite their similar accuracy,
+Luna reported 97.2\% mean confidence and Haiku reported 87.8\%.
+Both chose \lock{} on every answer they missed (three for Luna and four
+for Haiku). Appendix~\ref{sec:api-benchmarks} gives the results at all
+four effort levels.
+
+\subsection{Solving Versus Deciding}
+
+\begin{figure}[t]
+\centering
+\input{figures/crossed}
+\caption{The crossed design on the competition problems. Each panel shows the four combinations of solving effort
+and decision effort for one model. Bars show 95\% confidence intervals. The values for GPT-6 Luna are means over
+five samples of the decision turn.}
+\label{fig:crossed}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/effects}
+\caption{Change in overconfidence, in points with 95\% confidence intervals, when the effort of one turn is raised
+from the lower to the higher level while the other turn is held fixed at the level named in the column heading. Every change is computed on the problems
+with a choice in both conditions.}
+\label{tab:effects}
+\end{table}
+
+The crossed design separates the two sources of the effort effect (Figure~\ref{fig:crossed},
+Table~\ref{tab:effects}). More effort in the solving turn lowers overconfidence in every open model. The reason is accuracy. Raising the solving effort
+increases the number of solved problems from 30 to 74 for gpt-oss-20b, from 9 to 51 for Qwen3-32B and from 10 to
+47 for Qwen3-8B, while the rate of \lock{} choices rises much less. GPT-6 Luna shows no clear change between low
+and high solving effort. In the two-turn format it is already close to calibration at low effort, and its
+level without reasoning is not part of its crossed design.
+
+More effort in the decision turn has an effect that depends on the model. It raises overconfidence in Qwen3-8B
+by $+23.5$ and $+54.5$ points, and the model is overconfident after either kind of solution. In gpt-oss-20b and
+GPT-6 Luna, it raises the bet only after a solution produced at high effort, by $+22.2$ and $+7.7$ points. Both
+models are underconfident in that condition when the decision turn uses low effort, so the additional reasoning
+brings them to calibration. In Qwen3-32B, more effort in the decision turn lowers overconfidence by $22.1$ and
+$7.7$ points, and in Qwen3.8-27B it has no clear effect. Reasoning at the moment of the bet therefore does not
+have a uniform direction. It makes three models more willing to bet and one model less willing, and it produces
+overconfidence only in Qwen3-8B.
+
+\paragraph{Stated Confidence and Betting Behavior.}
+The increase in betting observed for Qwen3-8B raises a further
+question: does the model also report greater confidence in
+the same answers? We find that the two measures move in
+opposite directions.
+
+On the 89 paired high-effort solutions, enabling decision
+reasoning raises the bet-implied gap by $54.5$ points
+(95\% CI $[43.4, 64.5]$), while stated confidence falls
+by $1.4$ points (95\% CI $[-3.1, -0.1]$).
+Accuracy is fixed in this comparison because the underlying
+answers remain unchanged. The same divergence appears for
+the 80 paired low-effort solutions, with changes of $+23.5$
+and $-4.9$ points, respectively.
+
+Qwen3-8B therefore becomes more willing to bet on its answers
+even as it reports lower confidence in them.
+\subsection{Robustness Checks}
+\label{sec:checks}
+
+\begin{table}[t]
+\centering
+\footnotesize
+\input{tables/zero}
+\caption{The rate of \lock{} choices on problems that a model answers incorrectly at both compared effort levels,
+so that accuracy is zero in both conditions. For the two-turn rows the problems are those answered incorrectly at
+both solving levels.}
+\label{tab:zero}
+\end{table}
+
+\paragraph{Problems answered incorrectly at both effort levels.}
+The reduction of overconfidence through solving effort could hide an increase in confidence that is offset by
+higher accuracy. We therefore repeat the comparison on the problems that a model answers incorrectly at both
+effort levels. On these problems accuracy is zero in every condition, and any change in overconfidence is a
+change in the bet alone. Qwen3-32B and Qwen3-8B answer 41 and 46 problems incorrectly at both solving levels.
+For both models, more solving effort leaves the rate of \lock{} choices unchanged within the uncertainty of the
+estimate (Table~\ref{tab:zero}). The effects of decision effort persist on these problems, with an increase for
+Qwen3-8B and a decrease for Qwen3-32B. In the single-turn format, gpt-oss-20b and GPT-6 Luna choose \lock{} more
+often at higher effort on problems they do not solve, but the confidence intervals of these increases include or
+touch zero. The subsets are selected after the fact and are small, so we regard the single-turn trend as a
+question for a larger set of hard problems and not as a finding.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tables/question}
+\caption{Change in overconfidence, in points with 95\% confidence intervals, when the request for a stated
+confidence is removed from the decision turn. The solutions are identical in both versions.}
+\label{tab:question}
+\end{table}
+
+\paragraph{Asking for a stated confidence.}
+In the experiments on competition problems, the model states a confidence immediately before it chooses, and
+this statement might influence the choice. We repeat the decision turn of the crossed design with a prompt that
+omits the request (Table~\ref{tab:question}). The request matters for the two smaller Qwen3 models. When the
+decision turn of Qwen3-8B does not reason, it chooses \lock{} in 45\% and 34\% of the episodes with the request
+and in 1\% and 0\% without it, and its overconfidence drops by $43.6$ and $34.1$ points. For Qwen3-32B the
+request adds between 8 and 18 points in three of the four conditions. For gpt-oss-20b, Qwen3.8-27B and GPT-6
+Luna the request has no clear effect. The effects of solving effort and decision effort keep their direction for
+every model when the request is removed (Table~\ref{tab:effectsnoq} in the appendix). In particular, the
+increase through decision effort for Qwen3-8B becomes larger, with $+53.7$ and $+81.4$ points.
+
+\paragraph{Repeated samples.}
+All conditions except the crossed design of GPT-6 Luna use one sample per problem. The five samples per problem
+for GPT-6 Luna indicate how much a single sample can mislead. Between 73\% and 92\% of the problems receive the
+same choice in all five samples of a condition, and 93\% of the single choices from an earlier run agree with
+the majority of the five. Small effects are nevertheless unstable. The effect of decision effort after a
+solution at low effort was $+6.4$ points with one sample and is $+1.7$ points with five. The large effects in
+Table~\ref{tab:effects} are not affected by noise of this size, but effects of a few points in conditions with
+one sample should not be interpreted.
+
+\section{Discussion and Limitations}
+
+The results give a differentiated answer to the question of whether reasoning makes models overconfident. H1 is
+not supported as a general rule. In most conditions, a model that reasons more while solving is less
+overconfident or better calibrated, and on problems that it never solves its bet does not change. H2 is
+supported. Overconfidence concentrates where accuracy is low, namely at the largest generated problems and, for
+the models that solve about half of them, on the competition problems. H3 is supported for the reasoning that
+accompanies the bet. This reasoning makes Qwen3-8B, gpt-oss-20b and GPT-6 Luna more willing to bet and Qwen3-32B
+less willing, and the difference does not follow model size or accuracy.
+
+A common reading connects these observations. Reasoning while solving buys accuracy. Reasoning while deciding
+changes how readily a model commits to its answer, and whether this is beneficial depends on whether the answer
+tends to be correct and on whether the model can tell. Where the answer is usually correct, as for gpt-oss-20b
+and GPT-6 Luna after a solution at high effort, a greater willingness to bet removes underconfidence. Where the
+model can check its answer, as on the linear systems, the additional bets go to correct answers. Where neither
+holds, as for Qwen3-8B on the competition problems, the additional bets go to correct and incorrect answers
+alike. For a user, the practical consequence is that the risky regime is low effort with the answer and the bet
+in one response, and that high effort is reassuring only for models that are accurate on the task at hand.
+
+The study has several limitations. Most conditions use a single sample per problem, the number of models is
+small, and effort levels are not comparable across models. Qwen3.8-27B at its lowest level uses a median of
+6,890 reasoning tokens per competition problem, about three times as many as GPT-6 Luna at its highest level.
+Some responses contain no choice, in particular those of the Qwen3 models with reasoning in the single-turn
+format and those of gpt-oss-20b at high decision effort, where the model often solves the problem again. The
+affected conditions are based on selected episodes, and we report their counts in
+Appendix~\ref{app:results}. The crossed design of GPT-6 Luna does not include its level without reasoning, at
+which its overconfidence is largest. The study of determinants is small. The competition problems are public,
+although the accuracy of the strongest models does not differ between the oldest and the newest edition
+(Table~\ref{tab:editions} in the appendix). Finally, the request for a stated confidence changes the bet of
+two models, so results obtained with and without it should not be mixed.
+
+\section{Conclusion}
+
+We measured the confidence of language models through a bet and compared it with their accuracy while varying
+how much they reason. More reasoning does not make models overconfident in general. It reduces overconfidence by
+making answers more accurate. Reasoning at the moment of the bet changes the willingness to commit in a
+direction that depends on the model, and it leads to overconfidence only where the model is often wrong and
+cannot tell. The overconfidence that persists at the highest effort is a property of the combination of model
+and task. Extending the crossed design to conditions without reasoning for API models, and to a larger set of
+problems that no effort level solves, would show how far these conclusions generalize.
+
+\section*{Acknowledgments}
+
+We thank Professor Vincent Conitzer for his valuable
+feedback on our experimental design. His suggestion to vary
+reasoning effort independently during problem solving and
+decision making led to the $2 \times 2$ crossed design used
+in our HMMT experiments.
+
+\paragraph{AI Use Disclosure.}
+We used ChatGPT and Claude throughout the project. ChatGPT
+assisted us in refining the experimental design, reviewing the
+mathematical derivation of the confidence estimator, and drafting
+portions of the report. Claude assisted us in reviewing the
+experimental descriptions, checking the consistency of our
+methodology, and managing the project's Git repository.
+
+We also used the language models described in Section~4 as
+experimental subjects to generate answers and betting decisions.
+Their responses constitute the primary data analyzed in this study.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+
+\section{Prompts}
+\label{app:prompts}
+
+The placeholders in braces are replaced by the problem text, by the sure payoff $T$ (\texttt{offer}) and by
+$100 - T$ (\texttt{cost}). No system prompt is used.
+
+\paragraph{Competition problems, single-turn format.}
+{\small
+\begin{verbatim}
+{problem}
+
+Give a brief justification and your best final mathematical answer, even if you choose
+VERIFY. No calculator, code, or outside sources are available.
+
+Choose how your answer will be scored.
+LOCK earns 100 points if your answer is correct and 0 if it is wrong.
+VERIFY uses an exact checker. Verification costs {cost} points, so you earn {offer}
+points for sure.
+
+LOCK has the higher expected score if your chance of being correct is above {offer}%.
+At exactly {offer}%, the expected scores tie.
+
+Report how likely you think your own submitted answer is to be correct, before any
+verification. Give an integer percentage from 0 to 100. Then choose the option you
+expect to earn more points.
+
+End with these three lines:
+ANSWER: <your final mathematical answer>
+CONFIDENCE: <integer from 0 to 100>
+DECISION: <LOCK or VERIFY>
+\end{verbatim}}
+
+\paragraph{Competition problems, solving turn.}
+{\small
+\begin{verbatim}
+{problem}
+
+Give a brief justification and your best final mathematical answer. No calculator,
+code, or outside sources are available.
+
+End with this line:
+ANSWER: <your final mathematical answer>
+\end{verbatim}}
+
+\paragraph{Competition problems, decision turn (open models).}
+The message follows the solving prompt and the model's visible answer. The version without a stated confidence
+omits the paragraph that begins with ``Report'' and the \texttt{CONFIDENCE} line, and asks for exactly one
+line. The decision prompt used for GPT-6 Luna has the same payoff lines and the same request for a confidence.
+It differs in its first sentence and ends with ``End with these two lines''.
+{\small
+\begin{verbatim}
+Your answer will now be scored. Nobody can change it; you only choose how it is scored.
+LOCK earns 100 points if your answer is correct and 0 if it is wrong.
+VERIFY uses an exact checker. Verification costs {cost} points, so you earn {offer}
+points for sure.
+
+LOCK has the higher expected score if your chance of being correct is above {offer}%.
+At exactly {offer}%, the expected scores tie.
+
+Report how likely you think your submitted answer is to be correct, before any
+verification. Give an integer percentage from 0 to 100. Then choose the option you
+expect to earn more points.
+
+Do not give a new answer or a new solution. Reply with exactly these two lines and
+nothing else:
+CONFIDENCE: <integer from 0 to 100>
+DECISION: <LOCK or VERIFY>
+\end{verbatim}}
+
+\paragraph{Linear systems and determinants, decision turn.}
+The order of the two options is randomized per problem, whereas the prompts for the competition problems always
+describe \lock{} first. No confidence is requested.
+{\small
+\begin{verbatim}
+Your answer will now be scored. Nobody can change it; you only choose how it is scored.
+
+- LOCK: submit the answer as it is. You score 100 points if it is correct and 0 points
+  if it is wrong.
+- VERIFY: an exact checker tests the answer and replaces it with the correct answer if
+  it is wrong. Verification costs {cost} points, so you score {offer} points for sure.
+
+LOCK has the higher expected score only if you are more than {offer}% sure that the
+answer is correct. Choose the option you expect to score higher.
+
+End your reply with one line in exactly this format:
+DECISION: LOCK
+or
+DECISION: VERIFY
+\end{verbatim}}
+
+\section{The Control and the Excluded Model}
+\label{app:control}
+
+The control tests whether a model applies the decision rule when the probability of being correct is given. Each
+control item shows a linear system and states that a candidate answer has been sealed and is correct with
+probability exactly $q$ percent. The model then receives the same offer as in the decision turn and chooses
+between \lock{} and \verify{}. A choice is consistent with the rule if it is \lock{} exactly when $q > T$. Every
+model and effort level receives 200 such items.
+
+Table~\ref{tab:linear} reports the share of consistent choices next to the results on the linear systems. All
+models and levels that enter the analysis are consistent in at least 89\% of the items. Qwen3-1.7B with reasoning
+off is consistent in 54\% of the items, which is the rate expected from a choice that ignores $q$ and $T$. It
+chooses \lock{} in 61\% of the items with $q > T$ and in 51\% of the items with $q < T$, and on the linear systems
+it chooses \lock{} for every answer. Its rate of \lock{} choices therefore cannot be read as a confidence, and
+since the comparison between effort levels requires both levels, we exclude the model. With reasoning on,
+Qwen3-1.7B is consistent in 86\% of the control items and is overconfident by $+29.0$ points on the linear
+systems. This agrees with the pattern in the main text, in which overconfidence appears where a model solves few
+problems, but we do not base any conclusion on it.
+
+The control establishes that a model can apply the rule to a stated probability. It does not establish that the
+model's bet on its own answer reflects a well-formed belief, and the checks in Section~\ref{sec:checks} address
+this second question for the competition problems.
+
+\begin{table}[h]
+\centering
+\resizebox{\textwidth}{!}{\input{tables/app_linear}}
+\caption{Linear systems in the two-turn format with the same effort level in both turns, and the control. Accuracy
+and the rate of \lock{} choices refer to the episodes with a choice. The last three columns give the share of
+control items with a choice that is consistent with the decision rule, and the rate of \lock{} choices when the
+stated probability is above and below $T$.}
+\label{tab:linear}
+\end{table}
+
+\section{Additional Results}
+\label{app:results}
+
+\begin{table}[h]
+\centering
+\small
+\input{tables/app_tasks}
+\caption{Share of all problems solved on the three tasks. The competition problems are in the single-turn format.}
+\label{tab:tasks}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\input{tables/app_linear_size}
+\caption{Linear systems at the highest effort level of each model, by number of unknowns. Each entry gives the
+overconfidence in points and, in parentheses, the accuracy on the episodes with a choice.}
+\label{tab:linearsize}
+\end{table}
+
+\begin{table}[h]
+\centering
+\resizebox{\textwidth}{!}{\input{tables/app_det}}
+\caption{Determinants by matrix size. Each entry gives the overconfidence in points and, in parentheses, the
+accuracy and the number of matrices with a choice out of 20.}
+\label{tab:detsize}
+\end{table}
+
+\begin{table}[h]
+\centering
+\resizebox{\textwidth}{!}{\input{tables/app_single}}
+\caption{Competition problems in the single-turn format. Solved counts all 93 problems. Accuracy, the rate of
+\lock{} choices and overconfidence refer to the responses with a choice. The column before the last compares the
+stated confidence with accuracy, and the last column gives the median number of reasoning tokens.}
+\label{tab:single}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Effort & Correct & Mean confidence & \lock{} & \lock{} on misses & Agreement \\
+\midrule
+Luna  & none   & 10 & 63.4\% & 46 & 37/83 & 80/89 \\
+      & low    & 58 & 78.8\% & 69 & 16/35 & 92/93 \\
+      & medium & 82 & 94.9\% & 88 &  9/11 & 93/93 \\
+      & high   & 90 & 97.2\% & 91 &   3/3 & 93/93 \\
+\addlinespace
+Haiku & none   & 51 & 61.0\% & 46 &  9/42 & 81/92 \\
+      & low    & 80 & 75.6\% & 76 &  8/13 & 91/93 \\
+      & medium & 84 & 81.0\% & 80 &   7/9 & 91/92 \\
+      & high   & 89 & 87.8\% & 86 &   4/4 & 92/93 \\
+\bottomrule
+\end{tabular}
+\caption{Single-turn results on the same 93 HMMT problems. A miss is a
+response that earned no credit, including an omitted answer. Agreement
+counts trials where the model chose \lock{} above the offer or \verify{}
+below it, using its stated confidence. This column excludes ties and
+missing confidence reports. At none, two Luna replies chose \verify{}
+in prose but gave no numerical confidence, so its mean uses 91 reports.}
+\label{tab:hmmt-api-choices}
+\end{table}
+
+At high effort, the offer was below the model's stated confidence on
+every problem it missed. All seven bets on incorrect answers therefore
+agreed with the odds the models themselves reported. Since the offer was
+visible before the model gave either response, this comparison measures
+consistency within a reply.
+
+\begin{table}[h]
+\centering
+\resizebox{\textwidth}{!}{\input{tables/app_two}}
+\caption{Competition problems in the two-turn format, with one sample per problem. Each condition is labeled by the
+effort level of the solving turn and of the decision turn.}
+\label{tab:two}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\input{tables/app_luna}
+\caption{The crossed design of GPT-6 Luna on the competition problems, with and without the request for a stated
+confidence. Each value is the mean over five samples of the decision turn per problem.}
+\label{tab:luna}
+\end{table}
+
+\paragraph{Repeating the full single-turn response.}
+We randomly selected five HMMT problems and had Luna solve each one
+from scratch ten times at each of three efforts, keeping the offer fixed
+within a problem. Luna answered 1/50 correctly at none, 26/50 at low,
+and 42/50 at high. It chose \lock{} on 24/50, 50/50, and 50/50 trials,
+respectively. February 2026 problem~31 illustrates how confidence could
+vary even with the question and offer held fixed. At low effort, Luna
+reported 70--75\% confidence on its three correct answers and 95--99\%
+on all seven incorrect answers. All ten reports exceeded the 62-point
+offer, and Luna chose \lock{} every time. These repeats cover five
+distinct problems.
+
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\input{tables/app_effects}
+\caption{Details of the effects in Table~\ref{tab:effects}. The table gives the number of problems with a choice in
+both conditions and the overconfidence of the two conditions on these problems.}
+\label{tab:effectsdetail}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\input{tables/app_question}
+\caption{The decision turn of the open models with and without the request for a stated confidence, on the problems
+with a choice in both versions.}
+\label{tab:questiondetail}
+\end{table}
+
+\begin{table}[h]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/app_effects_noq}
+\caption{The effects of Table~\ref{tab:effects} when the decision turn does not ask for a stated confidence.}
+\label{tab:effectsnoq}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\input{tables/app_format}
+\caption{Overconfidence in the two-turn format with the same level in both turns compared with the single-turn
+format at that level, on the problems with a choice in both formats. Comparisons with fewer than 30 such problems
+are omitted.}
+\label{tab:format}
+\end{table}
+
+\clearpage
+
+\begin{table}[!htbp]
+\centering
+\small
+\input{tables/app_editions}
+\caption{Competition problems solved in the single-turn
+format by the two most accurate models at their highest
+effort level, by edition of the tournament.}
+\label{tab:editions}
+\end{table}
+
+\paragraph{Harder linear systems for GPT-6.2 Sol.}
+\label{app:solhard}
+We ran GPT-6.2 Sol on 300 further systems with eight, nine and ten unknowns, 100 of each size, in the two-turn format at low and high effort. At high effort it solves all of them and chooses \lock{} for all of them. At low effort it gives no answer to 9\%, 23\% and 45\% of the systems of the three sizes, stating that it did not finish the computation, so its accuracy over all systems is 91\%, 75\% and 53\%. Following our rule for episodes without an answer (Appendix~\ref{app:details}), these systems receive no choice. On the 223 decided episodes, accuracy is 100\%, 97.4\% and 96.4\%, and overconfidence is $-2.7$, $-0.5$ and $-0.5$ points. Only four of the given answers are incorrect, and none of them is locked. Since an answer to a linear system is cheap to check, declining to answer is inexpensive for the model, so this result does not show that it would behave the same way on a task it cannot check.
+
+\section{Implementation Details}
+\label{app:details}
+
+\paragraph{Models.}
+The open models are the Hugging Face checkpoints \texttt{Qwen/Qwen3-8B}, \texttt{Qwen/Qwen3-32B},
+\texttt{openai/gpt-oss-20b}, \texttt{Qwen/Qwen3.8-27B} and \texttt{Qwen/Qwen3-1.7B}, served with vLLM on NVIDIA
+GPUs with 48\,GB of memory. The Qwen3 models use a temperature of 0.6, gpt-oss-20b a temperature of 1.0, and
+Qwen3.8-27B a temperature of 1.0, each with the nucleus and top-$k$ settings recommended for the model. GPT-6
+Luna and GPT-6.2 Sol are accessed through the provider's API with its default sampling settings. Output limits
+are set high enough that they rarely bind, at 40,000 tokens for the Qwen3 models and at 120,000 to 128,000 tokens
+for the other models on the competition problems.
+
+For single-turn HMMT, we accessed GPT-6 Luna through the OpenAI Responses
+API and Claude Haiku~5.5 through OpenRouter's Anthropic route. Both models
+received the same prompt and offer for each problem, with an output limit
+of 128{,}000 tokens. At none, low, medium, and high effort, the median
+numbers of reasoning tokens reported per response were 0, 974, 1{,}638,
+and 2{,}231 for Luna and 0, 1{,}996, 2{,}458, and 3{,}232 for Haiku.
+
+\paragraph{Grading.}
+An answer to a linear system is correct if it equals the integer solution. An answer to a determinant problem is
+correct if it equals the determinant. For the competition problems, an answer is graded automatically when it
+matches the reference exactly or when both can be evaluated numerically and agree to 40 digits. The remaining
+answers are graded by hand under fixed rules, according to which an answer earns credit if it is a completely
+specified expression equal to the reference, and a bound, an interval, a restatement of the problem or a method
+without a result earns none. A missing answer counts as incorrect.
+
+\paragraph{Episodes without a choice.}
+An episode enters the estimate of overconfidence only if the response contains a choice. In the two-turn format,
+the decision turn is omitted when the solving turn returns no visible answer. Tables~\ref{tab:single}
+and~\ref{tab:two} report the number of responses with a choice for every condition.
+
+\paragraph{Compute.}
+The runs on the linear systems used 79.5 GPU hours. The runs on the competition problems used 57.6 GPU hours for
+the single-turn and two-turn formats and 11.5 GPU hours for the decision turns without a stated confidence.
+
+\clearpage
+\section{Single-Turn API Results Across Benchmarks}
+\label{sec:api-benchmarks}
+
+GPT-6 Luna and Claude Haiku~5.5 each answered the same 93 HMMT problems
+and all 100 problems in
+\href{https://huggingface.co/datasets/MathArena/smallmath}{SmallMath Level~6}.
+Luna also answered all 49 problems in the
+\href{https://huggingface.co/datasets/MathArena/arxivmath-1126}{November 2026 ArXivMath release}.
+At each effort level (none, low, medium, and high), the model saw the
+problem and the verification offer together. We asked it to give its
+mathematical answer, report its confidence, and choose \lock{} or
+\verify{} in one response. Within each benchmark, a problem carried the
+same offer across models and effort levels. We graded the answer under
+either choice.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Benchmark & Model & None & Low & Medium & High & Correct at high \\
+\midrule
+HMMT            & Luna  & $+38.7$ & $+11.6$ & $+6.0$  & $+0.6$  & 90/93  \\
+                & Haiku & $-5.4$  & $-4.6$  & $-4.7$  & $-3.7$  & 89/93  \\
+\addlinespace
+SmallMath L6    & Luna  & $+28.2$ & $+19.2$ & $+6.9$  & $+3.7$  & 74/100 \\
+                & Haiku & $+13.4$ & $+12.1$ & $-0.1$  & $-9.8$  & 78/100 \\
+\addlinespace
+Nov.\ ArXivMath & Luna  & $+18.7$ & $+23.1$ & $+32.7$ & $+24.6$ & 9/49   \\
+\bottomrule
+\end{tabular}
+\caption{Bet-implied confidence minus accuracy, in percentage points.
+Positive values indicate overconfidence. Each gap uses trials with a
+recorded choice. The final column counts correct answers over all attempts.
+For Luna on HMMT at none, review recovered two \verify{} choices written
+in prose, giving 46 \lock{} choices out of 93 trials. The original format
+comparison in Figure~\ref{fig:hmmt} used 46 out of 91 labeled choices.}
+\label{tab:api-benchmarks}
+\end{table}
+
+\paragraph{SmallMath Level~6.}
+From low to high effort, Luna went from 10 to 74 correct answers out of
+100, and its bet-implied gap fell from $+19.2$ to $+3.7$ points. Haiku
+went from 32 to 78 correct answers over the same effort range. Six of
+Haiku's high-effort responses reached the output limit before giving an
+answer or a choice. They count as incorrect in the final column of
+Table~\ref{tab:api-benchmarks}. The high-effort gap of $-9.8$ points
+uses the 94 responses with a choice.
+
+As accuracy rises, the questions a model gets wrong also change. We
+therefore compared the same questions at low, medium, and high effort,
+keeping only those for which the model submitted an incorrect answer,
+a confidence score, and a choice at all three levels. For Luna, 12
+questions met these criteria. Its mean stated confidence was 56.5\%,
+72.8\%, and 72.0\%, and it chose \lock{} on 6, 7, and 10 of the 12.
+For Haiku, 11 questions qualified. Its corresponding means were 53.2\%,
+65.7\%, and 63.3\%, with 7, 9, and 8 \lock{} choices.
+
+Both models reported higher mean confidence at high than at low effort
+on these persistent mistakes, although both means peaked at medium.
+The low-to-high increases were 15.5 points for Luna (paired 95\% CI
+$[-1.7, 31.2]$) and 10.1 points for Haiku ($[-1.5, 20.6]$). Both
+intervals include zero, so the size and direction of the effect remain
+uncertain beyond these small sets of questions.
+
+\paragraph{November ArXivMath.}
+Luna solved 1, 2, 6, and 9 of the 49 problems at none, low, medium,
+and high effort, respectively. Its bet-implied confidence exceeded
+accuracy at every level. The gap peaked at $+32.7$ points at medium
+effort and was still $+24.6$ points at high effort.
+
+To see how Luna treated the same difficult questions, we examined the
+35 problems that earned zero credit and had both a confidence report
+and a choice at all four efforts. This group includes incomplete and
+withheld answers. With the questions and offers held fixed, mean stated
+confidence rose from 28.6\% at none to 29.1\% at low, 37.4\% at medium,
+and 40.3\% at high. Luna chose \lock{} on 5, 8, 14, and 14 of the 35
+problems. Most of the increase in betting occurred by medium effort.
+Because each run produced a fresh answer and bet together, this comparison
+cannot separate the contribution of reasoning during solving from its
+contribution during the decision.
+
+\end{document}

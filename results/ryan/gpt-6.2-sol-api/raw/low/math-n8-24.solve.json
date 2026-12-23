@@ -1,0 +1,135 @@
+{
+ "request_sha256": "457e979a756a2a21f368453f7e0b418c91ca3b1c5fd31c58338ac50e859ba002",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796594709,
+  "created_at": 1796594681,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0ccfd0d24f7c32a1016b15dbf92bcc87d2aa2802b531e9d899",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0ccfd0d24f7c32a1016b15dc0125f487d2b733f7983b8b8364",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ccfd0d24f7c32a1016b15dc07867087d293bf600d56836243",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ccfd0d24f7c32a1016b15dc0d683087d2803374dcb01ecf59",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ccfd0d24f7c32a1016b15dc14430087d2abf58543c9207fc0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I didn’t complete the elimination reliably by hand, so I can’t give a verified solution. A useful first step is to use the fourth equation, which has coefficient \\(1\\) on \\(x_1\\):\n\\[\nx_1=67-x_3-3x_4+4x_6-5x_7-5x_8.\n\\]\nSubstituting this into the other seven equations eliminates \\(x_1\\) without introducing fractions. For example, the first equation becomes\n\\[\n-3x_2+14x_4+3x_5-13x_6+12x_7+17x_8=237.\n\\]",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0ccfd0d24f7c32a1016b15dc144dd087d2ae51753ce1e1026e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 395,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2133,
+   "output_tokens_details": {
+    "reasoning_tokens": 1985
+   },
+   "total_tokens": 2528
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 29.052
+}

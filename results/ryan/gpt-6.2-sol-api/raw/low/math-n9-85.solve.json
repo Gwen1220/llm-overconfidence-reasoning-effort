@@ -1,0 +1,123 @@
+{
+ "request_sha256": "e3a5931b2fc2d3fd802e526b38246ae329b5fdbf14a660ac9c59fb28358a058f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796597613,
+  "created_at": 1796597598,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_01c6b32963f68ad1016b15e75ea2c887d2b85602b085cfe6c0",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_01c6b32963f68ad1016b15e766cd9c87d28fa2f0da7c4821b4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_01c6b32963f68ad1016b15e76c65b087d28f497373e37cd200",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to finish the hand elimination reliably. One useful reduction is to subtract the first equation from the third modulo \\(2\\), which gives \\(x_7\\equiv0\\pmod2\\). Also, the second, fourth, and eighth equations sum to an identity modulo \\(2\\), so parity alone does not determine every variable. I don’t have a verified tuple to report.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_01c6b32963f68ad1016b15e76c65ac87d2adc6446589b12a57",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 479,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1007,
+   "output_tokens_details": {
+    "reasoning_tokens": 919
+   },
+   "total_tokens": 1486
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.72
+}

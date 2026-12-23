@@ -1,0 +1,151 @@
+{
+ "request_sha256": "36c29144f232bc0bb21a9656d08cfb3a5920ce062834e8aa2cbcce019ffbb86f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462734,
+  "created_at": 1795462704,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0987f2cc70a1d0f8016b049630937087d2b3de66a5e4671499",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b0496355da087d29ed52525ae85a738",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b04963962fc87d2b39a424f6dc67f6c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b04963d36b887d283bff7653c5721db",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b04964168bc87d2a26b1489fbb292ac",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b0496456de087d28d5e99d079deefc9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b049648f8f887d2a40bd2dacee30c77",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0987f2cc70a1d0f8016b04964b6c2487d2878f663545d29a68",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(t=x_5-x_6\\). Adding equations 1 and 2, subtracting equation 4 from equation 3, and combining equations as indicated gives:\n\\[\n\\begin{aligned}\n-4x_2+3x_3-8x_4-6x_5-3t&=-48,\\\\\n-8x_2+9x_3+10x_4-7t&=16,\\\\\n-3x_2-4x_3+3x_4-2t&=35,\\\\\n-10x_2+8x_3+7x_4-11t&=-1,\\\\\n6x_2-10x_3-13x_4+3t&=-33,\\\\\n6x_2-8x_3-7x_4-45t&=149.\n\\end{aligned}\n\\]\nSubtracting the fifth relation from the sixth gives\n\\[\nx_3+3x_4-24t=91.\n\\]\nSubstitute \\(x_3=91-3x_4+24t\\) into the second, third, and fourth relations:\n\\[\n\\begin{aligned}\n8x_2+17x_4-209t&=803,\\\\\n3x_2-15x_4+98t&=-399,\\\\\n10x_2+17x_4-181t&=729.\n\\end{aligned}\n\\]\nSubtracting the first of these from the third gives \\(x_2+14t=-37\\). Using this in the other two yields\n\\[\n17x_4-321t=1099,\\qquad 15x_4-56t=288,\n\\]\nso \\(t=-3\\), \\(x_4=8\\), and \\(x_2=5\\). Then \\(x_3=91-3(8)+24(-3)=-5\\).\n\nThe first relation gives \\(x_5=-7\\), so \\(x_6=x_5-t=-4\\). Substitution into equation 2 gives \\(x_1=-8\\). These values satisfy the original equations.\n\nANSWER: (-8, 5, -5, 8, -7, -4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0987f2cc70a1d0f8016b04964b7cc487d2a4b9c9ed6077344f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 286,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3925,
+   "output_tokens_details": {
+    "reasoning_tokens": 3434
+   },
+   "total_tokens": 4211
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 30.354
+}

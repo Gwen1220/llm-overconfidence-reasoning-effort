@@ -1,0 +1,153 @@
+{
+ "request_sha256": "516cb58cb3f6b12b5141500aea8dc183062231501e4d245d7ef0b44d628f11af",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595308,
+  "created_at": 1796595253,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_00e173ede390901b016b15de34e4a087d284032ad705000a79",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de3ca60887d2afdf644e9eb7220d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de45036087d2ba63876cc10d026b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de4d816887d2b2bb1dcd2567e238",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de54f6dc87d293994bb991971f9a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de5c63e887d29af4f7f5c7e028d9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de637a8887d2b8b8ce72d2f3943f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00e173ede390901b016b15de6ae5d887d2b39ae771e3b3dc6b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fourth equation,\n\\[\nx_3=48+3x_4+2x_5+4x_6-4x_7+x_8.\n\\]\nSubstituting this expression into the other equations and eliminating variables gives the candidate below. Substituting it back into the eight original left-hand sides gives, in order,\n\\[\n13,\\quad 9,\\quad -53,\\quad -48,\\quad 66,\\quad 16,\\quad 45,\\quad 65.\n\\]\nThese match all eight right-hand sides, so the stated uniqueness guarantees that this is the solution.\n\nANSWER: (2, -8, -2, -8, 3, 0, 6, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_00e173ede390901b016b15de6ae5d487d2a5d5372bc8711c52",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 390,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3659,
+   "output_tokens_details": {
+    "reasoning_tokens": 3502
+   },
+   "total_tokens": 4049
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 55.883
+}

@@ -1,0 +1,115 @@
+{
+ "request_sha256": "a36dec8753eb01d3f1343a8c2eba6532ae24ad7b683851b7cf0f68d63db03010",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459243,
+  "created_at": 1795459241,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0f297bafc4e886df016b0488a9b6ac87d2bcc8177e73f02d95",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0f297bafc4e886df016b0488aaaf3887d2b784c6938c137f2a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract the second equation from the third: \\(4x_1=20\\), so \\(x_1=5\\). Then \\(x_1+4x_3=5\\) gives \\(x_3=0\\). The first equation gives \\(x_2=0\\).\n\nANSWER: (5, 0, 0)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0f297bafc4e886df016b0488aabf3887d2a710cdd673f72d28",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 118,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 144,
+   "output_tokens_details": {
+    "reasoning_tokens": 66
+   },
+   "total_tokens": 262
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 1.897
+}

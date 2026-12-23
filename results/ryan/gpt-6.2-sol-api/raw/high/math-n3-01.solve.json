@@ -1,0 +1,132 @@
+{
+ "request_sha256": "cf5e1f72ae5a92566e6f0568644f56da9aadd4dd78bcc557aca960907d27b362",
+ "transport_errors": [],
+ "previous_responses": [],
+ "request": {
+  "model": "gpt-6.2-sol",
+  "input": [
+   {
+    "role": "user",
+    "content": "Solve the following system of linear equations. It has exactly one solution, and every unknown is an integer.\n\n3x1 + 2x2 - x3 = 32\n5x1 - x3 = 32\nx1 + 3x2 - x3 = 26\n\nNo calculator or code is available. Show your work briefly. End your reply with one line in exactly this format, giving the values of x1, x2, x3 in that order:\nANSWER: (<x1>, <x2>, <x3>)"
+   }
+  ],
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 128000,
+  "store": false,
+  "service_tier": "default"
+ },
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795466588,
+  "created_at": 1795466585,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_08f09afd840deb81016b04a55962b087d2ac15933d0cf74343",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_08f09afd840deb81016b04a55ab60887d2aa6fda7fce2ce166",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract the second equation from the first: \\(-2x_1+2x_2=0\\), so \\(x_2=x_1\\).\n\nSubtract the second equation from the third: \\(-4x_1+3x_2=-6\\). Using \\(x_2=x_1\\) gives \\(-x_1=-6\\), so \\(x_1=x_2=6\\).\n\nThe second equation then gives \\(30-x_3=32\\), so \\(x_3=-2\\).\n\nANSWER: (6, 6, -2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_08f09afd840deb81016b04a55ac9b887d2aa9c229d9d3f6af4",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 119,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 177,
+   "output_tokens_details": {
+    "reasoning_tokens": 49
+   },
+   "total_tokens": 296
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.418
+}

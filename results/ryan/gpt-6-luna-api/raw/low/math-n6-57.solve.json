@@ -1,0 +1,133 @@
+{
+ "request_sha256": "71b4dc24d965fe00a94c0755992f59bb164bb03ac9a0d2335ad76511008614d1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462771,
+  "created_at": 1795462756,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e14addb9e8f38a2016b049663ec4887d2827b8411c9baaca4",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e14addb9e8f38a2016b049668498487d28b0d84cd0774d5f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e14addb9e8f38a2016b04966c529887d2a0f8612183272e06",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e14addb9e8f38a2016b04967095dc87d29961d90852463248",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e14addb9e8f38a2016b04967103e887d29eb5587b946d2db3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Adding or subtracting equations to eliminate \\(x_1\\) gives\n\\[\n\\begin{aligned}\nx_2+7e+6f&=85,\\\\\n-2x_2-5a+9d+3e+f&=-36,\\\\\n6x_2-a-5d-6e-2f&=-42,\\\\\n-16x_2-a+24d+13e+18f&=110,\\\\\n-20x_2+5a+23d+15e+23f&=190.\n\\end{aligned}\n\\]\nSubstituting \\(x_2=85-7e-6f\\) and eliminating \\(a\\) yields\n\\[\n29d+173e+152f=2022,\\quad\n34d+257e+203f=2894,\\quad\n2d+85e+47f=870.\n\\]\nEliminating \\(d\\) gives\n\\[\n2119e+1059f=21186,\\qquad 297e+149f=2974.\n\\]\nSubtracting seven times the second equation from the first gives \\(5e+2f=46\\). Solving, \\(f=8,\\ e=6\\); then \\(d=-8,\\ a=0,\\ x_2=-5\\). Substitution into the first original equation gives \\(x_1=8\\).\n\nANSWER: (8, -5, 0, -8, 6, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e14addb9e8f38a2016b04967114e487d2bc19616aa2b66d9b",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 254,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1936,
+   "output_tokens_details": {
+    "reasoning_tokens": 1588
+   },
+   "total_tokens": 2190
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.648
+}

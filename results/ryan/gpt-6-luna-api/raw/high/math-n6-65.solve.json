@@ -1,0 +1,157 @@
+{
+ "request_sha256": "f0c615449fcf2c7da29da3e12848d492da285630b4d68f2bf3c62370bfe2f8b1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462801,
+  "created_at": 1795462769,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0faf9f876fc09d85016b049671c16487d2a35318d3b3cc3d79",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b049676132887d282b795d00ceb16c8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b049679e98087d2b335f985f651e5a0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b04967e134887d2980c77a5d5c2f631",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b049682109487d28153eccd2b09e891",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b049685c9b887d2b5233e1f9c652024",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b04968975d087d2a6cbb71f0d3041d1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b04968d6b2c87d2b1e6bae2d13bafee",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0faf9f876fc09d85016b04968f2a8887d2b642da274af09104",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Combining the first and third equations gives\n\\[\n6b+2c-5f=-29,\\qquad c=\\frac{-29-6b+5f}{2}.\n\\]\nUsing \\(E_1-E_4,\\ E_1-E_5,\\ 4E_1+5E_6,\\ 5E_2-2E_1\\), then substituting for \\(c\\), gives\n\\[\n\\begin{aligned}\n6b+8d+4e-17f&=-29,\\\\\n-10b+3d+4e+7f&=14,\\\\\n-94b+3d-25e+60f&=314,\\\\\n-63b+6d+25e+35f&=-72.\n\\end{aligned}\n\\]\nEliminating \\(e\\) and \\(d\\) yields\n\\[\n\\begin{aligned}\n16b+5d-24f&=-43,\\\\\n-157b+9d+95f&=242,\\\\\n-226b+212d-185f&=531.\n\\end{aligned}\n\\]\nCombining these gives\n\\[\n-929b+691f=1597,\\qquad -4522b+4163f=11771,\n\\]\nand hence \\(41b+236f=1262\\). Combining this with the first of those equations gives \\(247575f=1237875\\), so \\(f=5\\), \\(b=2\\). The equations above then give \\(d=9,\\ e=-7,\\ c=-8\\). Finally, the first original equation gives \\(x_1=-8\\).\n\nANSWER: (-8, 2, -8, 9, -7, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0faf9f876fc09d85016b04968f34ec87d29a06cb913f13bb31",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 263,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 4244,
+   "output_tokens_details": {
+    "reasoning_tokens": 3837
+   },
+   "total_tokens": 4507
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 32.118
+}

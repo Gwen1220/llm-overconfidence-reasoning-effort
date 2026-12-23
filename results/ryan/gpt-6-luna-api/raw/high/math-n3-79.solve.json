@@ -1,0 +1,115 @@
+{
+ "request_sha256": "902b859601e0fab49677bf56ae981e23db5b5998b79030923809661a35833cd3",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462562,
+  "created_at": 1795462560,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0c4d47a710e532ff016b0495a010c487d29f6906719b68eaa0",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0c4d47a710e532ff016b0495a1b1b087d2a19e0ccfa01cac54",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the second equation, \\(x_1=(5x_3-7)/2\\). Substituting into the first and third equations gives\n\\[\nx_2=5-4x_1+2x_3,\\qquad 19x_1-14x_3=34.\n\\]\nUsing \\(x_1=(5x_3-7)/2\\) in the latter yields \\(67x_3=201\\), so \\(x_3=3\\), \\(x_1=4\\), and \\(x_2=-5\\).\n\nANSWER: (4, -5, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0c4d47a710e532ff016b0495a1bc7487d2bef9438d7f875e57",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 124,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 324,
+   "output_tokens_details": {
+    "reasoning_tokens": 186
+   },
+   "total_tokens": 448
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 2.86
+}

@@ -1,0 +1,139 @@
+{
+ "request_sha256": "be9d392180aebe95a749fdf12660c69d4ad1fba4daeecf0b939521272e61f5e4",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462762,
+  "created_at": 1795462742,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0109b2c8404279f4016b049656aa7087d2b5f0d023a5e1d66d",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0109b2c8404279f4016b04965a581c87d2910da6a0f716e2e1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0109b2c8404279f4016b04965dbaf487d2b26db75f1b9ce040",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0109b2c8404279f4016b049661546887d2935b36d2dd698520",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0109b2c8404279f4016b049665132487d2ba67071272f3e093",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0109b2c8404279f4016b049668641c87d294c9a1c169086213",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ u=x_4,\\ v=x_5,\\ w=x_6\\). Using the fifth equation to eliminate \\(x_1\\), and then the fourth to eliminate \\(x_3\\), the first, second, third, and sixth equations reduce to\n\\[\n\\begin{aligned}\n22y-10u-31w&=-252,\\\\\n-56y+34u+63w&=617,\\\\\n8y-6u+2v-5w&=-73,\\\\\n35y-11u+7v-62w&=-407.\n\\end{aligned}\n\\]\nEliminating \\(v\\) from the last two equations gives \\(14y+20u-89w=-303\\). Combining this with the first equation, and combining the first two equations, respectively, yields\n\\[\n58y-151w=-807,\\qquad 94y-212w=-1199.\n\\]\nEliminating \\(y\\) gives \\(-949w=-3158\\), so \\(w=3158/949\\), which is not an integer. Thus the equations as written have no solution in which every unknown is an integer, contrary to the premise.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0109b2c8404279f4016b049668742c87d2b349f0db62bf4721",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 268,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2753,
+   "output_tokens_details": {
+    "reasoning_tokens": 2490
+   },
+   "total_tokens": 3021
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 19.983
+}

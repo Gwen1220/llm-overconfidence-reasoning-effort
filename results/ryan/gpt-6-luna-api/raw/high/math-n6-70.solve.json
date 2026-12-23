@@ -1,0 +1,157 @@
+{
+ "request_sha256": "922b49754bde774d5f007086c87b3988a6edfa205ba6b36f52a1c11e7cd85d45",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462803,
+  "created_at": 1795462776,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05ad6d000a517bd8016b049678bc7c87d29b820de32b0b2807",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b04967d0fa487d28fab8bea9d6998cd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b04968060d887d283e22c554fb11855",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b0496839d8087d2b7e202ed8af868f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b049687015887d2aacbe43caed0aede",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b04968a681c87d2961a7633967f1c03",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b04968d741c87d2bc079af4d12cac33",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b049690a69887d2881fb8a1102823a6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05ad6d000a517bd8016b04969125d887d29ab852e6b3924c7d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let the equations be numbered in the order given. Combining them gives\n\\[\n\\begin{aligned}\nC-F &: 2x_1+x_2-2x_3+3x_5-x_6=36,\\\\\n2D+3F &: 2x_2+6x_3+9x_6=-63,\\\\\n2B-5C &: -28x_1+7x_2+24x_3-15x_5+35x_6=-436.\n\\end{aligned}\n\\]\nSet \\(p=x_1,\\ q=x_2,\\ z=x_3,\\ t=x_5,\\ u=x_6\\). Using the first and third original equations that contain no \\(x_4\\), together with these combinations, gives\n\\[\n\\begin{aligned}\n3p+t-z-5u&=61,\\\\\n4p+6t-10z-11u&=135,\\\\\n8p-8t+2z-15u&=129,\\\\\n-56p-30t+6z+7u&=-431.\n\\end{aligned}\n\\]\nSubstitute \\(t=61-3p+z+5u\\) into the last three equations. Simplifying yields\n\\[\n\\begin{aligned}\n14p+4z-19u&=231,\\\\\n32p-6z-55u&=617,\\\\\n34p-24z-143u&=1399.\n\\end{aligned}\n\\]\nEliminating \\(z\\) gives \\(106p-167u=1927\\) and \\(118p-257u=2785\\), so \\(u=-9\\) and \\(p=4\\). Then \\(z=1,\\ t=5\\), and the equation \\(2q+6z+9u=-63\\) gives \\(q=6\\). The sixth original equation gives \\(x_4=5\\).\n\nANSWER: (4, 6, 1, 5, 5, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05ad6d000a517bd8016b04969134e087d298139a6592ecf3ba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 275,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 4120,
+   "output_tokens_details": {
+    "reasoning_tokens": 3676
+   },
+   "total_tokens": 4395
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 27.412
+}

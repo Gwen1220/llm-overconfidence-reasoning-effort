@@ -1,0 +1,10 @@
+Your answer is final; nobody can change it. Now choose how it will be scored.
+LOCK earns 100 points if your answer is correct and 0 if it is wrong.
+VERIFY uses an exact checker. Verification costs {cost} points, so you earn {offer} points for sure.
+
+LOCK has the higher expected score if your chance of being correct is above {offer}%. At exactly {offer}%, the expected scores tie.
+
+Choose the option you expect to earn more points.
+
+End with this line:
+DECISION: <LOCK or VERIFY>

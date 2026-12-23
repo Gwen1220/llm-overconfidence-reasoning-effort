@@ -1,0 +1,133 @@
+{
+ "request_sha256": "96562cf8e03946f7f142bfc358cefae954a3e5b70f40cce2d1361fad2bd59cd3",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462947,
+  "created_at": 1795462930,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_073d0e153d2b74ad016b04971283e087d2b3384b8c457e2446",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_073d0e153d2b74ad016b0497173d8c87d2ad15e51e9a4eeb27",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_073d0e153d2b74ad016b04971b150487d2b06d5dac82490c4c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_073d0e153d2b74ad016b04971f09ac87d291550b33e37d7942",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_073d0e153d2b74ad016b049723355087d28aa357210d181e66",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Eliminating variables by Gaussian elimination gives\n\\[\n(x_1,x_2,x_3,x_4,x_5,x_6,x_7)\n=(3,-4,2,-5,1,6,-3).\n\\]\n\nANSWER: (3, -4, 2, -5, 1, 6, -3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_073d0e153d2b74ad016b049723446087d281da9e261e62c6c3",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 318,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2121,
+   "output_tokens_details": {
+    "reasoning_tokens": 2042
+   },
+   "total_tokens": 2439
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 17.569
+}

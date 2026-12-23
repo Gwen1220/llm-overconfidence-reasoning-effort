@@ -1,0 +1,115 @@
+{
+ "request_sha256": "5cfcd7292a671114ab7a6c5e1ce6ef20f60918cf68184e7324910d7dd32b2259",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462583,
+  "created_at": 1795462578,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0eb058ede5e9ba91016b0495b2064487d2b503e7e5133ebb37",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0eb058ede5e9ba91016b0495b5edb887d2ba456e2ad4acca28",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Divide the first equation by \\(5\\) and the third by \\(-2\\):\n\\[\n-x_1+x_2+x_3+x_4=-5,\\qquad x_1-x_2+2x_3+2x_4=20.\n\\]\nAdding gives \\(3x_3+3x_4=15\\), so \\(x_3+x_4=5\\). The first equation then gives \\(x_2=x_1-10\\).\n\nSubstitute these into the second and fourth equations:\n\\[\n10x_1-7x_3=41,\\qquad 4x_1-3x_3=15.\n\\]\nEliminating \\(x_1\\) gives \\(x_3=7\\), and then \\(x_1=9\\). Thus \\(x_4=5-7=-2\\) and \\(x_2=9-10=-1\\).\n\nANSWER: (9, -1, 7, -2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0eb058ede5e9ba91016b0495b5f8bc87d291e83039a7e9c830",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 176,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 733,
+   "output_tokens_details": {
+    "reasoning_tokens": 516
+   },
+   "total_tokens": 909
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 5.672
+}

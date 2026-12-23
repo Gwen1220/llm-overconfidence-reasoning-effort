@@ -1,0 +1,127 @@
+{
+ "request_sha256": "ac827b03689a12e7a83c2f0edcb571df0be92e68bd576d36e22528f1abb812d2",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462988,
+  "created_at": 1795462972,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_05db6a2a9d396f64016b04973cced087d2b1bdc057c0bec519",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_05db6a2a9d396f64016b04974314c887d29429b8e4bf4fde76",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05db6a2a9d396f64016b049748705487d2b72e52d2fef3022d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_05db6a2a9d396f64016b04974b874487d2ab9ca791dd53683e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Row-reducing the augmented matrix gives the identity matrix on the left, with solution vector \\((-3, 2, 4, 3, 5, 1, -2)\\).\n\nANSWER: (-3, 2, 4, 3, 5, 1, -2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_05db6a2a9d396f64016b04974b96f487d2b29dfc413c6faea7",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 323,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1411,
+   "output_tokens_details": {
+    "reasoning_tokens": 1341
+   },
+   "total_tokens": 1734
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.699
+}

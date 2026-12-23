@@ -1,0 +1,139 @@
+{
+ "request_sha256": "e9f719d854d3bbfddcc6a94071c9317e06eee454d1af233271f12d7fe0e65298",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460817,
+  "created_at": 1795460795,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0d72227db022bbd6016b048ebad42887d2b54d5e2c7bcad8de",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0d72227db022bbd6016b048ebf5ef887d280f1d50e20d9af5d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d72227db022bbd6016b048ec3557487d283d843ecf05f9fde",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d72227db022bbd6016b048ec6cb5887d29485cfa7d8ba40fe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d72227db022bbd6016b048ecab40887d2a8728e480f721664",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d72227db022bbd6016b048ece784087d28598295fbc3af6fd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6\\). Eliminating \\(a\\) using the second equation gives:\n\\[\n\\begin{aligned}\n-20b+15c-7d+13e+17f&=165 &(A)\\\\\n-11b+13c-4d+3e+7f&=91 &(B)\\\\\n16b-14c+5d-12e-5f&=-116 &(D)\\\\\n9b-13c+3d-3e-4f&=-79 &(E)\n\\end{aligned}\n\\]\n(The remaining equation is not needed.) Combining these gives\n\\[\n\\begin{aligned}\n11A-20B:\\quad&-95c+3d+83e+47f=-5,\\\\\n9B+11E:\\quad&-26c-3d-6e+19f=-50,\\\\\n16B+11D:\\quad&18c-3d-28e+19f=60,\\\\\n25B-11C:\\quad&116c+54d-79e+43f=86,\n\\end{aligned}\n\\]\nwhere \\(C\\) is the equation obtained by eliminating \\(a\\) from the fourth original equation.\n\nSubtracting the second of these equations from the third gives \\(e=2c-5\\). Substitution into the second and third gives\n\\[\n-38c-3d+19f=-80,\\qquad 71c+3d+47f=410.\n\\]\nAdding yields \\(c+2f=10\\). The fourth equation becomes\n\\[\n-42c+54d+43f=-309.\n\\]\nUsing \\(c=10-2f\\) in the first equation gives \\(3d=-300+95f\\). Substituting these into the last equation gives \\(1837f=5511\\), so \\(f=3,\\ c=4,\\ d=-5,\\ e=3\\).\n\nEquation \\(E\\) then gives \\(b=1\\), and the second original equation gives \\(a=-7\\).\n\nANSWER: (-7, 1, 4, -5, 3, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0d72227db022bbd6016b048ece890087d2810a982a2c6a383a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 269,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3071,
+   "output_tokens_details": {
+    "reasoning_tokens": 2578
+   },
+   "total_tokens": 3340
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 23.17
+}

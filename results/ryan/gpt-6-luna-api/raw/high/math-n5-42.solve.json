@@ -1,0 +1,139 @@
+{
+ "request_sha256": "b949a5a079b373156bd7942d5600e16cfaee980220e0faa5905f2e8560988376",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462654,
+  "created_at": 1795462635,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_076bba6250f7871a016b0495eb008487d284cb5db8f8ccb45c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_076bba6250f7871a016b0495efbf5487d2bde9dc4213fb3e03",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076bba6250f7871a016b0495f3d8e887d2b1526ce271f20e61",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076bba6250f7871a016b0495f7ab3487d2a7996c0def290abd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076bba6250f7871a016b0495fb642087d2bd72c18480bbb74c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_076bba6250f7871a016b0495fc0c7087d2a8ccbb6f397c763a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Combining the first, second, fourth, and fifth equations with suitable multiples of the third gives\n\\[\n\\begin{aligned}\n-11x_2+13x_3-14x_4-7x_5&=-44,\\\\\n-9x_2+11x_3-8x_4-9x_5&=-30,\\\\\n3x_2-4x_3+4x_4+6x_5&=-9,\\\\\n9x_2-3x_3+13x_4-x_5&=3.\n\\end{aligned}\n\\]\nEliminating \\(x_2\\) yields\n\\[\n\\begin{aligned}\n-5x_3+2x_4+45x_5&=-231,\\\\\n-x_3+4x_4+9x_5&=-57,\\\\\n9x_3+x_4-19x_5&=30.\n\\end{aligned}\n\\]\nThe last equation gives \\(x_4=30-9x_3+19x_5\\). Substitution into the first two gives\n\\[\n23x_3-83x_5=291,\\qquad 37x_3-85x_5=177,\n\\]\nso \\(x_5=-6\\), \\(x_3=-9\\), and then \\(x_4=-3\\). The third reduced equation gives \\(x_2=1\\), and the original third equation gives \\(x_1=-9\\).\n\nANSWER: (-9, 1, -9, -3, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_076bba6250f7871a016b0495fc16e887d28d89703d568a2ed5",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 224,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2498,
+   "output_tokens_details": {
+    "reasoning_tokens": 2147
+   },
+   "total_tokens": 2722
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 19.656
+}

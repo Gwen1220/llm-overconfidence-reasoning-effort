@@ -1,0 +1,123 @@
+{
+ "request_sha256": "2326300544706cac7d5772038c4eda586033f188928851efe730e042437bb931",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595490,
+  "created_at": 1796595476,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_00209eced5c0e9f5016b15df13f89887d29e84533cc1c2c377",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_00209eced5c0e9f5016b15df19fef487d298f110fc9bc91dc7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00209eced5c0e9f5016b15df1dcc8087d295e3d2c8f3bba0e9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ c=x_3,\\ e=x_5,\\ f=x_6,\\ h=x_8\\), and number the equations in order. Adding equations 5 and 6, adding equations 1 and 3, and then using equation 5 gives\n\\[\nx_2=-3-5a+5e+f,\\qquad x_4=25-6a-4c-6h,\\qquad\nx_7=-10+14a+6c-5e+f+7h.\n\\]\nSubstituting into equation 1 gives \\(f=59-39a-23c+9e-32h\\). Substituting these expressions into the remaining equations and simplifying gives\n\\[\n\\begin{aligned}\n5a+10c+12e+9h&=62,\\\\\n-252a-143c+65e-200h&=-365,\\\\\n-50a-27c+18e-46h&=-83,\\\\\n30a+32c-8e+38h&=8.\n\\end{aligned}\n\\]\nAdding ten times the first of these to the third, and subtracting six times the first from the fourth, gives\n\\[\n73c+138e+44h=537,\\qquad 7c+20e+4h=91.\n\\]\nSubtracting eleven times the latter from the former yields \\(2c+41e=232\\). Taking \\(e=6\\) gives \\(c=-7\\), then \\(h=5\\) and \\(a=3\\). These values also satisfy the second reduced equation, so by uniqueness they give the solution. Back-substitution gives \\(f=-3,\\ x_2=9,\\ x_4=5,\\ x_7=-8\\).\n\nANSWER: (3, 9, -7, 5, 6, -3, -8, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_00209eced5c0e9f5016b15df1dcc8087d2a91f784f9531ec6a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 408,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1238,
+   "output_tokens_details": {
+    "reasoning_tokens": 822
+   },
+   "total_tokens": 1646
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 14.487
+}

@@ -1,0 +1,159 @@
+{
+ "request_sha256": "11cbac5524eeee580ac36ccf7deee50976b2ad35b1017668586a3bb25ef4a3c1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796595840,
+  "created_at": 1796595804,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_04216203c963bf51016b15e05c089c87d2ac572d28addf83f6",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e0609b6887d2911cb1922010c72a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e064a3ac87d2aac9e22472da3960",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e068bf7487d2ae69311694221e5c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e06c99d087d28d6be43b72c4f6f0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e072afe487d2a57dcb9cda0412a1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e075563487d281fbaa9d516b730d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e079f3ac87d2956c1e6b5ea54987",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04216203c963bf51016b15e07f295c87d29e968a70dacaf0c0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Substituting \\((-1,-5,7,-7,-8,0,8,-6)\\), the first two left-hand sides become\n\\[\n5-21+14-8+40-30=0,\\qquad\n-1+10+14-35+40+24+30=82.\n\\]\nThe remaining six left-hand sides evaluate to \\(1,12,61,8,-2,-3\\), respectively. All eight equations hold, so the stated uniqueness makes this the only solution.\n\nANSWER: (-1, -5, 7, -7, -8, 0, 8, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_04216203c963bf51016b15e07f333c87d2bb3718ea9ed506b1",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3287,
+   "output_tokens_details": {
+    "reasoning_tokens": 3148
+   },
+   "total_tokens": 3707
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 37.164
+}

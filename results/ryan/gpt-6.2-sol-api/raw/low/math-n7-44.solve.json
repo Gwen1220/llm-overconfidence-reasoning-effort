@@ -1,0 +1,129 @@
+{
+ "request_sha256": "21833c4ff73129e2f22093e3d832d12627f8d3ef3da7eb1c796bdc9e0868fa4d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795468417,
+  "created_at": 1795468385,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0db231894bc0ca46016b04ac60df9887d288273dfac41ae9da",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0db231894bc0ca46016b04ac6ccc0487d29839e780f08ad337",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db231894bc0ca46016b04ac799f4087d2b7afca45265598f6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0db231894bc0ca46016b04ac7b731c87d29af4073911aa83ac",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(R_i\\) denote the \\(i\\)th equation. Adding \\(R_1+R_5\\) and using \\(R_3\\) gives\n\\[\nx_5=17-x_1-2x_2-2x_3+x_4,\\qquad\nx_7=2x_1+2x_2+x_3-3x_4+5x_6-23.\n\\]\nSubstituting into \\(R_6\\) gives \\(x_3=38-3x_1-9x_2+2x_6\\).\n\nSubstitute these expressions into \\(R_2,R_5,R_4,R_7\\), in that order, and eliminate \\(x_1\\) from the last three equations. The result is\n\\[\n\\begin{aligned}\n2x_1+8x_2+7x_4-8x_6&=1,\\\\\n12x_2+38x_4-37x_6&=-131,\\\\\n6x_2+19x_4-19x_6&=-64,\\\\\n26x_2+215x_4-170x_6&=-943.\n\\end{aligned}\n\\]\nSubtracting twice the third equation from the second gives \\(x_6=-3\\). The last two equations then become \\(6x_2+19x_4=-121\\) and \\(26x_2+215x_4=-1453\\). Multiplying the latter by \\(3\\) and subtracting \\(13\\) times the former gives \\(398x_4=-2786\\), so \\(x_4=-7\\) and \\(x_2=2\\). Back-substitution gives \\(x_1=5,\\ x_3=-1,\\ x_5=3,\\ x_7=-4\\).\n\nANSWER: (5, 2, -1, -7, 3, -3, -4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0db231894bc0ca46016b04ac7b886c87d29b0e96b689daf1b0",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 335,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1559,
+   "output_tokens_details": {
+    "reasoning_tokens": 1131
+   },
+   "total_tokens": 1894
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 32.583
+}

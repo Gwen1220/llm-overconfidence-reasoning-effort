@@ -1,0 +1,165 @@
+{
+ "request_sha256": "b711a38bede2a634210957b485922ce5309bbc92c85748d078ff0ffbf71de12f",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795468731,
+  "created_at": 1795468631,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0725c76199f92db0016b04ad576a4487d2a88f878af681e22f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ad65da2887d295a3f64f41d6bb3c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ad701a3487d2aa5d1157054f390d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ad7a331887d2909639a1fdef5eba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ad866ad487d295906dcb348823d8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ad92965487d29d225130ee709582",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04ada00ea087d28b8c799266c036bc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04adacc56487d2b2e56fa25dddf548",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04adb7622487d28d3b219a0f22b194",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0725c76199f92db0016b04adb991b887d2a382a5df55f3cc24",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A\\) be the coefficient matrix and \\(b\\) the right-hand side. For the candidate \\(x=(-6,8,-8,7,6,-1,5)\\), substitution in the first two equations gives\n\\[\n-12-8+24+28+24-1+5=60,\\qquad\n30-8-24-28-6+10=-26.\n\\]\nThe remaining five left-hand sides evaluate to \\(59,-53,51,-78,-69\\), respectively. Thus \\(Ax=b\\), and the stated uniqueness makes this the only solution.\n\nANSWER: (-6, 8, -8, 7, 6, -1, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0725c76199f92db0016b04adb991b487d289e58679385bb70e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 323,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 4410,
+   "output_tokens_details": {
+    "reasoning_tokens": 4257
+   },
+   "total_tokens": 4733
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 100.598
+}

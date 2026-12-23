@@ -1,0 +1,139 @@
+{
+ "request_sha256": "27b8ee7a65382e41cc853a4cf82f4859f8db0f6077f79b1d336d47b1dc38420b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462699,
+  "created_at": 1795462678,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_04f592aecca6b3d5016b049615dd6087d2ae0f2b730e07b981",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_04f592aecca6b3d5016b04961a702c87d28abfe2c8edac7088",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04f592aecca6b3d5016b04961eb44c87d2a1aea1bc56c9daa4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04f592aecca6b3d5016b049622ec2c87d28fd38ff0a9b6e3dc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04f592aecca6b3d5016b04962719a087d299c366e50f4962bf",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_04f592aecca6b3d5016b049628d61887d2a2a2228ed936c8a5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(x_i\\) denote the unknowns. Subtracting \\(3\\) times the first equation from \\(2\\) times the third gives\n\\[\n14x_3-3x_4-4x_5=15.\n\\]\nCombining twice this relation with seven times the fourth equation gives\n\\[\n22x_4+27x_5=-397.\n\\]\nModulo \\(22\\), this implies \\(x_5\\equiv13\\pmod{22}\\), so write \\(x_5=13+22k\\). Then\n\\[\nx_4=-34-27k,\\qquad 4x_3=-10+2k.\n\\]\nSince \\(x_3\\) is an integer, \\(k=2t+1\\) for some integer \\(t\\). Thus\n\\[\nx_3=t-2,\\quad x_4=-61-54t,\\quad x_5=35+44t.\n\\]\nSubstitution into the first and second equations gives\n\\[\nx_1=-5-6t,\\qquad x_2=\\frac{182+172t}{5}.\n\\]\nFinally, substituting these expressions into the fifth equation yields \\(197-98t=295\\), so \\(t=-1\\). Therefore,\n\nANSWER: (1, 2, -3, -7, -9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_04f592aecca6b3d5016b049628e7a487d2957422543758eebb",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 197,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2554,
+   "output_tokens_details": {
+    "reasoning_tokens": 2259
+   },
+   "total_tokens": 2751
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 21.557
+}

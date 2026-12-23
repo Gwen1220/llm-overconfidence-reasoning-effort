@@ -1,0 +1,133 @@
+{
+ "request_sha256": "c1e3abdbdf8825d101ff1b0b54995607568fc5196054dc89714c71c1136c140b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462701,
+  "created_at": 1795462683,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0410d66685dff7db016b04961bb1f087d297f1053682e1934b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0410d66685dff7db016b04962019a487d292af44f47d05803c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0410d66685dff7db016b0496240a9087d2b4387f4dea7720db",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0410d66685dff7db016b04962838ec87d2a9246e6026ece839",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0410d66685dff7db016b04962b795887d2af293b479506fef3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5\\). From the fifth and third equations,\n\\[\n3c=-15-a-2b+5e,\\qquad 3d=36+4a-5e.\n\\]\nSubstituting these into the first, second, and fourth equations gives\n\\[\n\\begin{aligned}\n19a-16b-8e&=-207,\\\\\n-7a+10b+17e&=129,\\\\\n9a+19b+9e&=87.\n\\end{aligned}\n\\]\nCombining the first two equations as \\(7(\\text{first})+19(\\text{second})\\), and the last two as \\(9(\\text{second})+7(\\text{third})\\), yields\n\\[\n26b+89e=334,\\qquad 223b+216e=1770.\n\\]\nEliminating \\(b\\) gives \\(14231e=28462\\), so \\(e=2\\), and then \\(b=6\\). The second reduced equation gives \\(a=-5\\). Finally, the expressions for \\(c\\) and \\(d\\) give \\(c=-4\\) and \\(d=2\\).\n\nANSWER: (-5, 6, -4, 2, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0410d66685dff7db016b04962b8a9487d29c25e933d36d1aba",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 206,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2241,
+   "output_tokens_details": {
+    "reasoning_tokens": 1942
+   },
+   "total_tokens": 2447
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.255
+}

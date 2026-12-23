@@ -1,0 +1,187 @@
+{
+ "request_sha256": "1872fd4475bcea8e61b8fc51a151ce308f971ac7cf0cc7d9ec1ba4602378ed2c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462963,
+  "created_at": 1795462910,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_021640db6e1b75e8016b0496fede1c87d2aa5e2540704280c6",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049703487487d2b43cba2686176cb5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04970766dc87d29bd030a46333a9e8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04970b786087d2bbf42ff338f06250",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04970fb1c487d29d54d87921ebe3f2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049713e7c887d2a224dbc1fe78c5f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049718069087d2b494271fae5109e6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04971b934887d2bb81896313286d13",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04971fa91087d2a83bc3da577fa412",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049723225c87d2b0b6bf04c6906fe8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049727262c87d2aa09158f454ed2b4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04972af70c87d2ad86fe012617d73a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b04972f01a887d2a89578d14a44c538",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_021640db6e1b75e8016b049732168087d2b4ccebe3ab719c5b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Fraction-free elimination gives the following equivalent system:\n\\[\n\\begin{aligned}\n80570x_5+23303x_7&=538706,\\\\\n194579x_5+31507x_7&=1499155,\\\\\n-109x_3+860x_5-192x_7&=8295,\\\\\n7x_2+6x_3+33x_5-6x_7&=413,\\\\\n15x_2+22x_3+16x_5+x_6+9x_7&=303,\\\\\n-5x_2-9x_3-x_4-4x_5-3x_6-8x_7&=-79,\\\\\n-x_1+3x_2+5x_3+5x_5+x_6+3x_7&=67.\n\\end{aligned}\n\\]\nThe first two equations give \\(x_5=9,\\ x_7=-8\\). Substitution into the remaining equations, in order, gives \\(x_3=9,\\ x_2=2,\\ x_6=3,\\ x_4=7,\\ x_1=8\\).\n\nANSWER: (8, 2, 9, 7, 9, 3, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_021640db6e1b75e8016b04973225f887d2b30f923cb0a8163e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 338,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 6844,
+   "output_tokens_details": {
+    "reasoning_tokens": 6554
+   },
+   "total_tokens": 7182
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 53.254
+}

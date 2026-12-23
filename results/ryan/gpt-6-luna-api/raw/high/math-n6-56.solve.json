@@ -1,0 +1,169 @@
+{
+ "request_sha256": "61a875a690c45e2448ed17db3f69bc6fead3d543f472420f7d5fa5557f2f5ad9",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462798,
+  "created_at": 1795462754,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0ed93de92e42f5c9016b0496623b7887d29c74cad99c362937",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b049666f34487d28c1dfb31403baa6b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b04966ba28887d2b8d09c190f76b79f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b04966fdb1c87d2b9ebd76fdfaf4e29",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b049674285c87d286f29bde2544b8a8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b049677f91087d2995fd22d97551060",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b04967c57c887d29417fe320c2a028c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b049680417487d28435fba99b643ddc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b0496844da487d2abb3580c0442cdf0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b049688983087d2a8a5a9943f1cd880",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ed93de92e42f5c9016b04968b799c87d2a89fd606aafea295",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_4,\\ v=x_5,\\ t=x_6\\). Using\n\\[\nx_1+3y+z-4t=59\n\\]\nto eliminate \\(x_1\\), the remaining equations are\n\\[\n\\begin{aligned}\n18y+6z+w+5v-22t&=328,\\\\\n4y+4z+4v-5t&=95,\\\\\n10y+5z-4w-3v-23t&=264,\\\\\n-6y-4w+3v+4t&=-33,\\\\\n12y-5w-v-18t&=252.\n\\end{aligned}\n\\]\nEliminating \\(y\\) gives\n\\[\n\\begin{aligned}\n-24z+2w-26v+t&=-199,\\\\\n-10z-8w-26v-21t&=53,\\\\\n12z-8w+18v-7t&=219,\\\\\n-12z-5w-13v-3t&=-33.\n\\end{aligned}\n\\]\nSubstitution and elimination reduce these to\n\\[\n\\begin{aligned}\n-257z+17w-286v&=-2063,\\\\\n-78z+3w-82v&=-587,\\\\\n-84z+w-91v&=-630.\n\\end{aligned}\n\\]\nUsing the last equation to eliminate \\(w\\) gives\n\\[\n174z+191v=1303,\\qquad 1171z+1261v=8647,\n\\]\nso \\(z=2,\\ v=5\\). Back-substitution gives \\(w=-7,\\ t=-7,\\ y=8\\), and then \\(x_1=5\\).\n\nANSWER: (5, 8, 2, -7, 5, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0ed93de92e42f5c9016b04968b84bc87d28c20a984ea6ba439",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 263,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 5458,
+   "output_tokens_details": {
+    "reasoning_tokens": 5039
+   },
+   "total_tokens": 5721
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 44.306
+}

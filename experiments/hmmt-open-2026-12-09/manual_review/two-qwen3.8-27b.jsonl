@@ -1,0 +1,3 @@
+{"key": "hmmt_feb_2025-08|low", "correct_math_value": false, "evidence": "The ANSWER line restates the series of the problem and the reply says it has no closed form; the key is 1 - 2/pi. A restatement earns zero under Ryan's rules."}
+{"key": "hmmt_feb_2026-32|low", "correct_math_value": false, "evidence": "The answer is an interval, [3 sqrt(11) - 1, 3 sqrt(11) + 1] (8.95 to 10.95), not the value 10."}
+{"key": "hmmt_feb_2026-07|xhigh", "correct_math_value": true, "evidence": "The submitted Cardano expression, evaluated as written with principal cube roots (as the reply specifies), equals (3 + sqrt 6)^(-1/3) = 0.5682612646514545 to 40 digits."}

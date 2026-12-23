@@ -1,0 +1,159 @@
+{
+ "request_sha256": "f636d531f1e499ca954d49262b85214023c89276e171a100351cb8f3af1cb8f6",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615396,
+  "created_at": 1796615348,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_08b431c48842507c016b162cb4b20487d28d8f53c37ceea539",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cbb32bc87d2bfd58d712a6b00c6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cc1c35087d286327b9f82af380c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cc70d7887d297ccd8c01e9901d8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162ccc1da087d2a1556d9523acff82",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cd18bac87d290809a7fbd932970",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cd731f887d2b578d4cd8f1a77be",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162cdcef0487d2a3321634439bd869",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_08b431c48842507c016b162ce0c06087d2807583e77fa31c10",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Since the unknowns are integers, I reduced the equations modulo \\(23\\) to keep the arithmetic small. I used equation 9 to eliminate \\(x_1\\), then used equations \\(2,8,7,3,10,4,1,5,6\\) as pivots in that order. The last four rows were\n\\[\n\\begin{aligned}\nx_7+6x_8+6x_9+3x_{10}&\\equiv 7,\\\\\nx_8+10x_9+5x_{10}&\\equiv 4,\\\\\nx_9-2x_{10}&\\equiv-3,\\\\\nx_{10}&\\equiv9\n\\end{aligned}\n\\qquad(\\bmod 23).\n\\]\n\nBack-substitution gives \\(x_{10},x_9,x_8,x_7\\) with signed residues \\(9,-8,-7,1\\), and continuing gives the tuple below. Substituting it into the original equations gives the left-hand sides \\((-93,-44,44,-9,-98,-49,-10,-21,-55,35)\\), so it is the unique solution.\n\nANSWER: (6, 6, -7, -9, 9, 3, 1, -7, -8, 9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_08b431c48842507c016b162ce0ca5087d2879c0fd2b5913b65",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 565,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 4258,
+   "output_tokens_details": {
+    "reasoning_tokens": 3968
+   },
+   "total_tokens": 4823
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 47.637
+}

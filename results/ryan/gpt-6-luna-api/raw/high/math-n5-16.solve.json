@@ -1,0 +1,139 @@
+{
+ "request_sha256": "d2e8d9ab31fed219629a780eb9be4ad8e6605b0aa19853e12b9be8b4e49ef790",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460247,
+  "created_at": 1795460228,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0afd7158c9d7427c016b048c83f02887d2a24613cbc9923d41",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0afd7158c9d7427c016b048c889c1c87d28ba16d096537e6dc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0afd7158c9d7427c016b048c8c9b3c87d28a70154fa5067886",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0afd7158c9d7427c016b048c908e8087d28f0fa4739aeab5ae",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0afd7158c9d7427c016b048c9433b887d2b6586537c8f017c6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0afd7158c9d7427c016b048c951c4c87d2b1d3da9a7eca933d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ u=x_3,\\ w=x_4,\\ z=x_5\\). Combining the original equations gives\n\\[\n\\begin{aligned}\n8y-4u+7w-5z&=-48,\\\\\n29y+11w-41z&=-236,\\\\\n3y+8u+29w-31z&=-508,\\\\\n41y+12u+3w-25z&=88.\n\\end{aligned}\n\\]\nAdding twice the first equation to the third, and three times the first to the fourth, yields\n\\[\n19y+43w-41z=-604,\\qquad 65y+24w-40z=-56.\n\\]\nSubtracting the first of these from the second displayed equation above gives \\(5y-16w=184\\). Also, \\(41(65y+24w-40z)-40(29y+11w-41z)\\) gives\n\\[\n1505y+544w=7144.\n\\]\nSolving these two equations gives \\(w=-9,\\ y=8\\). Substitution gives \\(z=9\\), then \\(u=1\\). Finally, the first original equation gives \\(x_1=6\\).\n\nANSWER: (6, 8, 1, -9, 9)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0afd7158c9d7427c016b048c952c8087d2abd2e5773874ccfd",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 208,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2484,
+   "output_tokens_details": {
+    "reasoning_tokens": 2194
+   },
+   "total_tokens": 2692
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 19.547
+}

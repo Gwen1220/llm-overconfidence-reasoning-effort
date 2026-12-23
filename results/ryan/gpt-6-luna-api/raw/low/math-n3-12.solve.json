@@ -1,0 +1,115 @@
+{
+ "request_sha256": "fb5c105da60581a5e827ed29602d785add7a0284bf661a812f0faa593e28272d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459213,
+  "created_at": 1795459209,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0117c781053b742f016b04888984e887d290a55f8096e6a857",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0117c781053b742f016b04888c048087d2b2959964dbfc17c0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From \\(4x_1+5x_3=13\\), integrality implies \\(x_3\\equiv1\\pmod4\\). Write \\(x_3=1+4k\\), so \\(x_1=2-5k\\).\n\nSubstitute into the second equation:\n\\[\n3x_2=25k-4,\n\\]\nso \\(k\\equiv1\\pmod3\\). Write \\(k=1+3t\\). Then \\(x_1=-3-15t,\\ x_2=7+25t,\\ x_3=5+12t\\).\n\nThe third equation becomes \\(34+137t=34\\), hence \\(t=0\\).\n\nANSWER: (-3, 7, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0117c781053b742f016b04888c132087d2a4f8ae1715c23fee",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 124,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 474,
+   "output_tokens_details": {
+    "reasoning_tokens": 307
+   },
+   "total_tokens": 598
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.106
+}

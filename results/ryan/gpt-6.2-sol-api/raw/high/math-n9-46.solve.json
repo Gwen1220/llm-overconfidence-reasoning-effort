@@ -1,0 +1,147 @@
+{
+ "request_sha256": "6aab04fa1392669cd1da2276b941a71815bb4102a8572997c51029803274b349",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796596859,
+  "created_at": 1796596816,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0d12c1bd6b410a3c016b15e4505a0c87d2a5b94131ee6bb1de",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e458b9d887d28b914d45f2dd22f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e45f07b487d28a514f5fe896a9ec",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e465ba9c87d2b177028e2479168b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e46be84887d29f9a121203a425bb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e471c3b087d292a20105b91fb665",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d12c1bd6b410a3c016b15e476d9f087d29c71937f2c8ef762",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I worked modulo \\(23\\) to keep the arithmetic small. Using the second equation to eliminate \\(x_1\\), then the resulting ninth equation to eliminate \\(x_2\\), and continuing by row elimination gives\n\\[\n\\begin{aligned}\nx_2+4x_3+10x_4+10x_5-6x_6-2x_7-6x_8-10x_9&\\equiv 4\\\\\nx_3-4x_4-2x_5+7x_6-10x_7+11x_8-11x_9&\\equiv 4\\\\\nx_4-11x_6+x_7-6x_8-x_9&\\equiv-4\\\\\nx_5-7x_6+9x_7+8x_9&\\equiv0\\\\\nx_6+x_7+10x_8+x_9&\\equiv6\\\\\nx_7-9x_8+x_9&\\equiv-1\\\\\n8x_8-9x_9&\\equiv2\\\\\n-11x_9&\\equiv-3.\n\\end{aligned}\n\\]\n\nBack-substitution starts with \\(x_9\\equiv-6\\) and \\(x_8\\equiv5\\). Taking the representatives from \\(-11\\) to \\(11\\) gives \\((x_2,\\ldots,x_9)=(9,8,-9,-6,4,4,5,-6)\\). The original second equation then gives \\(x_1=-1\\). Substituting into all nine original equations gives the stated right-hand sides exactly, so this is the unique solution.\n\nANSWER: (-1, 9, 8, -9, -6, 4, 4, 5, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0d12c1bd6b410a3c016b15e476e9a887d2a62903ad688523e7",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 504,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3463,
+   "output_tokens_details": {
+    "reasoning_tokens": 3053
+   },
+   "total_tokens": 3967
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 43.055
+}

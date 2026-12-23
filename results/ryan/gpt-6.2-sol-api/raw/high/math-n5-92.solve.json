@@ -1,0 +1,129 @@
+{
+ "request_sha256": "41d410cac9af010da18c2081ea853dfd296a16be765adc7d295fa77b8ad2ffce",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467807,
+  "created_at": 1795467774,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0fe9bbbfd1ae03e2016b04a9fe483887d2a9941a1cdc6565e6",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0fe9bbbfd1ae03e2016b04aa06739087d2afefe797cfdc3df3",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe9bbbfd1ae03e2016b04aa10023887d2bbe2c3d21e748522",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0fe9bbbfd1ae03e2016b04aa18b2cc87d2a0016d87dd334fcb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract the first equation from the third and set \\(t=x_5/2\\). This gives \\(x_3=5x_4+5t-5\\). Substituting into equations 1, 2, 4, and 5 gives\n\\[\n\\begin{aligned}\n3x_1-2x_2-3t&=4,\\\\\n2x_1-3x_2+25x_4+27t&=43,\\\\\n-5x_1-2x_2-29x_4-21t&=-16,\\\\\n-3x_1-3x_2-22x_4-30t&=-49.\n\\end{aligned}\n\\]\nEliminating \\(x_2\\) by taking twice the second row minus three times the first, the first minus the third, and the second minus the fourth gives\n\\[\n\\begin{aligned}\n-5x_1+50x_4+63t&=74,\\\\\n8x_1+29x_4+18t&=20,\\\\\n5x_1+47x_4+57t&=92.\n\\end{aligned}\n\\]\nAdding the first and third rows gives \\(97x_4+120t=166\\). Taking eight times the first plus five times the second gives \\(545x_4+594t=692\\).\n\nSubtracting five times the former equation from the latter gives \\(60x_4-6t=-138\\), so \\(t=10x_4+23\\). Substitution gives \\(1297x_4=-2594\\), hence \\(x_4=-2\\) and \\(t=3\\). Back-substitution gives \\(x_1=3,\\ x_2=-2,\\ x_3=0,\\ x_5=6\\).\n\nANSWER: (3, -2, 0, -2, 6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0fe9bbbfd1ae03e2016b04aa18c4c487d28659711e0611fb71",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 218,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1951,
+   "output_tokens_details": {
+    "reasoning_tokens": 1533
+   },
+   "total_tokens": 2169
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 33.606
+}

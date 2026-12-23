@@ -1,0 +1,223 @@
+{
+ "request_sha256": "7811baa866e7b424ffabd002a2d84ff74a9448bb59530b02051bb8b1b03f0a9b",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460885,
+  "created_at": 1795460809,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_07abef1632f5745b016b048ec979f887d2b9ff348e0ea0416c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ece30c887d2a459451b7d4be723",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ed23d4887d291f6f2d278b12eef",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ed663f887d293202a4014269f4c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048edab40c87d2bb8613c0ee49f0d0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ede0af087d2b162c0f11a89bc10",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ee17f7c87d2a9ca6f490c638fb5",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ee530ac87d284b7b91b211350d8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ee9674887d29be669b7579cc08d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048eed10bc87d2820e7ccd6cd4821c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ef0fee487d2b333fbe093aa94bc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ef51f2087d299fa5e7d89f1da84",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048ef8eefc87d282435991b25339c7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048efccf8087d2abdf413e6e80844e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f00478c87d2947898bee86d92ad",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f0495e087d2bc19e533fc7530b8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f086c9887d2babdc26ed4b1006c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f0bfd4887d284cbe8e0670dd2f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f0fb70087d285ec89135b6b500c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_07abef1632f5745b016b048f13636887d2a51fb3cb648bb6cb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "The row reduction gives the equivalent equations\n\\[\n\\begin{aligned}\nx_1-2x_2+5x_3-2x_4+3x_5+4x_6&=-11,\\\\\n5x_2-7x_3+8x_4-6x_5-12x_6&=-2,\\\\\nx_3-47x_4+35x_5+102x_6&=293,\\\\\nx_4-34x_5-337x_6&=-1614,\\\\\n6x_5+31x_6&=107,\\\\\n467x_5+4701x_6&=22571.\n\\end{aligned}\n\\]\nEliminating \\(x_5\\) from the last two equations gives \\(13729x_6=85457\\), so \\(x_6=85457/13729\\), not an integer. Thus the equations have a unique solution, but the claim that every unknown is an integer is inconsistent with the system.\n\nANSWER: (152167/13729, 164/13729, -27798/13729, -47193/13729, -196694/13729, 85457/13729)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_07abef1632f5745b016b048f136d2887d2b0af24138887edbc",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 275,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 10055,
+   "output_tokens_details": {
+    "reasoning_tokens": 9780
+   },
+   "total_tokens": 10330
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 76.064
+}

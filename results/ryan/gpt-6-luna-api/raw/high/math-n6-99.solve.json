@@ -1,0 +1,127 @@
+{
+ "request_sha256": "0e2572e15dec6b697786940b003f7d4cede5b899de8f8489878010e60832490c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462848,
+  "created_at": 1795462833,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_013d8cc676a60e57016b0496b1562887d2a20d0131ab6ed3c4",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_013d8cc676a60e57016b0496b5f0dc87d2a4789dde5a0b3bc2",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_013d8cc676a60e57016b0496b97bbc87d28a7bd3335bd88d8a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_013d8cc676a60e57016b0496bd83dc87d29f8216f7d22062c9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let the equations be \\(A,\\ldots,F\\). Adding \\(A+D\\) gives\n\\[\nx_2+x_3+x_4+x_5=11,\n\\]\nso \\(x_4=11-x_2-x_3-x_5\\). Substituting into \\(A,D,E\\), then using \\(F\\) to write \\(x_2=3x_3+5x_5+x_6-15\\), gives\n\\[\n\\begin{aligned}\n3x_1+13x_3+16x_5+5x_6&=40,\\\\\n4x_1-9x_3-18x_5-9x_6&=-82,\\\\\n5x_1+14x_3+23x_5+5x_6&=92,\\\\\n-4x_1-x_3+13x_5+5x_6&=114.\n\\end{aligned}\n\\]\nEliminating \\(x_1\\) yields\n\\[\n\\begin{aligned}\n10x_3+5x_5+4x_6&=-32,\\\\\n23x_3+11x_5+10x_6&=-76,\\\\\n79x_3+118x_5+47x_6&=406.\n\\end{aligned}\n\\]\nThe first two give \\(5x_5-8x_6=24\\); combining the first and third gives \\(785x_5+154x_6=6588\\). Thus \\(x_6=2,\\ x_5=8\\), and then \\(x_3=-8\\). Substitution gives \\(x_1=2,\\ x_2=3,\\ x_4=8\\).\n\nANSWER: (2, 3, -8, 8, 8, 2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_013d8cc676a60e57016b0496bd947487d283759cf45f061d42",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 256,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1957,
+   "output_tokens_details": {
+    "reasoning_tokens": 1552
+   },
+   "total_tokens": 2213
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.168
+}

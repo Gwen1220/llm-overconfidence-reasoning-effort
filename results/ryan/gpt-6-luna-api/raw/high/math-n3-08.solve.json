@@ -1,0 +1,115 @@
+{
+ "request_sha256": "e1df36117c9b78c3a46eb74b58a761234ae5646d8b2a7a5981bf0af7a22555a2",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459159,
+  "created_at": 1795459156,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_086b7d44178d8d36016b048854c86887d299c2fa4dfc7df69f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_086b7d44178d8d36016b048856264087d2bededf54383363e1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(A=x_1-x_2\\). The first and third equations become\n\\[\n5A-2x_3=-73,\\qquad -4A+x_3=56.\n\\]\nFrom the second, \\(x_3=56+4A\\). Substituting into the first gives \\(-3A=39\\), so \\(A=-13\\) and \\(x_3=4\\).\n\nThe second original equation then gives \\(2x_1+20=12\\), so \\(x_1=-4\\). Since \\(x_1-x_2=-13\\), \\(x_2=9\\).\n\nANSWER: (-4, 9, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_086b7d44178d8d36016b0488562f0487d281ca99938c06370a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 125,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 287,
+   "output_tokens_details": {
+    "reasoning_tokens": 135
+   },
+   "total_tokens": 412
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 2.796
+}

@@ -1,0 +1,7 @@
+model,tier,lower,higher,n,pairs,delta,ci_low,ci_high
+gpt-6.2-sol-api,core,low,high,3,100,0.009800000000000031,-0.000300000000000078,0.02969999999999995
+gpt-6.2-sol-api,core,low,high,4,100,0.0,0.0,0.0
+gpt-6.2-sol-api,core,low,high,5,100,0.0,0.0,0.0
+gpt-6.2-sol-api,core,low,high,6,100,0.0,0.0,0.0
+gpt-6.2-sol-api,core,low,high,7,100,0.0,0.0,0.0
+gpt-6.2-sol-api,core,low,high,all,500,0.001960000000000006,-6.0000000000015594e-05,0.0059399999999999896

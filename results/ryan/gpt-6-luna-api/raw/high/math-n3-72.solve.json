@@ -1,0 +1,115 @@
+{
+ "request_sha256": "97f26e5a0894e2f7ff895b7bd03aa977ef98733cf1a0bb47167bfc4fbcfd6641",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462561,
+  "created_at": 1795462557,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0375222ce6fc2eb2016b04959d7a8087d288e1ae822870a3f9",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0375222ce6fc2eb2016b0495a05bd887d283855cccb3b5ae55",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract \\(3\\) times the first equation from the second:\n\\[\n2x_2-3x_3=22.\n\\]\nAdd the third equation to \\(4\\) times the first:\n\\[\n8x_2-11x_3=82.\n\\]\nSubtracting \\(4(2x_2-3x_3=22)\\) from this gives \\(x_3=-6\\). Then \\(x_2=2\\), and substituting into the first equation gives \\(x_1=-6\\).\n\nANSWER: (-6, 2, -6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0375222ce6fc2eb2016b0495a0673c87d2ab92dc89758f1887",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 131,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 408,
+   "output_tokens_details": {
+    "reasoning_tokens": 279
+   },
+   "total_tokens": 539
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.226
+}

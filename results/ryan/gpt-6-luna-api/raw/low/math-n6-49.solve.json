@@ -1,0 +1,145 @@
+{
+ "request_sha256": "62c5eb8cc3fea4b362c7fd9011f26e2ffbb4ec6441920959a8f27907469cf7d6",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462767,
+  "created_at": 1795462739,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0168ac4ca27600f5016b049653449887d2b58645f448d34d51",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b049657cf9487d29f507f719ace3b56",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b04965baab087d28810f09514801f1e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b04965fea4887d2b0f66d32b631ec19",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b049663b70c87d2870923505d6997f4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b04966816dc87d29ca02fc9e6930bf6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0168ac4ca27600f5016b04966cdc1c87d296ab9661c4fbfd32",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fourth and fifth equations, write\n\\[\nx_5=42+2x_1+2x_2-x_3+2x_4,\\qquad\nx_6=106+7x_1+4x_2-9x_3+8x_4.\n\\]\nSubstituting these into the other four equations gives\n\\[\n\\begin{aligned}\n33x_1+18x_2-28x_3+37x_4&=-546,\\\\\n-11x_1-13x_2+15x_3-14x_4&=180,\\\\\n-23x_1-11x_2+26x_3-24x_4&=345,\\\\\n10x_1+9x_2-19x_3+18x_4&=-195.\n\\end{aligned}\n\\]\nEliminating \\(x_1\\) gives\n\\[\n21x_2-17x_3+5x_4=6,\\quad\n51x_2+214x_3+59x_4=-1173,\\quad\n31x_2+59x_3-58x_4=345.\n\\]\nCombining these yields\n\\[\n1766x_3-1373x_4=7059,\\qquad\n1787x_3+328x_4=-8313.\n\\]\nThus\n\\[\nx_3=\\frac{-9\\,098\\,397}{3\\,032\\,799},\n\\]\nwhich is not an integer. Therefore the stated system does **not** have an integer solution, contrary to the claim in the question.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0168ac4ca27600f5016b04966cf26087d28248fb79f0750e81",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 275,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3466,
+   "output_tokens_details": {
+    "reasoning_tokens": 3106
+   },
+   "total_tokens": 3741
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 28.382
+}

@@ -1,0 +1,145 @@
+{
+ "request_sha256": "950745bfd2447c83ed9c299ac8082b64dedffc3287c890a20678d3cc310cc7ac",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462735,
+  "created_at": 1795462708,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_036647c896739547016b049634454087d2b9f5cde3ad64772a",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b04963888d487d295408903e6f9431d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b04963c249487d29d5075b05da91025",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b049640c14487d29a1c3510dea6e8be",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b0496450e0487d29988241ba1c17a3f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b0496495da487d29b76d6a959790070",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_036647c896739547016b04964def2c87d286a9415ca71e95eb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Adding the first two equations gives\n\\[\n5x_3-6x_4-x_6=-25.\n\\]\nCombining the fourth equation with this gives\n\\[\nx_3=\\frac{-25+6x_4+x_6}{5},\\qquad\nx_1=\\frac{100+9x_4-16x_6}{20}.\n\\]\nThe fifth minus the fourth equation gives\n\\[\n3x_2+7x_4-4x_5+2x_6=5.\n\\]\nSubstituting these relations into the second, third, and sixth equations yields\n\\[\n553x_4+80x_5+428x_6=1880,\n\\]\n\\[\n-121x_4-56x_6+25x_5=55,\n\\]\n\\[\n169x_4+224x_6-40x_5=1220.\n\\]\nEliminating \\(x_5\\) gives\n\\[\n-123x_4+672x_6=6540,\\qquad\n4701x_4+3932x_6=8520.\n\\]\nThese imply \\(x_6=31{,}792{,}500/3{,}642{,}708\\), which is not an integer. Thus the equations as written do not have an integer solution, contrary to the stated condition.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_036647c896739547016b04964e04b087d2911e1d9175b46e6e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 265,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3408,
+   "output_tokens_details": {
+    "reasoning_tokens": 3106
+   },
+   "total_tokens": 3673
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 27.951
+}

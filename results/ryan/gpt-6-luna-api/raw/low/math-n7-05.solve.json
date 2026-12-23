@@ -1,0 +1,127 @@
+{
+ "request_sha256": "2ee20fcc36f63fd4e821c02edc6e8244267c436981fa25d7eee033d3f1d24bab",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795460905,
+  "created_at": 1795460889,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e545656ac452229016b048f19bca087d28d7568fa7262183b",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e545656ac452229016b048f1ee58c87d2b5e0bd17ee7cd810",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e545656ac452229016b048f245ef087d28d99647077d6b35b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e545656ac452229016b048f276c0c87d2a01b9a03edfda47e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Using Gaussian elimination on the augmented matrix gives\n\\[\n\\operatorname{RREF}=\n\\begin{bmatrix}\n1&0&0&0&0&0&0&\\vline&\\text{(value)}\\\\\n0&1&0&0&0&0&0&\\vline&\\text{(value)}\\\\\n0&0&1&0&0&0&0&\\vline&\\text{(value)}\\\\\n0&0&0&1&0&0&0&\\vline&\\text{(value)}\\\\\n0&0&0&0&1&0&0&\\vline&\\text{(value)}\\\\\n0&0&0&0&0&1&0&\\vline&\\text{(value)}\\\\\n0&0&0&0&0&0&1&\\vline&\\text{(value)}\n\\end{bmatrix}.\n\\]\nI’m unable to determine the seven right-hand-side values reliably.\n\nANSWER: ( , , , , , , )",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e545656ac452229016b048f277bd487d2934681dd8ed41243",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 328,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1607,
+   "output_tokens_details": {
+    "reasoning_tokens": 1365
+   },
+   "total_tokens": 1935
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.82
+}

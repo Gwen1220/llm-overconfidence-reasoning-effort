@@ -1,0 +1,133 @@
+{
+ "request_sha256": "d89579354d433dc1cf79e43229303d02c0e7e144193c593dce17d565faf5c825",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462765,
+  "created_at": 1795462747,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0020135336f46e47016b04965b49e087d291f70d693d368a5f",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0020135336f46e47016b049660388c87d296980409d9d7830c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0020135336f46e47016b049664720487d29eb5d9399fb0cf21",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0020135336f46e47016b0496689d5c87d289209ebea3f783fa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0020135336f46e47016b04966bbb5487d2b45b4f2e70aece12",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_4,\\ v=x_5,\\ t=x_6\\). Eliminating \\(x_1\\) from the first equation gives\n\\[\n\\begin{aligned}\n3z-w-7v+2t&=28,\\\\\n-6y+2w-4v-3t&=-44,\\\\\n-5y+2z+3w+2t&=-13,\\\\\n2y+4z+4w-2v+2t&=0,\\\\\ny+9z-9w-4v+t&=98.\n\\end{aligned}\n\\]\nSubstituting \\(y=98-9z+9w+4v-t\\) and \\(w=3z-7v+2t-28\\) yields\n\\[\n102z-336v+101t=912,\\quad\n79z-274v+77t=699,\\quad\n13z-37v+11t=105.\n\\]\nThese give \\(t=6,\\ v=0,\\ z=3\\). Then \\(w=-7\\) and \\(y=2\\). The first original equation gives \\(x_1=-7\\).\n\nANSWER: (-7, 2, 3, -7, 0, 6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0020135336f46e47016b04966bcb9887d28959390db37fb99e",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 253,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2205,
+   "output_tokens_details": {
+    "reasoning_tokens": 1916
+   },
+   "total_tokens": 2458
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.621
+}

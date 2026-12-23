@@ -1,0 +1,145 @@
+{
+ "request_sha256": "372beed3912c5355ed9a28c707a241006797d7647e7cf766cd44cdc264daa4ee",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462956,
+  "created_at": 1795462927,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_02583eb6f36897b4016b04970f315087d28044c3a3183ea519",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b049714cecc87d2a5183ea7188ff4bd",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b049718d4fc87d29c6c86dbe3667fa1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b04971dea3887d297f3a295a2c7ad65",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b0497229c1087d2903d504b2e117bbc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b049726aa3c87d283e6684b5e97dabb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02583eb6f36897b4016b04972afb0887d2b7b079ef91f5f89a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_5,\\ z=x_6,\\ w=x_7\\). Eliminating \\(x_1,x_2,x_3,x_4\\) from the system gives\n\\[\n1587y+1798w=14705,\\qquad 2411y+2455w=21787.\n\\]\nSolving these yields \\(y=7,\\ w=2\\). Substitution then gives \\(z=2\\), \\(x_4=-\\frac{49}{2}\\), which contradicts the statement that every unknown is an integer. Thus the equations as written cannot have the claimed integer solution.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_02583eb6f36897b4016b04972b0aac87d2be5cafb8a1402aec",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 325,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3242,
+   "output_tokens_details": {
+    "reasoning_tokens": 3106
+   },
+   "total_tokens": 3567
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 29.264
+}

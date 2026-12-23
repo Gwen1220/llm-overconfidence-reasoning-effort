@@ -1,0 +1,133 @@
+{
+ "request_sha256": "0e16816bd0f20c17bae4117437cbdf8c458e5ee250e4efd89c71e5cabb6dc2b7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462642,
+  "created_at": 1795462624,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_051ea1fa2e77c9f1016b0495e03a2c87d2936d7a06e0516ad2",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_051ea1fa2e77c9f1016b0495e4b4bc87d2af6a26cdc73a83d9",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_051ea1fa2e77c9f1016b0495e94f9c87d2901f357386e0eeaa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_051ea1fa2e77c9f1016b0495ed5b6c87d28cfa64c9e9d2e339",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_051ea1fa2e77c9f1016b0495f0c8f087d2af7c97fb3f5a537d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Adding the first two equations gives\n\\[\n6x_2+4x_3+4x_4+x_5=-69.\n\\]\nEliminating \\(x_1\\) using this relation and the other equations, then substituting for \\(x_5\\), gives\n\\[\n\\begin{aligned}\n164x_2+105x_3+123x_4&=-2078,\\\\\n141x_2+60x_3+107x_4&=-1702,\\\\\n183x_2+115x_3+141x_4&=-2331.\n\\end{aligned}\n\\]\nTaking \\(4\\) times the first minus \\(7\\) times the second, and \\(23\\) times the first minus \\(21\\) times the third, yields\n\\[\n331x_2+257x_4=-3602,\\qquad 71x_2+132x_4=-1157.\n\\]\nSolving gives \\(x_2=-7,\\ x_4=-5\\). The second equation above then gives \\(x_3=-3\\). The relation for \\(x_5\\) gives \\(x_5=5\\), and the third original equation gives \\(x_1=9\\). Substitution verifies the solution.\n\nANSWER: (9, -7, -3, -5, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_051ea1fa2e77c9f1016b0495f0d3d887d283147b8ca639fedb",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 219,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2238,
+   "output_tokens_details": {
+    "reasoning_tokens": 1942
+   },
+   "total_tokens": 2457
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.772
+}

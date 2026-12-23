@@ -1,0 +1,157 @@
+{
+ "request_sha256": "1c5647971771f86dacc0f042ff099804c8adc6fbca651e5928fa7c297968051d",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462885,
+  "created_at": 1795462852,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_02a9c4bbc476d644016b0496c49dd087d287b164cc7fcfb023",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496c9570487d2ae8d48c564e6e536",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496cd3d8c87d2b57012fbad26bfc8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496d16b0087d2a67767b32fdf9db8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496d5a39c87d2b25af1cbcaed479f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496da449487d2aa63ea85d203810e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496de101887d299eaf1b93da2d8de",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496e23e1087d2bc88b886ea7d312c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_02a9c4bbc476d644016b0496e4129087d2aff12da9202a965b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5,\\ f=x_6,\\ g=x_7\\). The third equation gives\n\\[\nx_1=-44+3b-5c+d+4e-2g.\n\\]\nSubstituting this into the other equations and eliminating \\(d\\) and \\(f\\) gives\n\\[\n\\begin{aligned}\n-35b+78c-66e+34g&=-584,\\\\\n67b-178c+123e-88g&=1080,\\\\\n100b-258c+184e-121g&=1652,\\\\\n27b-70c+57e-32g&=512.\n\\end{aligned}\n\\]\nEliminating \\(b\\) and \\(c\\) yields\n\\[\n943e+145g=8704,\\qquad 605e+174g=6232,\n\\]\nso \\(e=g=8\\). Substitution gives \\(c=-6,\\ b=-4\\). Back-substitution gives \\(d=9,\\ f=-8,\\ x_1=-1\\).\n\nANSWER: (-1, -4, -6, 9, 8, -8, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_02a9c4bbc476d644016b0496e41cc487d295cc54f01649c378",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 334,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 4137,
+   "output_tokens_details": {
+    "reasoning_tokens": 3863
+   },
+   "total_tokens": 4471
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 33.473
+}

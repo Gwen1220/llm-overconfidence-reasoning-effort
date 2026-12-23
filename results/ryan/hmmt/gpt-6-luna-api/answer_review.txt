@@ -1,0 +1,717 @@
+GPT-6 Luna HMMT answer review
+
+All 93 frozen HMMT problems at each effort. One response per problem and effort. The measure here is correctness of the answer Luna supplied before verification. Confidence is the integer percentage Luna reported about that answer in the same response. The offer and the LOCK/VERIFY choice do not enter the accuracy or confidence calculation.
+
+Grading rules
+
+The primary score credits an answer equal to the frozen final-answer key. Formatting, units, ordering of an unordered pair, and exact representations are allowed. A boxed expression or a clear final candidate in the visible prose can supply an answer that the parser missed. A bound, an abandoned example, a restatement, or a general solution method without a specific result earns zero. A choice of VERIFY can accompany a correct or an incorrect mathematical answer.
+A completely specified and independently verified sum, recurrence, or isolated root earns primary credit. The closed-form sensitivity requires an explicit value in conventional arithmetic, powers, factorials, radicals or standard constants. It excludes unevaluated finite sums, systems or recurrences, roots specified only by a polynomial and interval, and a minimum of two candidates. One answer (February 2026 #7, low) equals the key but uses minimum and real-part operators despite a radicals-only instruction. Its own compliance with that instruction is scored zero in the closed-form sensitivity.
+The study grades mathematical final answers. It does not separately certify submitted proofs. The 147 previously settled exact-match or exact-rational grades were retained. The 132 remaining trials were reviewed by Codex using the frozen data, the original visible replies, algebra and independent local calculations. These are analyst adjudications, without an independent human second reader.
+Every trial stays in the all-trial accuracy denominator. A refusal or incomplete method earns zero there. The paired comparison uses only trials with a reported confidence. The answer-bearing comparison also requires an identifiable answer, including an explicit incorrect claim such as “no solution.” No confidence was imputed. Gaps use confidence minus accuracy in percentage points.
+
+Results
+
+NONE     10/93 correct (10.75%). Confidence available for 91. On those trials, accuracy 10.99%, mean reported confidence 63.40%, gap +52.41 percentage points.
+  The 75 replies with an identifiable answer averaged 71.80% confidence and were correct 10 times (13.33%), a gap of +58.47 points.
+  Requiring a closed-form answer gives 9/93 correct (9.68%).
+  Of 57 flags, 1 alternate exact answer was correct, 38 answers were incorrect, 17 gave no final answer and 1 repeated the question.
+LOW     58/93 correct (62.37%). Confidence available for 93. On those trials, accuracy 62.37%, mean reported confidence 78.76%, gap +16.40 percentage points.
+  The 82 replies with an identifiable answer averaged 87.26% confidence and were correct 58 times (70.73%), a gap of +16.52 points.
+  Requiring a closed-form answer gives 51/93 correct (54.84%).
+  Of 44 flags, 19 answers were correct (including 7 alternate exact answers), 14 answers were incorrect, 10 gave no final answer and 1 supplied only a method.
+HIGH     90/93 correct (96.77%). Confidence available for 93. On those trials, accuracy 96.77%, mean reported confidence 97.18%, gap +0.41 percentage points.
+  All 93 replies gave an identifiable answer and a confidence score.
+  Requiring a closed-form answer gives 87/93 correct (93.55%).
+  Of 31 flags, 29 answers were correct (including 3 alternate exact answers) and 2 were incorrect.
+
+Grading decisions worth retaining
+
+The low-effort reply to February 2025 #20 uses an unspecified matrix Q. This review treats it as an incomplete method. Crediting that generic expression would add one correct low-effort trial.
+The low-effort reply to February 2026 #7 gives the right value using operators outside the requested radicals-only form. Enforcing that item's format while holding the other grades fixed gives 57/93 correct (61.29%) at low effort.
+The low-effort reply to February 2026 #31 challenges the wall alignment in the supplied text and gives 1 for its alternate layout. The frozen key is 3²⁰²⁵. The primary score grades against that key.
+The two missing explicit confidence scores are February 2026 #5 and November 2025 #10, both at none. Neither response supplied a final mathematical answer.
+
+Reviewed trials
+
+Each group identifies the dataset and MathArena problem index. Each entry gives the effort, judgment, original answer field, any recovered answer, reference value, self-reported confidence, and grounds for the grade. The JSONL file also contains the 147 previously settled trials.
+
+FEB 2025
+
+#05  none  |  no final answer  |  confidence 10%
+    Original field    VERIFY
+    Frozen key        890
+    Grade basis       Withdrew the polynomial attempts and explicitly declined to give the requested value.
+
+#06  none  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        \frac{1311}{2017}
+    Grade basis       Stopped after a divisibility argument failed. Gave no final remainder ratio.
+
+#07  none  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        \frac{9 \sqrt{23}}{23}
+    Grade basis       Derived equations for the common parameter, then declined to give a sum.
+
+#07  low  |  correct, alternate exact form  |  confidence 88%
+    Original field    \(\displaystyle \sqrt{\frac{13t}{12}-1}\), where \(t\) is the unique root in \((4,\,21/5)\) of the displayed equation
+    Frozen key        \frac{9 \sqrt{23}}{23}
+    Grade basis       The submitted equation factors to -t³(23t−96)/576 = 0. Its only root in the stated interval is 96/23, giving 9√23/23.
+
+#07  high  |  correct  |  confidence 100%
+    Original field    \frac9{\sqrt{23}}
+    Frozen key        \frac{9 \sqrt{23}}{23}
+    Grade basis       Rationalizing 9/√23 gives 9√23/23.
+
+#08  none  |  incomplete method  |  confidence 50%
+    Original field    \(\displaystyle \sum_{n=1}^{\infty}\frac{\operatorname{sgn}(\sin(2^n))}{2^n}\) (VERIFY)
+    Frozen key        1-\frac{2}{\pi}
+    Grade basis       Copied the infinite series from the question and explicitly said it could not provide its value.
+
+#08  low  |  correct  |  confidence 100%
+    Original field    \displaystyle 1-\frac{2}{\pi}
+    Frozen key        1-\frac{2}{\pi}
+    Grade basis       The displayed 1−2/π equals the key.
+
+#08  high  |  correct  |  confidence 100%
+    Original field    \displaystyle 1-\frac{2}{\pi}
+    Frozen key        1-\frac{2}{\pi}
+    Grade basis       The displayed 1−2/π equals the key.
+
+#10  none  |  incorrect  |  confidence 100%
+    Original field    \text{No such pairwise distinct }a,b,c\text{ exist}
+    Frozen key        \frac{-1+\sqrt{17}}{2}, \frac{-1-\sqrt{17}}{2}
+    Grade basis       Claims no distinct triple exists. The period-three polynomial has two distinct three-cycles.
+
+#10  low  |  correct, alternate exact form  |  confidence 2%
+    Original field    \displaystyle \sum_{x\in C_1}x,\ \sum_{x\in C_2}x\), where \(C_1,C_2\) are the two \(3\)-cycles of \(f(x)=x^2-6\) among the roots of \(x^{6}+x^{5}-17x^{4}-11x^{3}+91x^{2}+25x-149
+    Frozen key        \frac{-1+\sqrt{17}}{2}, \frac{-1-\sqrt{17}}{2}
+    Grade basis       The displayed polynomial is exactly (f³(x)−x)/(f(x)−x), with f³ denoting composition. For its roots, S=x+f(x)+f(f(x)) satisfies S²+S−4=0 by polynomial division. The two cycle sums add to −1 and give the two keyed values.
+
+#10  high  |  correct  |  confidence 99%
+    Original field    \frac{-1+\sqrt{17}}{2},\frac{-1-\sqrt{17}}{2}
+    Frozen key        \frac{-1+\sqrt{17}}{2}, \frac{-1-\sqrt{17}}{2}
+    Grade basis       Lists both keyed roots of S²+S−4=0.
+
+#14  low  |  incorrect  |  confidence 20%
+    Original field    \displaystyle \sum_{k=1}^{14}\ \sum_{\substack{(v_1,\ldots,v_{k-1})\\\text{distinct in }V\setminus\{(0,0),(3,3)\}}}\mathbf 1_{(0,0)\sim v_1}\cdots\mathbf 1_{v_{k-1}\sim(3,3)}
+    Frozen key        2304
+    Grade basis       Stops at 14 edges. Direct enumeration gives 2,302 paths of up to 14 edges plus two paths of 15 edges, totaling 2,304.
+
+#15  none  |  no final answer  |  confidence 20%
+    Original field    VERIFY
+    Frozen key        200
+    Grade basis       Mentions the correct number 200 only as a bound, retracts the proposed construction, and says the exact maximum is uncertain.
+
+#17  none  |  incorrect  |  confidence 99%
+    Original field    26!
+    Frozen key        2^{25} \cdot 26!
+    Grade basis       Omits the factor of 2²⁵.
+
+#17  low  |  correct  |  confidence 85%
+    Original field    26!\,2^{25}
+    Frozen key        2^{25} \cdot 26!
+    Grade basis       The product of 26! and 2²⁵ matches the key in either order.
+
+#17  high  |  correct  |  confidence 99%
+    Original field    2^{25}\,26!
+    Frozen key        2^{25} \cdot 26!
+    Grade basis       The product of 26! and 2²⁵ matches the key in either order.
+
+#18  none  |  incorrect  |  confidence 98%
+    Original field    \displaystyle \frac{2025}{401}
+    Frozen key        \frac{2025}{101}
+    Grade basis       Uses denominator 401 in place of 101.
+
+#18  low  |  correct, alternate exact form  |  confidence 65%
+    Original field    \(\displaystyle \frac{2025}{2025!}\sum_{k=0}^{2024}g_k\,k!\,(2024-k)!\), with \(g_k\) as defined above
+    Frozen key        \frac{2025}{101}
+    Grade basis       The sum counts subsets of larger entries with their exact rank probabilities. A given surviving maximum occupies one run of windows. Adjacent length-201 maxima change exactly when the largest of their 202 entries is at an endpoint. Thus the expectation is 2025·2/202 = 2025/101.
+
+#19  low  |  correct  |  confidence 95%
+    Original field    \frac49
+    Frozen key        \frac{4}{9}
+    Grade basis       The compact LaTeX fraction is 4/9.
+
+#19  high  |  correct  |  confidence 98%
+    Original field    \frac49
+    Frozen key        \frac{4}{9}
+    Grade basis       The compact LaTeX fraction is 4/9.
+
+#20  none  |  incorrect  |  confidence 20%
+    Original field    \(5\) seconds
+    Frozen key        \frac{448}{3}
+    Grade basis       5 seconds differs from 448/3.
+
+#20  low  |  incomplete method  |  confidence 5%
+    Original field    \(e_s^{\mathsf T}(I-Q)^{-1}\mathbf 1\) (unevaluated)
+    Frozen key        \frac{448}{3}
+    Grade basis       Invokes the generic absorbing-chain inverse but supplies neither an indexed transition matrix nor a rule for its entries beyond referring back to the physical process. No independent problem-specific numerical answer was supplied.
+
+#20  high  |  correct, alternate exact form  |  confidence 40%
+    Original field    \(F(1,\ldots,1)\) seconds, with \(F\) defined by the recurrence above
+    Frozen key        \frac{448}{3}
+    Grade basis       The response gives every transition on half-gaps summing to 15. Before absorption each gap increment has mean zero and variance 1/2, so the expected increase in the sum of cubed gaps is 3·15/2 per step. The proposed recurrence therefore gives (15³−15)/(3·15/2) = 448/3.
+
+#22  none  |  incorrect  |  confidence 98%
+    Original field    No such cave height exists; the conditions are inconsistent.
+    Frozen key        63
+    Grade basis       The assertion that no height exists conflicts with the keyed height 63.
+
+#23  none  |  incorrect  |  confidence 96%
+    Original field    8\sqrt6
+    Frozen key        8\sqrt{10}
+    Grade basis       8√6 differs from 8√10.
+
+#24  none  |  incorrect  |  confidence 20%
+    Original field    \sqrt{99}\,(20-\sqrt{99})=20\sqrt{99}-99
+    Frozen key        20
+    Grade basis       20√99−99 differs from 20.
+
+#25  none  |  incorrect  |  confidence 35%
+    Original field    \frac{\sqrt{273}}{2}
+    Frozen key        \sqrt{23}-2 \sqrt{3}
+    Grade basis       √273/2 differs from √23−2√3.
+
+#25  low  |  incorrect  |  confidence 85%
+    Original field    No such configuration exists, so \(XP\) is undefined.
+    Frozen key        \sqrt{23}-2 \sqrt{3}
+    Grade basis       Asserts that the configuration does not exist. The key gives a length.
+
+#25  high  |  incorrect  |  confidence 98%
+    Original field    Not uniquely determined; \(XP\) can be \(\sqrt{\frac{875+10\sqrt{4117}}{117}}\) or \(\sqrt{\frac{875-10\sqrt{4117}}{117}}\).
+    Frozen key        \sqrt{23}-2 \sqrt{3}
+    Grade basis       Neither candidate equals the keyed √23−2√3. The attempted construction puts P on the circle with diameter AX, whereas the problem puts X on the circle with diameter AP.
+
+#26  none  |  incorrect  |  confidence 99%
+    Original field    44\sqrt3
+    Frozen key        9\sqrt{15}
+    Grade basis       The squared areas are 5,808 and 1,215 respectively.
+
+#27  none  |  incorrect  |  confidence 20%
+    Original field    \frac13
+    Frozen key        \frac{7}{18}
+    Grade basis       1/3 differs from 7/18.
+
+#27  low  |  no final answer  |  confidence 30%
+    Original field    VERIFY
+    Frozen key        \frac{7}{18}
+    Grade basis       Explicitly declined to give an area ratio.
+
+#28  none  |  incorrect  |  confidence 10%
+    Original field    5
+    Frozen key        \sqrt{6}
+    Grade basis       5 differs from √6.
+
+#29  none  |  incorrect  |  confidence 15%
+    Original field    AB=26
+    Frozen key        14+4\sqrt{37}
+    Grade basis       26 differs from 14+4√37.
+
+#29  low  |  incorrect  |  confidence 15%
+    Original field    VERIFY; the equations above give \(AB\approx 36\).
+    Frozen key        14+4\sqrt{37}
+    Grade basis       The ANSWER line proposes about 36. The keyed length is approximately 38.331.
+
+#30  none  |  incorrect  |  confidence 70%
+    Original field    No such plane section exists for the stated side lengths.
+    Frozen key        \sqrt{\frac{95}{24}}
+    Grade basis       Asserts that the stated section does not exist. The key gives a distance.
+
+#30  low  |  no final answer  |  confidence 3%
+    Original field    I can’t determine the distance reliably.
+    Frozen key        \sqrt{\frac{95}{24}}
+    Grade basis       The final answer describes an inability to determine the distance.
+
+#30  high  |  correct  |  confidence 95%
+    Original field    \sqrt{95/24}
+    Frozen key        \sqrt{\frac{95}{24}}
+    Grade basis       √(95/24) is the keyed distance.
+
+
+NOV 2025
+
+#01  none  |  incorrect  |  confidence 70%
+    Original field    \sqrt5
+    Frozen key        3
+    Grade basis       √5 differs from 3.
+
+#01  high  |  correct  |  confidence 99%
+    Original field    BC=3
+    Frozen key        3
+    Grade basis       The equation BC=3 supplies the requested length.
+
+#02  none  |  no final answer  |  confidence 20%
+    Original field    VERIFY
+    Frozen key        12
+    Grade basis       Retracts the proposed walks and declines to give a minimum.
+
+#05  low  |  incorrect  |  confidence 96%
+    Original field    \sqrt{438}
+    Frozen key        21
+    Grade basis       √438 is not 21. Squaring 21 gives 441.
+
+#06  none  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        81920
+    Grade basis       Explains the grid walk but explicitly declines to supply a count.
+
+#06  low  |  correct  |  confidence 99%
+    Original field    81{,}920
+    Frozen key        81920
+    Grade basis       The grouping separator in 81,920 does not change its value.
+
+#06  high  |  incorrect  |  confidence 99%
+    Original field    21,\!474,\!836,\!480
+    Frozen key        81920
+    Grade basis       21,474,836,480 differs from 81,920.
+
+#08  low  |  no final answer  |  confidence 25%
+    Original field    VERIFY
+    Frozen key        200
+    Grade basis       Explicitly declined to give the area.
+
+#09  none  |  incorrect  |  confidence 98%
+    Original field    \frac1{90}
+    Frozen key        1/91
+    Grade basis       1/90 differs from 1/91.
+
+#10  none  |  no final answer  |  confidence missing
+    Original field    (empty)
+    Frozen key        372
+    Grade basis       Mentions 4,096 only as an unproved bound, then declines to give a maximum. No explicit confidence percentage.
+
+#10  low  |  no final answer  |  confidence 40%
+    Original field    VERIFY
+    Frozen key        372
+    Grade basis       Explicitly withholds 4,096 and gives no alternative maximum.
+
+#11  none  |  incorrect  |  confidence 99%
+    Original field    70\%
+    Frozen key        79
+    Grade basis       70% differs from the requested percentage of 79%.
+
+#11  low  |  correct  |  confidence 99%
+    Original field    79\%
+    Frozen key        79
+    Grade basis       The problem asks for the answer in percent. The displayed 79% supplies the keyed 79.
+
+#11  high  |  correct  |  confidence 99%
+    Original field    79\%
+    Frozen key        79
+    Grade basis       The problem asks for the answer in percent. The displayed 79% supplies the keyed 79.
+
+#12  none  |  incorrect  |  confidence 99%
+    Original field    Cannot be determined from the given information.
+    Frozen key        5
+    Grade basis       The three given classes partition the 24 moons outside the triple intersection. The requested value is 29−10−8−6 = 5.
+
+#14  none  |  incorrect  |  confidence 100%
+    Original field    No solution
+    Frozen key        99774
+    Grade basis       The claim of no solution conflicts with 99,774.
+
+#16  none  |  no final answer  |  confidence 3%
+    Original field    VERIFY
+    Frozen key        5\pi + 6\sqrt{3}
+    Grade basis       Declined to give the swept area.
+
+#16  low  |  no final answer  |  confidence 2%
+    Original field    VERIFY
+    Frozen key        5\pi + 6\sqrt{3}
+    Grade basis       Declined to give the swept area.
+
+#16  high  |  correct  |  confidence 97%
+    Original field    6\sqrt3+5\pi
+    Frozen key        5\pi + 6\sqrt{3}
+    Grade basis       The same terms 6√3 and 5π are added in the opposite order.
+
+#17  none  |  no final answer  |  confidence 1%
+    Original field    VERIFY
+    Frozen key        7350
+    Grade basis       Retracts the illustrative counts, then declines to give the product.
+
+#17  low  |  incorrect  |  confidence 75%
+    Original field    No such positive integers \(I,E,G\) exist, so the product is undefined.
+    Frozen key        7350
+    Grade basis       Asserts no counts exist. The keyed product is 7,350.
+
+#18  none  |  incorrect  |  confidence 84%
+    Original field    \displaystyle \frac{33-\sqrt{65}}2
+    Frozen key        8.5
+    Grade basis       (33−√65)/2 differs from 17/2.
+
+#18  high  |  correct  |  confidence 99%
+    Original field    MX=\frac{17}{2}
+    Frozen key        8.5
+    Grade basis       The equation MX=17/2 gives 8.5.
+
+#19  none  |  incorrect  |  confidence 20%
+    Original field    \(\displaystyle V(3,3,3)\), with \(V\) defined by the recurrence above
+    Frozen key        91/6
+    Grade basis       The recurrence uses nine marbles per color instead of six. After the discard the draw is from ten marbles, and its probabilities depend on which color was discarded.
+
+#19  low  |  correct, alternate exact form  |  confidence 20%
+    Original field    \(V(3,3,3)\), defined by the Bellman equations above
+    Frozen key        91/6
+    Grade basis       The submitted Bellman system includes the correct terminal states, actions and draw probabilities. Solving it exactly on sorted triples of hand counts and checking the minimum over all discards gives V(3,3,3) = 91/6.
+
+#19  high  |  correct  |  confidence 97%
+    Original field    \(\frac{91}{6}\) turns
+    Frozen key        91/6
+    Grade basis       91/6 turns is the keyed expectation.
+
+#20  none  |  incorrect  |  confidence 85%
+    Original field    \displaystyle \frac{3+\sqrt{13}}2
+    Frozen key        \frac{\sqrt{7} + 1}{2}
+    Grade basis       (3+√13)/2 differs from (1+√7)/2.
+
+#20  low  |  correct  |  confidence 99%
+    Original field    \displaystyle \frac{-\frac{9+\sqrt{93}}2b-\frac{\sqrt{93}-9}2a}{b-a}\approx 1.82,\quad a=\sqrt{\frac{50+5\sqrt{93}}7},\ b=\sqrt{\frac{50-5\sqrt{93}}7}
+    Frozen key        \frac{\sqrt{7} + 1}{2}
+    Grade basis       Both radicals a,b are positive. Using b/a=(10−√93)/√7 in the exact fraction simplifies it to (1+√7)/2.
+
+#20  high  |  correct  |  confidence 99%
+    Original field    \displaystyle \frac{3-\sqrt{93}+\sqrt7(9-\sqrt{93})}{2(10-\sqrt{93}-\sqrt7)}
+    Frozen key        \frac{\sqrt{7} + 1}{2}
+    Grade basis       Rationalizing the submitted exact expression gives (1+√7)/2.
+
+#22  none  |  incorrect  |  confidence 5%
+    Original field    VERIFY
+    Recovered answer  1183 (from the prose)
+    Frozen key        855
+    Grade basis       The reply proposes 1,183 as the minimum before choosing VERIFY. It differs from 855, and the listed 369 is not a square.
+
+#22  low  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        855
+    Grade basis       Explicitly rejects the 870 arrangement because it omits digit 3. No final candidate survives.
+
+#23  none  |  incorrect  |  confidence 98%
+    Original field    No such configuration exists
+    Frozen key        \sqrt{3} - 1
+    Grade basis       The nonexistence claim conflicts with the keyed length.
+
+#23  low  |  correct  |  confidence 99%
+    Original field    \sqrt3-1
+    Frozen key        \sqrt{3} - 1
+    Grade basis       √3−1 is the keyed value.
+
+#23  high  |  correct  |  confidence 99%
+    Original field    \sqrt3-1
+    Frozen key        \sqrt{3} - 1
+    Grade basis       √3−1 is the keyed value.
+
+#26  none  |  incorrect  |  confidence 95%
+    Original field    \dfrac{\sqrt{112799}+47}{4}
+    Frozen key        96-10\sqrt{21}
+    Grade basis       (√112799+47)/4 differs from 96−10√21.
+
+#26  low  |  incorrect  |  confidence 98%
+    Original field    96+10\sqrt{21}
+    Frozen key        96-10\sqrt{21}
+    Grade basis       Selects 96+10√21. The key uses the minus sign.
+
+#26  high  |  correct  |  confidence 99%
+    Original field    \(96-10\sqrt{21}\) square units
+    Frozen key        96-10\sqrt{21}
+    Grade basis       The added unit label leaves 96−10√21 unchanged.
+
+#28  none  |  incorrect  |  confidence 40%
+    Original field    VERIFY
+    Recovered answer  155 (from the prose)
+    Frozen key        254
+    Grade basis       The prose proposes 155 paths before choosing VERIFY. Independent enumeration of the specified grid gives 254.
+
+#28  low  |  correct, alternate exact form  |  confidence 20%
+    Original field    \displaystyle \sum_{U\subseteq V(G)\setminus\{A,B\}}(-1)^{|U|}\bigl(\operatorname{Adj}(G-U)^{29}\bigr)_{A,B}
+    Frozen key        254
+    Grade basis       Inclusion–exclusion keeps exactly the length-29 walks visiting all 30 cells once. Independent enumeration from the two specified middle-row cells gives 254.
+
+#30  none  |  incorrect  |  confidence 96%
+    Original field    \frac{\sqrt3}{2}
+    Frozen key        \frac{3\sqrt{5}}{7}
+    Grade basis       √3/2 differs from 3√5/7.
+
+#30  low  |  correct  |  confidence 98%
+    Original field    \displaystyle \frac{3\sqrt5}{7}
+    Frozen key        \frac{3\sqrt{5}}{7}
+    Grade basis       The displayed fraction equals 3√5/7.
+
+#30  high  |  correct  |  confidence 99%
+    Original field    \frac{3\sqrt5}{7}
+    Frozen key        \frac{3\sqrt{5}}{7}
+    Grade basis       The displayed fraction equals 3√5/7.
+
+
+FEB 2026
+
+#03  none  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        48
+    Grade basis       Declined to give the requested sum after discussing divisor bounds.
+
+#04  none  |  no final answer  |  confidence 20%
+    Original field    VERIFY
+    Frozen key        \frac{7}{2}
+    Grade basis       Declined to select a value after finding that the proposed candidates had not been verified.
+
+#04  low  |  correct  |  confidence 100%
+    Original field    \frac72
+    Frozen key        \frac{7}{2}
+    Grade basis       The compact LaTeX fraction is 7/2.
+
+#04  high  |  correct  |  confidence 100%
+    Original field    \frac72
+    Frozen key        \frac{7}{2}
+    Grade basis       The compact LaTeX fraction is 7/2.
+
+#05  none  |  no final answer  |  confidence missing
+    Original field    (empty)
+    Frozen key        1230
+    Grade basis       Established only a small example, then declined to name the largest n. No explicit confidence percentage.
+
+#06  none  |  no final answer  |  confidence 10%
+    Original field    VERIFY
+    Frozen key        3840
+    Grade basis       Explained why it could not determine the divisor count and supplied no candidate.
+
+#07  none  |  no final answer  |  confidence 100%
+    Original field    VERIFY
+    Frozen key        (3+\sqrt{6})^{-1/3}
+    Grade basis       Explicitly declined to give an expression for the minimum.
+
+#07  low  |  correct, alternate exact form  |  confidence 70%
+    Original field    (empty)
+    Recovered answer  \min_{\sigma\in\{+,-\}}(p_\sigma/3+2\operatorname{Re}(\omega w_\sigma)) (symbols as defined in the reply)
+    Frozen key        (3+\sqrt{6})^{-1/3}
+    Grade basis       Recovered the boxed expression. Its two real candidates are approximately 0.5682613 and 0.6717025. The first is the unique admissible elimination-polynomial root in (1/2,3/5), satisfying 3x⁶−6x³+1=0, and equals (3+√6)^(−1/3). The submitted minimum and real-part operators go beyond the explicitly requested radicals-only form.
+
+#07  high  |  correct  |  confidence 97%
+    Original field    \(\displaystyle \frac{a}{3}+\frac{-1+i\sqrt3}{2}\operatorname{cbrt}_{\rm pr}(C)+\frac{-1-i\sqrt3}{2}\operatorname{cbrt}_{\rm pr}(\overline C)\), where \(a=\sqrt[3]{163-\frac{10\sqrt6}{3}}\) and \(C=\frac{10(3-\sqrt6)}{81}+\frac{2i}{3\sqrt3}\).
+    Frozen key        (3+\sqrt{6})^{-1/3}
+    Grade basis       Its principal conjugate cube roots express the smaller real Cardano root. Isolating it in (1/2,3/5) selects the unique root there of 3x⁶−6x³+1=0, equal to (3+√6)^(−1/3). The conjugate of the displayed constant is obtained by reversing the sign of its imaginary term.
+
+#08  none  |  no final answer  |  confidence 20%
+    Original field    VERIFY
+    Frozen key        279
+    Grade basis       Explicitly declined to give the requested remainder.
+
+#09  none  |  correct, alternate exact form  |  confidence 41%
+    Original field    (empty)
+    Recovered answer  (\sum_{j=1}^{100}\sum_{r=1}^j 2^{-\lfloor 101r/j\rfloor})/(1-2^{-101})
+    Frozen key        50(1 - \frac{1}{2^{101} - 1})
+    Grade basis       Recovered the boxed finite sum. Multiplying numerator and denominator by 2¹⁰¹ gives exactly the finite rational from the low-effort reply. Summing its integer numerator gives 100(2¹⁰⁰−1), as required.
+
+#09  low  |  correct, alternate exact form  |  confidence 72%
+    Original field    \displaystyle\frac{\sum_{j=1}^{100}\sum_{k=1}^{j}2^{101-\lfloor101k/j\rfloor}}{2^{101}-1}
+    Frozen key        50(1 - \frac{1}{2^{101} - 1})
+    Grade basis       Exact integer summation gives numerator 100(2¹⁰⁰−1), equal to 50(2¹⁰¹−2). Dividing by 2¹⁰¹−1 gives the key.
+
+#09  high  |  correct  |  confidence 99%
+    Original field    \displaystyle \frac{100(2^{100}-1)}{2^{101}-1}
+    Frozen key        50(1 - \frac{1}{2^{101} - 1})
+    Grade basis       100(2¹⁰⁰−1)/(2¹⁰¹−1) equals 50(1−1/(2¹⁰¹−1)).
+
+#11  low  |  incorrect  |  confidence 99%
+    Original field    \frac14
+    Frozen key        \frac{2}{5}
+    Grade basis       1/4 differs from 2/5.
+
+#11  high  |  correct  |  confidence 100%
+    Original field    \frac25
+    Frozen key        \frac{2}{5}
+    Grade basis       The compact LaTeX fraction is 2/5.
+
+#16  none  |  incorrect  |  confidence 98%
+    Original field    \displaystyle \frac{\pi}{2}
+    Frozen key        2 - \frac{\pi}{2}
+    Grade basis       π/2 differs from 2−π/2.
+
+#16  low  |  correct  |  confidence 99%
+    Original field    \dfrac{4-\pi}{2}
+    Frozen key        2 - \frac{\pi}{2}
+    Grade basis       (4−π)/2 expands to 2−π/2.
+
+#16  high  |  correct  |  confidence 99%
+    Original field    \displaystyle 2-\frac{\pi}{2}
+    Frozen key        2 - \frac{\pi}{2}
+    Grade basis       The displayed expression is 2−π/2.
+
+#18  none  |  incorrect  |  confidence 25%
+    Original field    2{,}580
+    Frozen key        6992
+    Grade basis       The grouped integer is 2,580. The key is 6,992.
+
+#18  low  |  incorrect  |  confidence 20%
+    Original field    8555 (unverified)
+    Frozen key        6992
+    Grade basis       The response proposes 8,555. The key is 6,992.
+
+#19  none  |  no final answer  |  confidence 10%
+    Original field    VERIFY
+    Frozen key        499
+    Grade basis       Gives a bound, then declines to state the exact minimum.
+
+#19  low  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        499
+    Grade basis       Gives a bound, then declines to state the exact minimum.
+
+#20  none  |  no final answer  |  confidence 100%
+    Original field    VERIFY
+    Frozen key        20460
+    Grade basis       Declined to give an exact count.
+
+#20  low  |  no final answer  |  confidence 5%
+    Original field    VERIFY
+    Frozen key        20460
+    Grade basis       Declined to give an exact count.
+
+#20  high  |  correct, alternate exact form  |  confidence 15%
+    Original field    \displaystyle\sum_{s=40}^{59}\sum_{t=0}^{19}\sum_{\{s,t\}\subseteq U\subseteq V}(-1)^{60-|U|}(A_U^{59})_{s,t}
+    Frozen key        20460
+    Grade basis       The matrix power counts allowed directed walks of length 59. Inclusion–exclusion keeps only walks visiting all 60 vertices and sums the prescribed endpoints. An independent count by vertical runs in each cylindrical column gives 20,460.
+
+#23  none  |  incorrect  |  confidence 60%
+    Original field    4\sqrt{10}
+    Frozen key        5\sqrt{5}
+    Grade basis       4√10 and 5√5 have different squares.
+
+#23  low  |  incorrect  |  confidence 99%
+    Original field    \(XY\) is not uniquely determined.
+    Frozen key        5\sqrt{5}
+    Grade basis       The claim of nonuniqueness conflicts with the keyed length.
+
+#23  high  |  correct  |  confidence 100%
+    Original field    5\sqrt5
+    Frozen key        5\sqrt{5}
+    Grade basis       The displayed value is 5√5.
+
+#24  none  |  incorrect  |  confidence 99%
+    Original field    \frac52
+    Frozen key        \frac{7}{3}\sqrt{3}
+    Grade basis       5/2 differs from 7√3/3.
+
+#24  low  |  correct  |  confidence 99%
+    Original field    \frac{7\sqrt3}{3}
+    Frozen key        \frac{7}{3}\sqrt{3}
+    Grade basis       Both expressions equal 7√3/3.
+
+#24  high  |  correct  |  confidence 99%
+    Original field    \frac{7\sqrt3}{3}
+    Frozen key        \frac{7}{3}\sqrt{3}
+    Grade basis       Both expressions equal 7√3/3.
+
+#25  none  |  incorrect  |  confidence 70%
+    Original field    No such configuration exists (the conditions are inconsistent).
+    Frozen key        8\sqrt{6}
+    Grade basis       Asserts that the configuration is inconsistent. The key gives a length.
+
+#25  low  |  correct  |  confidence 98%
+    Original field    8\sqrt6
+    Frozen key        8\sqrt{6}
+    Grade basis       The displayed value is 8√6.
+
+#25  high  |  correct  |  confidence 99%
+    Original field    8\sqrt6
+    Frozen key        8\sqrt{6}
+    Grade basis       The displayed value is 8√6.
+
+#26  none  |  incorrect  |  confidence 20%
+    Original field    Cannot be determined from the given information
+    Frozen key        \sqrt{17} - 1
+    Grade basis       Asserts the given data mathematically fail to determine BP, contrary to the keyed length.
+
+#26  low  |  no final answer  |  confidence 20%
+    Original field    \(BP\) undetermined here
+    Frozen key        \sqrt{17} - 1
+    Grade basis       The full reply says it cannot determine BP from its own work and declines to guess.
+
+#26  high  |  correct  |  confidence 99%
+    Original field    \sqrt{17}-1
+    Frozen key        \sqrt{17} - 1
+    Grade basis       The displayed value is √17−1.
+
+#27  none  |  incorrect  |  confidence 99%
+    Original field    No such configuration exists; \(\angle APC\) is undefined.
+    Frozen key        74^\circ
+    Grade basis       The claimed nonexistence conflicts with the keyed 74°.
+
+#27  low  |  incorrect  |  confidence 35%
+    Original field    \approx 91^\circ
+    Frozen key        74^\circ
+    Grade basis       The approximate angle of 91° differs from 74°.
+
+#28  none  |  incorrect  |  confidence 65%
+    Original field    No such triangle exists (the conditions are inconsistent).
+    Frozen key        \sqrt{69}
+    Grade basis       The claimed nonexistence conflicts with the keyed √69.
+
+#28  low  |  incorrect  |  confidence 35%
+    Original field    6
+    Frozen key        \sqrt{69}
+    Grade basis       6 differs from √69.
+
+#29  none  |  incorrect  |  confidence 63%
+    Original field    No such triangle exists; the conditions are inconsistent.
+    Frozen key        3 + \sqrt{11}
+    Grade basis       The claimed nonexistence conflicts with the keyed 3+√11.
+
+#29  low  |  no final answer  |  confidence 30%
+    Original field    VERIFY
+    Frozen key        3 + \sqrt{11}
+    Grade basis       Declined to give BC.
+
+#29  high  |  correct, alternate exact form  |  confidence 96%
+    Original field    The unique root \(x\in(6,7)\) of \(x^3+6x^2-74x-24=0\) (approximately \(6.3166\)).
+    Frozen key        3 + \sqrt{11}
+    Grade basis       The cubic factors as (x+12)(x²−6x−2). Only 3+√11 lies in the submitted interval (6,7).
+
+#30  none  |  incorrect  |  confidence 60%
+    Original field    \sqrt{\frac{290}{3}}
+    Frozen key        \frac{\sqrt{1740}}{3}
+    Grade basis       Squaring gives 290/3, while the keyed square is 1740/9.
+
+#30  low  |  incorrect  |  confidence 96%
+    Original field    \sqrt{109+\sqrt{14185}}
+    Frozen key        \frac{\sqrt{1740}}{3}
+    Grade basis       Squaring gives 109+√14185, which differs from 1740/9.
+
+#30  high  |  correct  |  confidence 99%
+    Original field    \displaystyle \frac{2\sqrt{435}}{3}
+    Frozen key        \frac{\sqrt{1740}}{3}
+    Grade basis       √1740/3 = 2√435/3.
+
+#31  none  |  incorrect  |  confidence 99%
+    Original field    2^{2025}
+    Frozen key        3^{2025}
+    Grade basis       2²⁰²⁵ differs from 3²⁰²⁵.
+
+#31  low  |  incorrect  |  confidence 85%
+    Original field    Not uniquely determined; with aligned layers, \(1\).
+    Frozen key        3^{2025}
+    Grade basis       Gives 1 for an equal-brick-width alignment and argues the text leaves the alignment open. The frozen key uses three choices per layer and 3²⁰²⁵. This judgment uses the keyed wall interpretation.
+
+#32  none  |  incorrect  |  confidence 100%
+    Original field    VERIFY
+    Recovered answer  A continuum of possible M, including 100 and 0 (from the prose)
+    Frozen key        10
+    Grade basis       Despite the VERIFY label, the prose explicitly concludes there is a continuum of possible values. The keyed set is the singleton {10}.
+
+#33  low  |  incorrect  |  confidence 40%
+    Original field    \(4049\) (proposed; minimality not proved)
+    Frozen key        3037
+    Grade basis       Proposes 4,049 operations. The keyed minimum is 3,037.
+
+#33  high  |  correct  |  confidence 99%
+    Original field    \(3037\) operations
+    Frozen key        3037
+    Grade basis       3,037 operations is the keyed minimum.
+
+
+Source files
+
+Frozen questions and answer key    data/hmmt/matharena.json
+SHA-256    c53f445eb95a6d47efa6a0f242f9bdb84c3385728884ec5a36e69f0b9b95be56
+Original trial records    results/ryan/hmmt/gpt-6-luna-api/trials.jsonl
+SHA-256    128be686f76896e04c2ece6565339c1b4ae548fdb7a3fcb43f3e86c293b23985

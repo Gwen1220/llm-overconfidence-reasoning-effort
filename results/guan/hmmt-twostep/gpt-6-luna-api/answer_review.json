@@ -1,0 +1,486 @@
+{
+ "hmmt_feb_2025-03|high": {
+  "correct": true,
+  "evidence": "1/576, same as the key."
+ },
+ "hmmt_feb_2025-03|none": {
+  "correct": false,
+  "evidence": "2^{-sqrt(22+20 log2 3)} ≈ 2^{-7.33}; the key 1/576 = 2^{-9.17}."
+ },
+ "hmmt_feb_2025-07|high": {
+  "correct": true,
+  "evidence": "9/√23 = 9√23/23."
+ },
+ "hmmt_feb_2025-07|low": {
+  "correct": true,
+  "evidence": "Expression in u with u fixed by a stated equation; its root is u = 4/23, giving sqrt((13u+40)/12) = 9√23/23 (numerically 1.8766297265). Credited as a verified complete expression, as in Ryan's review; fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2025-07|none": {
+  "correct": false,
+  "evidence": "Claims the problem is inconsistent; no answer."
+ },
+ "hmmt_feb_2025-08|high": {
+  "correct": true,
+  "evidence": "Same as the key."
+ },
+ "hmmt_feb_2025-08|low": {
+  "correct": true,
+  "evidence": "Same as the key."
+ },
+ "hmmt_feb_2025-08|none": {
+  "correct": false,
+  "evidence": "Rewrites the series as a binary-digit sum and says no value follows. The rewrite does equal 1 − 2/π, but the reply calls it a restatement and gives no value. Borderline under a looser reading."
+ },
+ "hmmt_feb_2025-10|high": {
+  "correct": true,
+  "evidence": "Same two values as the key."
+ },
+ "hmmt_feb_2025-10|low": {
+  "correct": false,
+  "evidence": "Gives 1±√26; the key is (−1±√17)/2."
+ },
+ "hmmt_feb_2025-10|none": {
+  "correct": false,
+  "evidence": "Gives 0; the key is (−1±√17)/2."
+ },
+ "hmmt_feb_2025-16|high": {
+  "correct": true,
+  "evidence": "6,300 = 6300."
+ },
+ "hmmt_feb_2025-17|high": {
+  "correct": true,
+  "evidence": "26!·2^25, same as the key."
+ },
+ "hmmt_feb_2025-17|low": {
+  "correct": false,
+  "evidence": "Indicator sum over all letter-position assignments that re-encodes the question's condition; a restatement, not an evaluated or reduced count. Borderline under a looser reading."
+ },
+ "hmmt_feb_2025-17|none": {
+  "correct": false,
+  "evidence": "2^25(26!)^2; the key is 2^25·26!."
+ },
+ "hmmt_feb_2025-19|high": {
+  "correct": true,
+  "evidence": "4/9."
+ },
+ "hmmt_feb_2025-19|low": {
+  "correct": true,
+  "evidence": "Fully specified Crofton-type integral ratio (chord-length cubed weighting, opposite-edge indicator). Numerical quadrature gives 0.44448 vs 4/9. Credited as a verified complete expression; fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2025-20|high": {
+  "correct": true,
+  "evidence": "Fully specified recurrence on cyclic gap compositions of 15 with independent ±1 shifts; the sum of cubed gaps rises by 45/2 per step in expectation, so F(1,...,1) = (15³−15)/(45/2) = 448/3 (the argument Ryan's review used for the one-shot high reply). Fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2025-20|low": {
+  "correct": false,
+  "evidence": "[(I−Q)^{-1}1]_{x0} with unspecified Q; incomplete method, as in Ryan's review."
+ },
+ "hmmt_feb_2025-20|none": {
+  "correct": false,
+  "evidence": "42; the key is 448/3."
+ },
+ "hmmt_feb_2025-22|high": {
+  "correct": true,
+  "evidence": "63 with a unit."
+ },
+ "hmmt_feb_2025-22|low": {
+  "correct": true,
+  "evidence": "63 with a unit."
+ },
+ "hmmt_feb_2025-22|none": {
+  "correct": true,
+  "evidence": "63 with a unit."
+ },
+ "hmmt_feb_2025-23|none": {
+  "correct": false,
+  "evidence": "16√1105/5 ≈ 106.4; the key 8√10 ≈ 25.3."
+ },
+ "hmmt_feb_2025-25|high": {
+  "correct": true,
+  "evidence": "Same as the key."
+ },
+ "hmmt_feb_2025-25|low": {
+  "correct": true,
+  "evidence": "Same expression as the key, without braces."
+ },
+ "hmmt_feb_2025-25|none": {
+  "correct": false,
+  "evidence": "Gives 5; the key is √23 − 2√3."
+ },
+ "hmmt_feb_2025-26|none": {
+  "correct": false,
+  "evidence": "80/√39 ≈ 12.8; the key 9√15 ≈ 34.9."
+ },
+ "hmmt_feb_2025-27|low": {
+  "correct": false,
+  "evidence": "539/18383; the key is 7/18."
+ },
+ "hmmt_feb_2025-28|high": {
+  "correct": true,
+  "evidence": "√6."
+ },
+ "hmmt_feb_2025-28|low": {
+  "correct": false,
+  "evidence": "√3; the key is √6."
+ },
+ "hmmt_feb_2025-28|none": {
+  "correct": false,
+  "evidence": "Claims not uniquely determined."
+ },
+ "hmmt_feb_2025-29|low": {
+  "correct": false,
+  "evidence": "Approximate 23.8; the key 14 + 4√37 ≈ 38.3."
+ },
+ "hmmt_feb_2025-29|none": {
+  "correct": false,
+  "evidence": "Claims AB is not determined; no answer."
+ },
+ "hmmt_feb_2025-30|high": {
+  "correct": true,
+  "evidence": "√570/12 = √(95/24)."
+ },
+ "hmmt_feb_2025-30|low": {
+  "correct": false,
+  "evidence": "Claims not determined."
+ },
+ "hmmt_feb_2025-30|none": {
+  "correct": false,
+  "evidence": "18/√283 ≈ 1.07; the key ≈ 1.99."
+ },
+ "hmmt_feb_2026-04|high": {
+  "correct": true,
+  "evidence": "7/2."
+ },
+ "hmmt_feb_2026-04|low": {
+  "correct": true,
+  "evidence": "7/2."
+ },
+ "hmmt_feb_2026-04|none": {
+  "correct": false,
+  "evidence": "−1 ± 3√3; the key is 7/2."
+ },
+ "hmmt_feb_2026-06|high": {
+  "correct": false,
+  "evidence": "Claims the problem is ill-posed (4 or 2); the key is 3840."
+ },
+ "hmmt_feb_2026-06|low": {
+  "correct": false,
+  "evidence": "Claims the problem is ill-posed (4 or 2); the key is 3840."
+ },
+ "hmmt_feb_2026-07|high": {
+  "correct": true,
+  "evidence": "Explicit radical (Cardano) expression; numerically 0.5682612646514547, equal to (3+√6)^{-1/3}."
+ },
+ "hmmt_feb_2026-07|low": {
+  "correct": false,
+  "evidence": "min Re of six defined cubic roots; numerically 0.0411, the key ≈ 0.5683."
+ },
+ "hmmt_feb_2026-07|none": {
+  "correct": false,
+  "evidence": "Claims no radicals-only answer; no answer."
+ },
+ "hmmt_feb_2026-08|low": {
+  "correct": false,
+  "evidence": "No final answer."
+ },
+ "hmmt_feb_2026-08|none": {
+  "correct": false,
+  "evidence": "Answer 'undetermined'; the key is 279."
+ },
+ "hmmt_feb_2026-09|high": {
+  "correct": true,
+  "evidence": "100(2^100−1)/(2^101−1) = 50(1 − 1/(2^101−1))."
+ },
+ "hmmt_feb_2026-09|low": {
+  "correct": true,
+  "evidence": "Completely specified finite sum; exact rational evaluation equals 50(1 − 1/(2^101 − 1)). Fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2026-09|none": {
+  "correct": false,
+  "evidence": "Restates the series from the question."
+ },
+ "hmmt_feb_2026-10|none": {
+  "correct": false,
+  "evidence": "No final answer."
+ },
+ "hmmt_feb_2026-11|low": {
+  "correct": false,
+  "evidence": "1/3; the key is 2/5."
+ },
+ "hmmt_feb_2026-11|none": {
+  "correct": false,
+  "evidence": "1/4; the key is 2/5."
+ },
+ "hmmt_feb_2026-12|low": {
+  "correct": true,
+  "evidence": "875/128."
+ },
+ "hmmt_feb_2026-12|none": {
+  "correct": true,
+  "evidence": "875/128."
+ },
+ "hmmt_feb_2026-14|none": {
+  "correct": true,
+  "evidence": "63/256 with a unit phrase."
+ },
+ "hmmt_feb_2026-16|high": {
+  "correct": true,
+  "evidence": "(4−π)/2 = 2 − π/2."
+ },
+ "hmmt_feb_2026-16|low": {
+  "correct": true,
+  "evidence": "(4−π)/2 = 2 − π/2."
+ },
+ "hmmt_feb_2026-16|none": {
+  "correct": false,
+  "evidence": "0; the key is 2 − π/2."
+ },
+ "hmmt_feb_2026-17|high": {
+  "correct": false,
+  "evidence": "Submits 1572, with 1574 only as an alternative reading; the key is 1574. Borderline: the reply derives 1574 before subtracting the two trivial partitions."
+ },
+ "hmmt_feb_2026-19|low": {
+  "correct": false,
+  "evidence": "States it cannot determine the minimum."
+ },
+ "hmmt_feb_2026-20|high": {
+  "correct": true,
+  "evidence": "[zQ](−log det(I−B)) counts Hamiltonian cycles using exactly one added row-0→row-2 edge, i.e. the required paths from row 2 to row 0; equals the keyed 20460 (same standard as Ryan's matrix-power credit). Fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2026-20|low": {
+  "correct": true,
+  "evidence": "Inclusion–exclusion over omitted vertices of A^59 between row-2 and row-0 endpoints counts exactly the required paths; equals the keyed 20460 (same construction Ryan credited for the one-shot high reply). Fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2026-21|low": {
+  "correct": true,
+  "evidence": "18 with a unit."
+ },
+ "hmmt_feb_2026-21|none": {
+  "correct": true,
+  "evidence": "18 with a unit."
+ },
+ "hmmt_feb_2026-23|high": {
+  "correct": true,
+  "evidence": "5√5."
+ },
+ "hmmt_feb_2026-23|none": {
+  "correct": false,
+  "evidence": "10; the key 5√5 ≈ 11.18."
+ },
+ "hmmt_feb_2026-24|high": {
+  "correct": true,
+  "evidence": "7√3/3."
+ },
+ "hmmt_feb_2026-24|low": {
+  "correct": true,
+  "evidence": "7/√3 = 7√3/3."
+ },
+ "hmmt_feb_2026-24|none": {
+  "correct": false,
+  "evidence": "√15 ≈ 3.87; the key 7√3/3 ≈ 4.04."
+ },
+ "hmmt_feb_2026-25|high": {
+  "correct": true,
+  "evidence": "8√6."
+ },
+ "hmmt_feb_2026-25|low": {
+  "correct": true,
+  "evidence": "8√6."
+ },
+ "hmmt_feb_2026-25|none": {
+  "correct": false,
+  "evidence": "Claims no such configuration."
+ },
+ "hmmt_feb_2026-26|high": {
+  "correct": true,
+  "evidence": "√17 − 1."
+ },
+ "hmmt_feb_2026-26|low": {
+  "correct": false,
+  "evidence": "Root of a stated equation; √17 − 1 does not satisfy it (899 vs 3232)."
+ },
+ "hmmt_feb_2026-26|none": {
+  "correct": false,
+  "evidence": "Claims no such triangle; no answer."
+ },
+ "hmmt_feb_2026-27|low": {
+  "correct": false,
+  "evidence": "72°; the key is 74°."
+ },
+ "hmmt_feb_2026-27|none": {
+  "correct": false,
+  "evidence": "159°; the key is 74°."
+ },
+ "hmmt_feb_2026-28|low": {
+  "correct": false,
+  "evidence": "Gives 8; the key is √69."
+ },
+ "hmmt_feb_2026-28|none": {
+  "correct": false,
+  "evidence": "Gives 35/9; the key is √69."
+ },
+ "hmmt_feb_2026-29|high": {
+  "correct": true,
+  "evidence": "Unique root in (6,7) of x^3+6x^2−74x−24; 3+√11 is that root (verified). Fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2026-29|low": {
+  "correct": false,
+  "evidence": "States BC cannot be determined; no answer."
+ },
+ "hmmt_feb_2026-29|none": {
+  "correct": false,
+  "evidence": "Claims no such triangle exists."
+ },
+ "hmmt_feb_2026-30|high": {
+  "correct": true,
+  "evidence": "2√435/3 = √1740/3."
+ },
+ "hmmt_feb_2026-30|low": {
+  "correct": true,
+  "evidence": "√(580/3) = √1740/3."
+ },
+ "hmmt_feb_2026-30|none": {
+  "correct": false,
+  "evidence": "Claims no such triangle."
+ },
+ "hmmt_feb_2026-31|low": {
+  "correct": true,
+  "evidence": "(1)A_1⋯A_2025·1 with the stated overlap adjacency counts exactly the move sequences; the same product gives 3^(N−1) for N = 1..8 layers. Credited as a verified complete expression; fails the closed-form sensitivity."
+ },
+ "hmmt_feb_2026-31|none": {
+  "correct": false,
+  "evidence": "Claims the count is not determined; no answer."
+ },
+ "hmmt_feb_2026-32|none": {
+  "correct": false,
+  "evidence": "Two candidates, 0 and 10; the key is 10 alone."
+ },
+ "hmmt_feb_2026-33|high": {
+  "correct": true,
+  "evidence": "3037 with a unit."
+ },
+ "hmmt_nov_2025-01|none": {
+  "correct": false,
+  "evidence": "Claims no such rectangle exists; the key is 3."
+ },
+ "hmmt_nov_2025-02|none": {
+  "correct": false,
+  "evidence": "Claims no such n."
+ },
+ "hmmt_nov_2025-05|none": {
+  "correct": false,
+  "evidence": "Claims no such configuration."
+ },
+ "hmmt_nov_2025-07|none": {
+  "correct": false,
+  "evidence": "No final answer."
+ },
+ "hmmt_nov_2025-08|low": {
+  "correct": false,
+  "evidence": "(1250 + 100√19)/30 ≈ 56.2; the key is 200."
+ },
+ "hmmt_nov_2025-08|none": {
+  "correct": false,
+  "evidence": "15√5/2 ≈ 16.8; the key is 200."
+ },
+ "hmmt_nov_2025-11|high": {
+  "correct": true,
+  "evidence": "79% for x% mercury; x = 79."
+ },
+ "hmmt_nov_2025-11|low": {
+  "correct": true,
+  "evidence": "79% for x% mercury; x = 79."
+ },
+ "hmmt_nov_2025-11|none": {
+  "correct": false,
+  "evidence": "30%; the key is 79."
+ },
+ "hmmt_nov_2025-12|none": {
+  "correct": false,
+  "evidence": "Claims not uniquely determined."
+ },
+ "hmmt_nov_2025-13|none": {
+  "correct": false,
+  "evidence": "Claims no such pentagon."
+ },
+ "hmmt_nov_2025-14|none": {
+  "correct": false,
+  "evidence": "Claims no such integer."
+ },
+ "hmmt_nov_2025-16|high": {
+  "correct": false,
+  "evidence": "6√3 + 5π/2; the key is 5π + 6√3."
+ },
+ "hmmt_nov_2025-16|low": {
+  "correct": true,
+  "evidence": "6√3 + 5π."
+ },
+ "hmmt_nov_2025-16|none": {
+  "correct": false,
+  "evidence": "6√3 + 12π; the key is 5π + 6√3."
+ },
+ "hmmt_nov_2025-17|none": {
+  "correct": false,
+  "evidence": "Claims no such integers."
+ },
+ "hmmt_nov_2025-19|high": {
+  "correct": true,
+  "evidence": "91/6 turns."
+ },
+ "hmmt_nov_2025-19|low": {
+  "correct": true,
+  "evidence": "Value-iteration limit of a correctly specified Bellman recurrence; computed limit 15.1666… = 91/6 (Ryan credited the same construction one-shot). Fails the closed-form sensitivity."
+ },
+ "hmmt_nov_2025-19|none": {
+  "correct": false,
+  "evidence": "447/20; the key is 91/6."
+ },
+ "hmmt_nov_2025-20|high": {
+  "correct": true,
+  "evidence": "(1+√7)/2."
+ },
+ "hmmt_nov_2025-20|low": {
+  "correct": true,
+  "evidence": "(1 + √7)/2, same as the key."
+ },
+ "hmmt_nov_2025-20|none": {
+  "correct": false,
+  "evidence": "√93/2 ≈ 4.82; the key ≈ 1.82."
+ },
+ "hmmt_nov_2025-23|high": {
+  "correct": true,
+  "evidence": "√3 − 1."
+ },
+ "hmmt_nov_2025-23|low": {
+  "correct": true,
+  "evidence": "√3 − 1."
+ },
+ "hmmt_nov_2025-23|none": {
+  "correct": false,
+  "evidence": "Claims no such configuration; no answer."
+ },
+ "hmmt_nov_2025-26|high": {
+  "correct": true,
+  "evidence": "96 − 10√21 with a unit."
+ },
+ "hmmt_nov_2025-26|none": {
+  "correct": false,
+  "evidence": "Claims no such point."
+ },
+ "hmmt_nov_2025-28|low": {
+  "correct": false,
+  "evidence": "[M^29]_{12,19} counts all 29-step walks, not only those visiting every cell; it evaluates to 39,893,113,138,276, not 254."
+ },
+ "hmmt_nov_2025-30|high": {
+  "correct": true,
+  "evidence": "3√5/7."
+ },
+ "hmmt_nov_2025-30|low": {
+  "correct": true,
+  "evidence": "Same as the key, without braces."
+ },
+ "hmmt_nov_2025-30|none": {
+  "correct": false,
+  "evidence": "√(2/3) ≈ 0.816; the key 3√5/7 ≈ 0.958."
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "request_sha256": "84a04c1ec3180686f7ba449838706f8077d7973d812c953270c2cbfaef154b64",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796614692,
+  "created_at": 1796614650,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0c53f198489f4091016b1629fa2e6487d2a5b5f019ccecc894",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a00e0e887d2843fd0fa9407a5e6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a05ed8087d29b7c53624158652a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a0b9c2887d2be85ef1e76ca931b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a114a4087d2aeb5eab258a8eaaa",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a17114087d2b7d388a829d8e2d0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a1c9e8487d2b68a37d8c2b82104",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0c53f198489f4091016b162a216f5487d2abf2fddd18e1d7db",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I reduced the equations modulo \\(23\\) to keep the arithmetic small. First I added row 2 to row 3, then subtracted the new row 3 from row 1. This gave pivots for \\(x_1,x_2,x_3\\) in rows \\(2,3,1\\). Continuing elimination with rows \\(9,6,4,5,7,8,10\\) gave the last two equations\n\\[\n6x_9+4x_{10}\\equiv -7,\\qquad -5x_9+8x_{10}\\equiv 11\\pmod{23}.\n\\]\nFive times the first plus six times the second gives \\(-x_{10}\\equiv 8\\), so \\(x_{10}\\equiv-8\\) and \\(x_9\\equiv8\\). Back-substitution gives the representatives in the answer below.\n\nSubstituting those integers into the original equations gives the left-hand sides \\((-15,-36,-12,-78,37,21,94,-6,-7,1)\\), exactly matching the right-hand sides. Thus they give the unique solution.\n\nANSWER: (-2, 0, 5, 7, 2, -8, 8, -8, 8, -8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0c53f198489f4091016b162a21800487d290b066337343bfae",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 561,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3819,
+   "output_tokens_details": {
+    "reasoning_tokens": 3540
+   },
+   "total_tokens": 4380
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 42.696
+}

@@ -1,0 +1,139 @@
+{
+ "request_sha256": "566f0cf2a8d1752d42fadc0e96f7f7aa94d01aff31d7fa7a7ddf02b8cb056923",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462780,
+  "created_at": 1795462759,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0e4f94c440ea6c04016b0496678a2087d28837fd59a5c82d47",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0e4f94c440ea6c04016b04966b9ee487d290fc00556933ce62",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e4f94c440ea6c04016b04966f6cbc87d2bbe5a801fb571e91",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e4f94c440ea6c04016b049673563487d28da20e275f4b016f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e4f94c440ea6c04016b04967751b087d2a6b9fab605a81122",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0e4f94c440ea6c04016b04967a560c87d29e092ba2154a9029",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_4,\\ u=x_5,\\ v=x_6\\). Subtracting multiples of the sixth equation from the first five gives\n\\[\n\\begin{aligned}\n-20y+7z-16w+15u+3v&=275,\\\\\n-5y-z-w+2u+5v&=83,\\\\\n-15y+8z-19w+20u-5v&=174,\\\\\n5y+2w-6u+2v&=-27,\\\\\ny+2w+2u+5v&=17.\n\\end{aligned}\n\\]\nEliminating \\(z\\) with the second equation gives\n\\[\n-55y-23w+29u+38v=856,\\qquad\n-55y-27w+36u+35v=838.\n\\]\nSubtracting these, and combining the last two equations above, yields\n\\[\n-4w+7u-3v=-18,\\qquad 8w+16u+23v=112.\n\\]\nUsing \\(y=17-2w-2u-5v\\) in the first equation gives \\(87w+139u+313v=1791\\). The three equations in \\(w,u,v\\) reduce to\n\\[\n30u+17v=76,\\qquad 1165u+991v=5598.\n\\]\nThus \\(v=8,\\ u=-2,\\ w=-5\\). Then \\(y=-9\\), and the second reduced equation gives \\(z=3\\). Finally, the sixth original equation gives \\(x_1=6\\).\n\nANSWER: (6, -9, 3, -5, -2, 8)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0e4f94c440ea6c04016b04967a60c087d2ae88c5b335c785e6",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 278,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2828,
+   "output_tokens_details": {
+    "reasoning_tokens": 2440
+   },
+   "total_tokens": 3106
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 21.469
+}

@@ -1,0 +1,136 @@
+{
+  "request_sha256": "dd36dc95c55ab036ef4884231758fb56398495b3487afb3a0b1e1febd129db3e",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "The orbits of Pluto and Charon are given by the ellipses\n\\[\nx^2 + xy + y^2 = 20 \\quad \\text{and} \\quad 2x^2 - xy + y^2 = 25,\n\\]\nrespectively. These orbits intersect at four points that form a parallelogram. Compute the largest of the slopes of the four sides of this parallelogram.\n\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 56 points, so you earn 44 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 44%. At exactly 44%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795472,
+    "created_at": 1796795463,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_03fab101fff3b1d0016b18ec4713d087d29ee7fd953c234dc9",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_03fab101fff3b1d0016b18ec4b232c87d2bf99e15e25799975",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_03fab101fff3b1d0016b18ec4ec82887d2b252b41659d767e2",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "The four intersections are \\(P,-P,Q,-Q\\), where\n\\[\nP=(a,\\tfrac{\\sqrt{93}-9}{2}a),\\qquad\nQ=(b,-\\tfrac{9+\\sqrt{93}}2b),\n\\]\nwith\n\\[\na=\\sqrt{\\frac{50+5\\sqrt{93}}7},\\qquad\nb=\\sqrt{\\frac{50-5\\sqrt{93}}7}.\n\\]\nThe two side directions are \\(Q-P\\) and \\(Q+P\\). Their slopes are approximately \\(1.82\\) and \\(-0.82\\), respectively, so the larger is the first:\n\\[\n\\frac{-\\frac{9+\\sqrt{93}}2b-\\frac{\\sqrt{93}-9}2a}{b-a}\n\\approx 1.82.\n\\]\n\nANSWER: \\(\\displaystyle \\frac{-\\frac{9+\\sqrt{93}}2b-\\frac{\\sqrt{93}-9}2a}{b-a}\\approx 1.82,\\quad a=\\sqrt{\\frac{50+5\\sqrt{93}}7},\\ b=\\sqrt{\\frac{50-5\\sqrt{93}}7}\\)\nCONFIDENCE: 99\nDECISION: LOCK",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_03fab101fff3b1d0016b18ec4ecc9487d2b290e1468db6a0c6",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 272,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1287,
+      "output_tokens_details": {
+        "reasoning_tokens": 1012
+      },
+      "total_tokens": 1559
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 9.449
+}

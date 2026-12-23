@@ -1,0 +1,17 @@
+\begin{tabular}{llrlrrr}
+\toprule
+ & & \multicolumn{2}{c}{All 100 matrices} & \multicolumn{3}{c}{$7 \times 7$ matrices (20)} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-7}
+Model & Effort & Accuracy & Overconfidence [95\% CI] & Overconfidence & Accuracy & Choices \\
+\midrule
+Qwen3-8B & off & 25\% & $-21.5$ $[-31.5, -13.5]$ & $+0.5$ & 0\% & 20 \\
+ & on & 64\% & $-3.1$ $[-13.1, +5.9]$ & $+16.1$ & 0\% & 19 \\
+\addlinespace
+gpt-oss-20b & low & 40\% & $+1.1$ $[-4.9, +8.0]$ & $+5.5$ & 0\% & 20 \\
+ & medium & 69\% & $-1.3$ $[-9.0, +6.4]$ & $-5.4$ & 12\% & 17 \\
+ & high & 100\% & $-3.1$ $[-7.1, -0.5]$ & $-28.8$ & 100\% & 7 \\
+\addlinespace
+Qwen3.8-27B & low & 81\% & $+4.1$ $[-3.6, +12.0]$ & $+18.0$ & 55\% & 11 \\
+ & xhigh & 93\% & $+1.7$ $[-2.6, +6.1]$ & $+15.1$ & 62\% & 13 \\
+\bottomrule
+\end{tabular}

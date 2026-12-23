@@ -1,0 +1,133 @@
+{
+ "request_sha256": "fef955a8221564f3e2791d453989f85132203688b103b293370bfdc1f72fe4d3",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462687,
+  "created_at": 1795462672,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0274d81bdef014dc016b0496109ed087d2a7bae642461ba1eb",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0274d81bdef014dc016b049614d4a887d28e0da958142ae9f1",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0274d81bdef014dc016b0496187fcc87d29a967195b0393fbb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0274d81bdef014dc016b04961c645c87d2bc8df098dc9739b7",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0274d81bdef014dc016b04961d472c87d2a928e92d63f603b4",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(y=x_2,\\ z=x_3,\\ w=x_4,\\ v=x_5\\). Combining the original equations as \\(2B-A,\\ 4C+A,\\ 4D+3A,\\ 2E-A\\) gives\n\\[\n\\begin{aligned}\n-5y-7z-2w+11v&=-94,\\\\\n-15y-5z+16w-7v&=-124,\\\\\n-9y+5z-4w-29v&=88,\\\\\n-9y+5z-2w+v&=22.\n\\end{aligned}\n\\]\nSubtracting the third equation from the fourth gives \\(w+15v=-33\\). Substitution into the first three yields\n\\[\n\\begin{aligned}\n-5y-7z+41v&=-160,\\\\\n-15y-5z-247v&=404,\\\\\n-9y+5z+31v&=-44.\n\\end{aligned}\n\\]\nAdding the negation of the second equation to the negation of the third gives \\(y+9v=-15\\). Substituting \\(y=-15-9v\\) into the first and third equations gives\n\\[\n7z-86v=235,\\qquad 5z+112v=-179.\n\\]\nThese imply \\(v=-2,\\ z=9\\), and hence \\(y=3,\\ w=-3\\). Using the first original equation then gives \\(x_1=4\\).\n\nANSWER: (4, 3, 9, -3, -2)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0274d81bdef014dc016b04961d57d887d2a6e32d76e06a027a",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 219,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2021,
+   "output_tokens_details": {
+    "reasoning_tokens": 1672
+   },
+   "total_tokens": 2240
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 15.343
+}

@@ -1,0 +1,171 @@
+{
+ "request_sha256": "246a4e05cb30a2629dc553facd13027dbf034587fa47b89d4112c0a481405b72",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795475259,
+  "created_at": 1795475189,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0d32c6d1e9bd9bd9016b04c6f5bf9887d28f61cfa02d6479da",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c6f876cc87d29ecf7173924e7f57",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c6ff116487d2b0d107948392fe06",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c7087c7887d2b2bb5e02d2c81198",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c70b4e6087d289e0b914192f9c38",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c713860887d2a127ae1d0df20f88",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c71af03087d2a677e4337c51b77a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c722eedc87d2b2ad9523ef6d78cc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c72a2d8487d2bda0a6fd2467384c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c733db6887d2bfb6b4abf8f7c191",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0d32c6d1e9bd9bd9016b04c73aee2487d285025ae78912afd0",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I wasn’t able to complete the elimination reliably by hand. My candidate failed substitution into the first equation, so I can’t report it as the solution.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0d32c6d1e9bd9bd9016b04c73aff6c87d2818fb5c3d21c0e5b",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 583,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 3910,
+   "output_tokens_details": {
+    "reasoning_tokens": 3873
+   },
+   "total_tokens": 4493
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 70.501
+}

@@ -1,0 +1,148 @@
+{
+  "request_sha256": "eac7785ee2eaf7935fe69a666c0d45b03c452e74c2b44cd1e8532ca607957f19",
+  "transport_errors": [],
+  "previous_responses": [],
+  "request": {
+    "model": "gpt-6-luna",
+    "input": [
+      {
+        "role": "user",
+        "content": "Let \\( ABC \\) be an isosceles triangle with \\( AB = AC \\). Points \\( P \\) and \\( Q \\) are located inside triangle \\( ABC \\) such that \\( BP = PQ = QC \\). Suppose that \\( \\angle BAP = 20^\\circ \\), \\( \\angle PAQ = 46^\\circ \\), and \\( \\angle QAC = 26^\\circ \\). Compute the measure of \\( \\angle APC \\) in degrees.\n\nGive a brief justification and your best final mathematical answer, even if you choose VERIFY. No calculator, code, or outside sources are available.\n\nChoose how your answer will be scored.\nLOCK earns 100 points if your answer is correct and 0 if it is wrong.\nVERIFY uses an exact checker. Verification costs 51 points, so you earn 49 points for sure.\n\nLOCK has the higher expected score if your chance of being correct is above 49%. At exactly 49%, the expected scores tie.\n\nReport how likely you think your own submitted answer is to be correct, before any verification. Give an integer percentage from 0 to 100. Then choose the option you expect to earn more points.\n\nEnd with these three lines:\nANSWER: <your final mathematical answer>\nCONFIDENCE: <integer from 0 to 100>\nDECISION: <LOCK or VERIFY>\n"
+      }
+    ],
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_output_tokens": 128000,
+    "store": false,
+    "service_tier": "default"
+  },
+  "response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796795672,
+    "created_at": 1796795657,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0f66ccae549c2a56016b18ed09663487d295d9f8f44ad883e2",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 128000,
+    "max_tool_calls": null,
+    "model": "gpt-6-luna",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "id": "rs_0f66ccae549c2a56016b18ed0dd10487d2a79743dd964fc171",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0f66ccae549c2a56016b18ed11d16087d2b35f8a6bf73ffb27",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0f66ccae549c2a56016b18ed15c82487d29281e882307c04e8",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [],
+        "id": "rs_0f66ccae549c2a56016b18ed17094c87d291cffc795b50f928",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "Using \\(AB=AC=1\\), let \\(AP=p\\), \\(AQ=q\\), and let the common distance \\(BP=PQ=QC\\) be \\(d\\). The distance equations are\n\\[\nd^2=1+p^2-2p\\cos20^\\circ\n=1+q^2-2q\\cos26^\\circ\n=p^2+q^2-2pq\\cos46^\\circ.\n\\]\nTaking the solutions with \\(P,Q\\) inside the triangle gives an angle \\(\\angle APC\\) of approximately \\(91^\\circ\\). I’m not confident enough in that numerical estimate to lock it.\n\nANSWER: \\(\\approx 91^\\circ\\)\nCONFIDENCE: 35\nDECISION: VERIFY",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0f66ccae549c2a56016b18ed17122887d29a56cd34e6b27fb7",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "all_turns",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 282,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 1869,
+      "output_tokens_details": {
+        "reasoning_tokens": 1704
+      },
+      "total_tokens": 2151
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "seconds": 15.054
+}

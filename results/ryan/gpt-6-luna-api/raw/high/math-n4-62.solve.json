@@ -1,0 +1,121 @@
+{
+ "request_sha256": "504a37fab01d42ce9ec0bd7040afe5d54068ea7a5b35b12e6e68222017338cac",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462597,
+  "created_at": 1795462590,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0432bd1b7c82d7b4016b0495beb64087d2a46f930100214213",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0432bd1b7c82d7b4016b0495c2c7ac87d2933a88bd88178476",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0432bd1b7c82d7b4016b0495c3810887d2826a98344f6f2ed6",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(a=x_1,\\ b=x_2,\\ c=x_3,\\ d=x_4\\). From the second equation,\n\\[\nb=-7-4a-4c-d.\n\\]\nSubstitute into the first and third equations, and use the fourth. This gives\n\\[\n7a+8c+3d=-18,\\quad 9a+16c+7d=-22,\\quad -3a+5c+3d=8.\n\\]\nSubtract the third equation from the first, and subtract seven times the third from three times the second:\n\\[\n10a+3c=-26,\\qquad 48a+13c=-122.\n\\]\nEliminating \\(c\\) gives \\(a=-2\\), then \\(c=-2\\). The third equation gives \\(d=4\\), and \\(b=-7-4a-4c-d=5\\).\n\nANSWER: (-2, 5, -2, 4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0432bd1b7c82d7b4016b0495c38c3087d2b9ae80413ba13f5b",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 804,
+   "output_tokens_details": {
+    "reasoning_tokens": 593
+   },
+   "total_tokens": 967
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 6.652
+}

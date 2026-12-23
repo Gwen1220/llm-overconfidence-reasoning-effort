@@ -1,0 +1,135 @@
+{
+ "request_sha256": "1fb4f7280f099f25fee0af61836ac86949adc083b0552d479ef3c0f275ca9ba6",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795475197,
+  "created_at": 1795475153,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0b0c8c8d3350f35f016b04c6d15d7087d2b4e990796243d1c7",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0b0c8c8d3350f35f016b04c6de1b7087d2b081ee3bbf9645f8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0b0c8c8d3350f35f016b04c6e949e087d292c0355b6f46700d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0b0c8c8d3350f35f016b04c6f3dbd487d2a9c6c746e9c6af53",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0b0c8c8d3350f35f016b04c6fa49c887d2808de4d0fe50855e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I reduced the augmented matrix modulo \\(11\\), using row operations with nonzero pivots. Back-substitution gave the residue vector \\((7,1,6,10,7,5,9,3,0,7)\\).\n\nTo recover an integer solution, I took the representatives nearest zero. Their first two left-hand sides were \\(24\\) and \\(-40\\), rather than \\(-64\\) and \\(26\\). Adding \\(11\\) to \\(x_3\\) and subtracting \\(11\\) from \\(x_8\\) changes those two values by \\(-88\\) and \\(66\\), respectively. Substituting the resulting tuple into all ten equations gives the stated right-hand sides, so by uniqueness it is the solution.\n\nANSWER: (-4, 1, 6, -1, -4, 5, -2, -8, 0, -4)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0b0c8c8d3350f35f016b04c6fa49c487d2981db93012c2ba59",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 598,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2018,
+   "output_tokens_details": {
+    "reasoning_tokens": 1821
+   },
+   "total_tokens": 2616
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 44.07
+}

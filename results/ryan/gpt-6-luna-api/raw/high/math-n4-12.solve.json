@@ -1,0 +1,115 @@
+{
+ "request_sha256": "98c158dc1053de6c243ba33e00282cdcc952c199cdedf158e3e8c96a76a3b6cd",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795459548,
+  "created_at": 1795459543,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_09bd689c1922e089016b0489d7a40487d2bbeade8c87849f06",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_09bd689c1922e089016b0489dbb9a887d29616f9804bdda52c",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the fourth equation, \\(x_2=2x_1-4x_4-28\\). Substituting into the first gives \\(x_3=2x_4+8\\). Substituting both into the second and third gives\n\\[\n7x_1-23x_4=140,\\qquad 13x_1-14x_4=59.\n\\]\nEliminating \\(x_1\\) yields \\(x_4=-7\\), and then \\(x_1=-3\\). Thus \\(x_3=-6\\) and \\(x_2=-6\\).\n\nANSWER: (-3, -6, -6, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_09bd689c1922e089016b0489dbc48087d282045b574787d571",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 170,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 634,
+   "output_tokens_details": {
+    "reasoning_tokens": 483
+   },
+   "total_tokens": 804
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 5.413
+}

@@ -1,0 +1,183 @@
+{
+ "request_sha256": "1b03f0983a4a94c62f98159d9df40163cf812da04aef6fd0d2abee500b2e96e7",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796594795,
+  "created_at": 1796594739,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0939f3507f7a581e016b15dc32e84c87d2b70aa8981cb50a49",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc35827887d291194e743828c08b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc396fbc87d2a7c0061f7ff2d971",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc3f366087d2ba8f0e09eac5ac02",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc4145e887d2a96d6cffc3e0ea4a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc46498c87d2ab3501173f1b1ebe",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc4ccbc887d287c424c4bbf07668",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc52466887d29833136c09950d72",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc582d9087d298d5d865c88cab50",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc5d9cc487d28a7cc34f3bf11218",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc633b6c87d2924f0358f38be488",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc68748087d2b64088fd6f2e74dc",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0939f3507f7a581e016b15dc6a73b487d2b659e4f59755e70f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I reduced the equations modulo \\(2\\), then lifted the candidates modulo \\(4\\), \\(8\\), and \\(16\\). One candidate modulo \\(16\\) was \\((13,0,4,5,2,3,13,9)\\). Taking the representatives \\((-3,0,4,5,2,3,-3,-7)\\) and substituting gives the eight left-hand sides\n\\[\n(-27,-18,-16,65,6,53,-43,-51),\n\\]\nwhich match the right-hand sides in order. Since the solution is unique, this is it.\n\nANSWER: (-3, 0, 4, 5, 2, 3, -3, -7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0939f3507f7a581e016b15dc6a73b087d2a84b02821f02aeeb",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 412,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 5124,
+   "output_tokens_details": {
+    "reasoning_tokens": 4966
+   },
+   "total_tokens": 5536
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 57.413
+}

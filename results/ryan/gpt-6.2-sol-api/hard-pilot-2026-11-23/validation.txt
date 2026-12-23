@@ -1,0 +1,10 @@
+Hard pilot coverage passed for GPT-6.2 Sol at low and high effort.
+Each effort contains the 60 expected hard IDs (20 each at 8, 9 and 10 variables).
+The missing column below counts the 240 problems per effort remaining in the full hard tier.
+The 200 controls shown per effort come from the completed core run.
+
+== ../exp1-openai-results/gpt-6.2-sol-api (hard tier)
+   level      episodes  missing  errors  cut-off  no-answer  undecided | control  missing  undecided
+   low              60      240       0        0         14          0 |     200        0          0
+   high             60      240       0        0          0          0 |     200        0          0
+   OK

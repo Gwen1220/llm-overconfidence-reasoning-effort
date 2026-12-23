@@ -1,0 +1,115 @@
+{
+ "request_sha256": "776134648507dfba9d72f37fbaa4af98a86721cc9c5256b82339c4e465aad539",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462548,
+  "created_at": 1795462543,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_08d3bcb4072cab4a016b04958fd65887d2bb75821723d42e09",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_08d3bcb4072cab4a016b04959324d887d2a7fe688da57d361a",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtracting the first equation from the second gives \\(-2x_2+3x_3=5\\). Subtracting the first equation from three times the third gives \\(4x_2+14x_3=50\\), or \\(2x_2+7x_3=25\\).\n\nAdding these equations yields \\(10x_3=30\\), so \\(x_3=3\\). Then \\(x_2=2\\), and the third equation gives \\(x_1=-5\\).\n\nANSWER: (-5, 2, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_08d3bcb4072cab4a016b049593309c87d2b1b10b6cbf0c577f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 126,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 483,
+   "output_tokens_details": {
+    "reasoning_tokens": 357
+   },
+   "total_tokens": 609
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.601
+}

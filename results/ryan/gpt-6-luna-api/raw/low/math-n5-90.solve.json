@@ -1,0 +1,133 @@
+{
+ "request_sha256": "235b3aab820aef7c268f5eea50bb3d982ce77253928b6e057ee18db1988962e1",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462698,
+  "created_at": 1795462682,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_00fd6d7d8a970261016b04961a3d6087d2a257a71f671843cf",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_00fd6d7d8a970261016b04961f117087d28472bcef72f03eeb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00fd6d7d8a970261016b049623919087d28d5ce2b313a3943e",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00fd6d7d8a970261016b049627301087d29fa45cb5cda34136",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_00fd6d7d8a970261016b0496287d4887d2afc9918870ef7c22",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Let \\(b=x_2,\\ c=x_3,\\ d=x_4,\\ e=x_5\\). Using the second equation to eliminate \\(x_1\\), the other four equations become\n\\[\n\\begin{aligned}\n11b-7c-13d-13e&=-215,\\\\\n-7b+3c+14d+12e&=161,\\\\\n8b-7c-14d-8e&=-178,\\\\\n7b-5c-15d-9e&=-165.\n\\end{aligned}\n\\]\nAdding the first two gives \\(d=-54-4b+4c+e\\). Substituting this into the remaining relations yields\n\\[\n\\begin{aligned}\n67b-65c-24e&=-975,\\\\\n64b-63c-22e&=-934,\\\\\n63b-59c-26e&=-917.\n\\end{aligned}\n\\]\nSubtracting these equations gives \\(3b-2c-2e=-41\\) and \\(b-4c+4e=-17\\); together with the first equation, these give \\(e=5,\\ c=8,\\ b=-5\\). Then \\(d=3\\), and the second original equation gives \\(x_1=3\\).\n\nANSWER: (3, -5, 8, 3, 5)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_00fd6d7d8a970261016b0496288c4887d2b72493079fbee387",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 215,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2036,
+   "output_tokens_details": {
+    "reasoning_tokens": 1734
+   },
+   "total_tokens": 2251
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 16.564
+}

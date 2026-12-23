@@ -1,0 +1,117 @@
+{
+ "request_sha256": "9171321f9e1212bc9967a40b8f4cbf9dbd644234409ac92e79001d33baef0931",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796615687,
+  "created_at": 1796615682,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_08992a477386b5c7016b162e02bbb087d291300adea375f1a8",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_08992a477386b5c7016b162e05976887d29eb3d4f4dd536c83",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "I haven’t completed the hand arithmetic. A useful first step is to add equations 1 and 2 to eliminate \\(x_1\\), and to add twice equation 3 to equation 1 to eliminate both \\(x_1\\) and \\(x_6\\). These give\n\\[\n\\begin{aligned}\n2x_2+4x_3-5x_4-2x_5-5x_6-2x_7+8x_8+x_9-2x_{10}&=44,\\\\\n-7x_2+2x_3-5x_4-3x_5-x_7-4x_8+3x_9+5x_{10}&=36.\n\\end{aligned}\n\\]\nThese are intermediate equations, not a verified solution, so I can’t give the requested integer tuple.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_08992a477386b5c7016b162e05a2dc87d29110f862dccc34df",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 577,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 300,
+   "output_tokens_details": {
+    "reasoning_tokens": 111
+   },
+   "total_tokens": 877
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.906
+}

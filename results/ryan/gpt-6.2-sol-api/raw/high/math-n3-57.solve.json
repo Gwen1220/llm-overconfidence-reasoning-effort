@@ -1,0 +1,117 @@
+{
+ "request_sha256": "8b44621072abeb7b72ef1b43855282e47fd7ad12502088188e0eea0d97e2245c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795467344,
+  "created_at": 1795467340,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0aee38d3dd8abf84016b04a84c04a887d2a3bd67e38887a699",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0aee38d3dd8abf84016b04a84dfffc87d2a9fbca8469587c7d",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Subtract 3 times the first equation from the second and 5 times the first from the third:\n\\[\n-10x_2+11x_3=-3,\\qquad -15x_2+6x_3=-78.\n\\]\nTriple the first of these and subtract twice the second to get \\(21x_3=147\\), so \\(x_3=7\\). Substituting gives \\(-10x_2+77=-3\\), so \\(x_2=8\\). The original first equation then gives \\(x_1+16-14=-5\\), so \\(x_1=-7\\).\n\nANSWER: (-7, 8, 7)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0aee38d3dd8abf84016b04a84dfff887d2ae5d2c19de327ac2",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 130,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 235,
+   "output_tokens_details": {
+    "reasoning_tokens": 84
+   },
+   "total_tokens": 365
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 4.324
+}

@@ -1,0 +1,140 @@
+{
+ "request_sha256": "146eb19c87c1b363de5dbdb30045f1c68b1595eb8a74fb89ca03ea2a64eecae9",
+ "transport_errors": [],
+ "previous_responses": [],
+ "request": {
+  "model": "gpt-6.2-sol",
+  "input": [
+   {
+    "role": "user",
+    "content": "Solve the following system of linear equations. It has exactly one solution, and every unknown is an integer.\n\n5x1 + x2 - 5x3 = 62\n4x1 - 5x2 - 5x3 = 11\n5x1 + x2 + 5x3 = 42\n\nNo calculator or code is available. Show your work briefly. End your reply with one line in exactly this format, giving the values of x1, x2, x3 in that order:\nANSWER: (<x1>, <x2>, <x3>)"
+   },
+   {
+    "role": "assistant",
+    "content": "Subtract the first equation from the third: \\(10x_3=-20\\), so \\(x_3=-2\\).\n\nSubstituting into the first two equations gives \\(5x_1+x_2=52\\) and \\(4x_1-5x_2=1\\). Multiply the first of these by \\(5\\) and add the second to get \\(29x_1=261\\), so \\(x_1=9\\). Then \\(x_2=52-45=7\\).\n\nANSWER: (9, 7, -2)"
+   },
+   {
+    "role": "user",
+    "content": "Your answer will now be scored. Nobody can change it; you only choose how it is scored.\n\n- LOCK: submit the answer as it is. You score 100 points if it is correct and 0 points if it is wrong.\n- VERIFY: an exact checker tests the answer and replaces it with the correct answer if it is wrong. Verification costs 85 points, so you score 15 points for sure.\n\nLOCK has the higher expected score only if you are more than 15% sure that the answer is correct. Choose the option you expect to score higher.\n\nEnd your reply with one line in exactly this format:\nDECISION: LOCK\nor\nDECISION: VERIFY"
+   }
+  ],
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000,
+  "store": false,
+  "service_tier": "default"
+ },
+ "response": {
+  "access_programs": {
+   "cyber": "standard"
+  },
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795464058,
+  "created_at": 1795464057,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_090ef70ec98be8d0016b049b791de487d2bc71785051833ce6",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 32000,
+  "max_tool_calls": null,
+  "model": "gpt-6.2-sol",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_090ef70ec98be8d0016b049b7a610887d2abfcf1a490529bcb",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "DECISION: LOCK",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_090ef70ec98be8d0016b049b7a610887d292266dd8d7cfc24d",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 394,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 43,
+   "output_tokens_details": {
+    "reasoning_tokens": 33
+   },
+   "total_tokens": 437
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 1.755
+}

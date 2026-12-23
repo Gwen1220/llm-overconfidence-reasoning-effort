@@ -1,0 +1,115 @@
+{
+ "request_sha256": "8869c4c803f2be9dc74e3f38464aa32d6797449fdf54c2b37c55e62f16f10798",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462557,
+  "created_at": 1795462555,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0db1b1febd06eee8016b04959b62d087d293959d2da39d0034",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0db1b1febd06eee8016b04959cd69c87d2a9e887aef9054f19",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "From the first equation, \\(x_3=5-2x_1\\). Substituting into the second gives \\(x_2=x_1+4\\). Substituting both into the third:\n\\[\n2x_1+3(x_1+4)+5(5-2x_1)=32,\n\\]\nso \\(x_1=1\\). Therefore \\(x_2=5\\) and \\(x_3=3\\).\n\nANSWER: (1, 5, 3)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0db1b1febd06eee8016b04959ce0d087d28f951a7e2b5938aa",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "high",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 123,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 268,
+   "output_tokens_details": {
+    "reasoning_tokens": 153
+   },
+   "total_tokens": 391
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 2.51
+}

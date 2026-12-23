@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.DS_Store
+.vscode/
+.idea/
+
+# Raw run outputs live on the shared drive, not in git
+*.jsonl
+!data/exp1/*.jsonl
+/outputs/
+/runs/
+raw/
+
+# Claude Code local state
+.claude/
+CLAUDE.local.md
+
+# Dev-only files that stay in the folder while the collab branch is checked out (release from the dev folder)
+/data/raw/
+/data/.gitkeep
+/experiments/*
+!/experiments/hmmt-open-2026-12-09/
+/collab/
+/*.pdf
+/*.pptx
+/*.png
+/*.jpg

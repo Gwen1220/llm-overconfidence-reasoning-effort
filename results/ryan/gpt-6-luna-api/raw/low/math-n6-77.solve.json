@@ -1,0 +1,127 @@
+{
+ "request_sha256": "7683a888b9e8c6304196f977a6947ab0f619592ac0a84d17f327e1d5dc64de28",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462806,
+  "created_at": 1795462793,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_029607d1e24a5742016b0496899b3087d2a5aee6b021fed13c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_029607d1e24a5742016b04968ef5cc87d2b6070cb346733d42",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_029607d1e24a5742016b049693917887d2add0690305c98b62",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_029607d1e24a5742016b0496959a5487d295d6368ff513e701",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Using Gaussian elimination on the augmented matrix gives the reduced system\n\\[\n\\begin{aligned}\nx_1&=1,&x_2&=2,&x_3&=3,\\\\\nx_4&=4,&x_5&=5,&x_6&=6.\n\\end{aligned}\n\\]\n\nANSWER: (1, 2, 3, 4, 5, 6)",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_029607d1e24a5742016b049695a90887d28e35e442027b7d21",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 272,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1370,
+   "output_tokens_details": {
+    "reasoning_tokens": 1274
+   },
+   "total_tokens": 1642
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 13.376
+}

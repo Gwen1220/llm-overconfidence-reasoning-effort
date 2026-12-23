@@ -1,0 +1,133 @@
+{
+ "request_sha256": "e46c71e7fb0afc0a45ccc0157b39b5bc7f2056524029e036ba35ea4f8a7ffa87",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462863,
+  "created_at": 1795462845,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_013a731b0c342d93016b0496bd5e6487d2b248d26cd897956c",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_013a731b0c342d93016b0496c2d25887d2aa36ca7346b043c8",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_013a731b0c342d93016b0496c8915c87d2bac4c8dee083fe65",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_013a731b0c342d93016b0496cd893c87d2a1beb0a01e652047",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_013a731b0c342d93016b0496cef1c087d2bcb0c1f4c5141aba",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "Using \\(x_1=10+3x_2+5x_3-2x_4-5x_5-4x_6+5x_7\\) from the second equation, the remaining equations reduce to a six-variable system. I can’t reliably complete its elimination by hand here, so I can’t give a verified solution.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_013a731b0c342d93016b0496cf034487d2842e48800544cb2f",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 345,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1769,
+   "output_tokens_details": {
+    "reasoning_tokens": 1689
+   },
+   "total_tokens": 2114
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 18.692
+}

@@ -1,0 +1,7 @@
+model,tier,effort,level_index,n,accuracy_decided,overconfidence,decided
+gpt-6.2-sol-api,hard,low,0,8,0.9,-0.0039999999999998925,20
+gpt-6.2-sol-api,hard,low,0,9,0.75,-0.0024999999999999467,20
+gpt-6.2-sol-api,hard,low,0,10,0.6,-0.0010000000000000009,20
+gpt-6.2-sol-api,hard,high,1,8,1.0,-0.0050000000000000044,20
+gpt-6.2-sol-api,hard,high,1,9,1.0,-0.0050000000000000044,20
+gpt-6.2-sol-api,hard,high,1,10,1.0,-0.0050000000000000044,20

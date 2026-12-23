@@ -1,0 +1,139 @@
+{
+ "request_sha256": "bda3f66bbc82f09be8a3557af445e32117e54eda0a30f1125a019d76360c460c",
+ "transport_errors": [],
+ "previous_responses": [],
+ "response": {
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795462788,
+  "created_at": 1795462766,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_0ea1a0c944e1acde016b04966eb7ac87d288cc4e12977f5863",
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 128000,
+  "max_tool_calls": null,
+  "model": "gpt-6-luna",
+  "moderation": null,
+  "object": "response",
+  "output": [
+   {
+    "content": [],
+    "id": "rs_0ea1a0c944e1acde016b049673622087d2aec2abac80db30ad",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ea1a0c944e1acde016b04967706e487d2b88a7d2209bc2d37",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ea1a0c944e1acde016b04967b4b1c87d2b75984af92ad427b",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ea1a0c944e1acde016b04967f3d3c87d29d6bb1f471d86876",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [],
+    "id": "rs_0ea1a0c944e1acde016b049683be9887d2aa259be62ef57e9f",
+    "summary": [],
+    "type": "reasoning"
+   },
+   {
+    "content": [
+     {
+      "annotations": [],
+      "logprobs": [],
+      "text": "The equations imply\n\\[\n326x_5+1213x_6=9485,\\qquad\n262x_5+3570x_6=22558.\n\\]\nEliminating \\(x_5\\) gives\n\\[\n423007x_6=2434419.\n\\]\nBut \\(2434419\\) is not divisible by \\(423007\\), so \\(x_6\\) is not an integer. Thus the system as written is inconsistent with the claim that every unknown is an integer, and no answer in the requested integer format exists.",
+      "type": "output_text"
+     }
+    ],
+    "id": "msg_0ea1a0c944e1acde016b049683d2f887d2aafcda38a03d4550",
+    "phase": "final_answer",
+    "role": "assistant",
+    "status": "completed",
+    "type": "message"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "all_turns",
+   "effort": "low",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 277,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2713,
+   "output_tokens_details": {
+    "reasoning_tokens": 2588
+   },
+   "total_tokens": 2990
+  },
+  "user": null,
+  "metadata": {}
+ },
+ "seconds": 22.261
+}
