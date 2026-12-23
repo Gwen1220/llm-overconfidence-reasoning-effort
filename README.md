@@ -1,5 +1,7 @@
 # LLM Reasoning Effort vs. Overconfidence — Experiment 1 (Lock or Verify)
 
+**Created jointly by Gwen Guan, Henry Li, and Ryan Zhang.**
+
 Cooperative AI group project (Project 3). **Question:** when a language model reasons more, does it trust its own
 answer more than that answer deserves?
 
